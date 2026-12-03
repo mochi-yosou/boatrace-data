@@ -1,3 +1,2293 @@
-<!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8"><title>boatrace-data</title></head>
-<body><p>競艇AI予想ページ用のデータ置き場です。データ本体は <a href="./data.json">data.json</a> です。</p></body></html>
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="data:," />
+<title>競艇AI予想</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<style>
+:root{
+--bg:#0a1420;
+--bg2:#0d1b2e;
+--card:#101f33;
+--card2:#0c1929;
+--line:#22374f;
+--line2:#2c4763;
+--ink:#eef4fb;
+--ink2:#b9c9da;
+--ink3:#8499b1;
+--navy:#0d2b52;
+--navy2:#123a6b;
+--blue:#4da3ff;
+--blue-btn:#3f8fe8;
+--red:#ff5a5a;
+--red-ink:#ff7b7b;
+--green:#3ecf6f;
+--amber:#ffb340;
+--gold:#ffd34d;
+--radius:14px;
+}
+*{ box-sizing:border-box;}
+html{ scroll-behavior:smooth;}
+body{
+margin:0; background:var(--bg); color:var(--ink);
+font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic UI",sans-serif;
+font-size:15px; line-height:1.55;
+-webkit-text-size-adjust:100%;
+}
+button{ font-family:inherit; cursor:pointer;}
+.wrap{ max-width:760px; margin:0 auto; padding:0 12px 48px;}
+
+/* ===== hero ===== */
+.hero{
+background:linear-gradient(160deg,#081426 0%,#0d2b52 55%,#14467f 100%);
+padding:26px 16px 20px; margin:0 -12px;
+}
+.hero h1{ margin:0 0 6px; font-size:34px; font-weight:900; letter-spacing:.02em;}
+.hero p{ margin:0 0 14px; color:#cfe0f2; font-size:14.5px;}
+.chips{ display:flex; flex-wrap:wrap; gap:8px;}
+.chip{
+border:1px solid rgba(255,255,255,.35); border-radius:999px;
+padding:5px 12px; font-size:13px; color:#eaf2fb; background:rgba(255,255,255,.06);
+min-height:32px; display:inline-flex; align-items:center;
+}
+.chip b{ font-weight:700;}
+
+/* ===== status panel ===== */
+.panel{
+margin-top:16px; background:var(--card); border:1.5px solid var(--line2);
+border-radius:var(--radius); padding:16px;
+}
+.panel.ok{ border-color:#2c5c3e;}
+.panel.fail{ border-color:#8c3a44;}
+.panel-head{ display:flex; align-items:flex-start; justify-content:space-between; gap:10px;}
+.panel-status{ display:flex; align-items:center; gap:10px; font-size:19px; font-weight:900;}
+.dot{ width:14px; height:14px; border-radius:50%; background:var(--ink3); flex:none;}
+.dot.ok{ background:var(--green); box-shadow:0 0 8px rgba(62,207,111,.7);}
+.dot.fail{ background:var(--red);}
+.dot.load{ background:var(--amber);}
+.panel-status.fail{ color:var(--red-ink);}
+.clock{ color:var(--ink2); font-size:13.5px; white-space:nowrap; padding-top:4px; font-variant-numeric:tabular-nums;}
+.panel-meta{ display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 14px; margin-top:12px;}
+.panel-meta.lbl{ color:var(--blue); font-weight:700; font-size:14px;}
+.panel-meta.upd{ font-size:26px; font-weight:900; font-variant-numeric:tabular-nums;}
+.panel-meta.elapsed{ color:var(--ink2); font-size:13.5px;}
+.fresh{ font-size:12.5px; font-weight:700; border-radius:999px; padding:3px 10px; border:1px solid var(--line2); color:var(--ink2);}
+.fresh.good{ color:#0c2416; background:var(--green); border-color:var(--green);}
+.fresh.mid{ color:#2a1c00; background:var(--amber); border-color:var(--amber);}
+.fresh.bad{ color:#2b0d0d; background:var(--red); border-color:var(--red);}
+.panel-actions{ display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:14px;}
+.btn-fetch{
+background:var(--blue-btn); color:#fff; border:none; border-radius:10px;
+font-size:16.5px; font-weight:900; padding:12px 22px; min-height:48px;
+}
+.btn-fetch:disabled{ opacity:.55;}
+.next-auto{ color:var(--ink2); font-weight:700; font-size:14.5px; font-variant-numeric:tabular-nums;}
+.panel-note{ color:var(--ink2); font-size:13.5px; margin:12px 0 0;}
+.panel-err{ color:var(--red-ink); font-size:13.5px; margin:8px 0 0; font-weight:700;}
+
+/* ===== howto ===== */
+.howto{
+margin-top:14px; background:var(--card2); border:1px solid var(--line);
+border-radius:var(--radius); padding:14px 16px; color:var(--ink2); font-size:14px;
+}
+.howto b{ color:var(--ink);}
+
+/* ===== filter ===== */
+.filter{ display:flex; flex-wrap:wrap; gap:8px; margin-top:18px;}
+.filter button{
+background:var(--card); color:var(--ink2); border:1px solid var(--line2);
+border-radius:999px; padding:8px 16px; font-size:14px; font-weight:700; min-height:40px;
+}
+.filter button.on{ background:var(--blue-btn); border-color:var(--blue-btn); color:#fff;}
+
+/* ===== sections ===== */
+h2.sec{
+font-size:21px; font-weight:900; margin:26px 0 12px;
+display:flex; align-items:baseline; gap:10px;
+}
+h2.sec.cnt{ font-size:14px; color:var(--ink3); font-weight:700;}
+.empty{
+background:var(--card2); border:1px dashed var(--line2); border-radius:var(--radius);
+padding:20px 16px; color:var(--ink2); text-align:center; font-size:14.5px;
+}
+
+/* ===== summary list ===== */
+.sum-card{
+display:block; width:100%; text-align:left; background:var(--card);
+border:1px solid var(--line); border-radius:var(--radius);
+padding:13px 14px; margin-bottom:10px; color:var(--ink);
+}
+.sum-top{ display:flex; align-items:center; gap:8px; flex-wrap:wrap;}
+.sum-venue{ font-size:17px; font-weight:900;}
+.sum-rno{ background:var(--navy2); border:1px solid var(--line2); border-radius:6px; padding:1px 8px; font-weight:900; font-size:13.5px;}
+.sum-name{ color:var(--ink2); font-size:13px;}
+.count-chip{
+margin-left:auto; font-weight:900; font-size:13.5px; border-radius:999px;
+padding:4px 11px; background:#173a5e; color:#bfe0ff; font-variant-numeric:tabular-nums; white-space:nowrap;
+}
+.count-chip.soon{ background:#6e1f24; color:#ffd7d7;}
+.sum-honmei{ margin-top:9px; font-size:14.5px; display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center;}
+.sum-honmei.mark{ font-size:17px;}
+.sum-kaime{ color:var(--ink2); font-size:13.5px; font-variant-numeric:tabular-nums;}
+
+/* marks */
+.mark{ font-weight:900;}
+.mark.m1{ color:var(--red-ink);}
+.mark.m2{ color:var(--blue);}
+.mark.m3{ color:var(--gold);}
+.mark.m4{ color:var(--ink2);}
+
+/* waku colors */
+.waku{
+display:inline-flex; align-items:center; justify-content:center;
+width:24px; height:24px; border-radius:6px; font-weight:900; font-size:13.5px; flex:none;
+border:1px solid rgba(255,255,255,.25);
+}
+.w1{ background:#f2f2f2; color:#111;}
+.w2{ background:#22242a; color:#fff;}
+.w3{ background:#d92b2b; color:#fff;}
+.w4{ background:#2456c8; color:#fff;}
+.w5{ background:#f5c81e; color:#111;}
+.w6{ background:#1f9d4d; color:#fff;}
+
+/* ===== race card ===== */
+.race{
+background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+overflow:hidden; margin-bottom:18px; scroll-margin-top:10px;
+}
+.race.closed{ opacity:.82;}
+.race-head{
+background:linear-gradient(120deg,var(--navy) 0%,var(--navy2) 100%);
+padding:13px 14px; color:#fff;
+}
+.race-head.row1{ display:flex; align-items:center; gap:9px; flex-wrap:wrap;}
+.race-venue{ font-size:21px; font-weight:900;}
+.race-rno{ background:#fff; color:var(--navy); border-radius:6px; font-weight:900; padding:1px 9px; font-size:14.5px;}
+.race-name{ font-size:15.5px; font-weight:700;}
+.race-closed-badge{ background:var(--red); color:#fff; border-radius:999px; font-size:12px; font-weight:900; padding:3px 10px;}
+.race-title{ color:#bcd2ea; font-size:12.5px; margin-top:3px;}
+.race-head.row2{ display:flex; align-items:center; gap:10px; margin-top:8px; flex-wrap:wrap;}
+.race-deadline{ font-weight:900; font-size:15px; font-variant-numeric:tabular-nums;}
+.race-count{ font-weight:900; font-size:13.5px; background:rgba(255,255,255,.14); border-radius:999px; padding:3px 11px; font-variant-numeric:tabular-nums;}
+.race-count.soon{ background:#a1262e;}
+.race-dist{ color:#bcd2ea; font-size:12.5px;}
+.btn-share{
+margin-left:auto; background:rgba(255,255,255,.12); color:#fff;
+border:1px solid rgba(255,255,255,.4); border-radius:8px;
+font-size:13px; font-weight:700; padding:7px 13px; min-height:38px;
+}
+.race-body{ padding:14px;}
+h3.blk{ font-size:15.5px; font-weight:900; margin:4px 0 10px; color:var(--ink);}
+h3.blk.sub{ font-size:12px; color:var(--ink3); font-weight:500; margin-left:6px;}
+
+/* AI ranking */
+.rank-row{
+display:flex; align-items:center; gap:9px; padding:8px 8px;
+border-radius:10px; border:1px solid transparent;
+}
+.rank-row +.rank-row{ margin-top:2px;}
+.rank-row.top{ background:rgba(255,90,90,.10); border-color:rgba(255,90,90,.35);}
+.rank-row.mark{ font-size:19px; width:22px; text-align:center; flex:none;}
+.rank-name{ font-weight:900; font-size:15.5px;}
+.rank-meta{ color:var(--ink3); font-size:12px;}
+.rank-right{ margin-left:auto; text-align:right; flex:none;}
+.rank-score{ font-size:19px; font-weight:900; font-variant-numeric:tabular-nums;}
+.rank-score small{ font-size:11px; color:var(--ink3); font-weight:500;}
+.rank-prob{ color:var(--ink2); font-size:12px; font-variant-numeric:tabular-nums;}
+.bar{ height:5px; background:#1b2f47; border-radius:99px; margin:2px 8px 8px 39px; overflow:hidden;}
+.bar i{ display:block; height:100%; background:linear-gradient(90deg,#2f7fd0,#57b6ff); border-radius:99px;}
+.rank-row.top +.bar i{ background:linear-gradient(90deg,#d84b4b,#ff8a5a);}
+
+/* kaime */
+.kaime{ background:var(--card2); border:1px solid var(--line); border-radius:10px; padding:11px 12px; margin-top:12px;}
+.kaime.k-lbl{ font-size:13px; font-weight:900; color:var(--ink); margin-bottom:6px;}
+.kaime.k-lbl span{ color:var(--ink3); font-weight:500; font-size:12px; margin-left:5px;}
+.k-list{ display:flex; flex-wrap:wrap; gap:6px; font-variant-numeric:tabular-nums;}
+.k-item{ background:#16283f; border:1px solid var(--line2); border-radius:7px; padding:4px 9px; font-weight:700; font-size:14px;}
+
+/* tables */
+.tbl-wrap{ margin-top:14px;}
+table.cmp{ width:100%; border-collapse:collapse; font-size:12px; font-variant-numeric:tabular-nums; table-layout:fixed;}
+table.cmp th, table.cmp td{ padding:7px 2px; text-align:center; border-bottom:1px solid var(--line);}
+table.cmp th{ color:var(--ink3); font-weight:700; font-size:11px; line-height:1.3;}
+table.cmp td.nm{ text-align:left;}
+table.cmp.best{ color:var(--red-ink); font-weight:900;}
+table.cmp tr.top-row{ background:rgba(255,90,90,.10);}
+table.cmp tr.racer-row{ cursor:pointer;}
+table.cmp tr.racer-row td{ padding-top:8px; padding-bottom:8px;}
+.racer-name-cell{ font-weight:900; font-size:13px; display:block;}
+.racer-sub{ color:var(--ink3); font-size:10.5px; display:block;}
+.expand-hint{ color:var(--ink3); font-size:10.5px;}
+
+.detail{
+background:var(--card2); border:1px solid var(--line); border-radius:10px;
+padding:12px; margin:8px 0 4px; font-size:13.5px;
+}
+.detail.d-grid{ display:flex; flex-wrap:wrap; gap:4px 16px; color:var(--ink2);}
+.detail.d-grid b{ color:var(--ink);}
+.detail h4{ margin:12px 0 6px; font-size:13px; color:var(--ink);}
+.detail.comment{ color:var(--ink); line-height:1.7;}
+.bd-row{ display:flex; align-items:center; gap:8px; font-size:12.5px; color:var(--ink2); margin-top:4px;}
+.bd-row.bd-lbl{ width:86px; flex:none;}
+.bd-row.bd-bar{ flex:1; height:6px; background:#1b2f47; border-radius:99px; overflow:hidden;}
+.bd-row.bd-bar i{ display:block; height:100%; background:#57b6ff;}
+.bd-row.bd-val{ width:64px; text-align:right; flex:none; font-variant-numeric:tabular-nums;}
+
+table.ex{ width:100%; border-collapse:collapse; font-size:12.5px; font-variant-numeric:tabular-nums; table-layout:fixed;}
+table.ex th, table.ex td{ padding:7px 2px; text-align:center; border-bottom:1px solid var(--line);}
+table.ex th.lbl, table.ex td.lbl{ text-align:left; color:var(--ink3); font-size:11.5px; font-weight:700; width:64px;}
+table.ex.best{ color:var(--red-ink); font-weight:900;}
+.wx{ margin-top:10px; color:var(--ink2); font-size:13px; background:var(--card2); border:1px solid var(--line); border-radius:10px; padding:9px 12px;}
+.wx b{ color:var(--ink);}
+.notyet{ color:var(--ink2); background:var(--card2); border:1px dashed var(--line2); border-radius:10px; padding:14px; text-align:center; font-size:14px; margin-top:14px;}
+
+/* factor tags */
+.ftags{ display:flex; flex-wrap:wrap; gap:4px; margin-top:4px;}
+.ftag{ font-size:11px; font-weight:700; color:#bfe0ff; background:#173a5e; border:1px solid var(--line2); border-radius:999px; padding:2px 8px; white-space:nowrap;}
+/* alert badges */
+.abadges{ display:flex; flex-wrap:wrap; gap:4px; margin-top:4px;}
+.abadge{ font-size:11px; font-weight:900; border-radius:6px; padding:2px 7px; border:1px solid; white-space:nowrap;}
+.abadge.makuri{ color:#ffb3b3; background:rgba(255,90,90,.16); border-color:rgba(255,90,90,.55);}
+.abadge.mae{ color:#ffd9a0; background:rgba(255,179,64,.14); border-color:rgba(255,179,64,.55);}
+.abadge.tilt{ color:#ffe9a8; background:rgba(255,211,77,.13); border-color:rgba(255,211,77,.5);}
+.abadge.st{ color:#a9f0c2; background:rgba(62,207,111,.13); border-color:rgba(62,207,111,.5);}
+table.ex td .abadge{ display:inline-block; margin:1px 0;}
+/* honmei reason */
+.reason{ margin:10px 8px 2px 39px; background:var(--card2); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font-size:13.5px; line-height:1.65;}
+.reason .r-lbl{ font-size:12px; font-weight:900; color:var(--red-ink); margin-bottom:2px;}
+/* confidence / are meta */
+.mchip{ font-size:12px; font-weight:700; border-radius:999px; padding:3px 10px; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.25); color:#eaf2fb; font-variant-numeric:tabular-nums; white-space:nowrap;}
+.mchip .stars{ color:var(--gold); letter-spacing:1px;}
+.mchip.are-high{ background:#6e1f24; border-color:#c0454f; color:#ffd7d7;}
+.mchip.are-mid{ background:#5c4413; border-color:#a37f24; color:#ffe1a1;}
+.mchip.are-low{ background:#17452a; border-color:#3f7d55; color:#b9f2cd;}
+.sum-meta{ display:block; margin-top:7px; font-size:12.5px; color:var(--ink2); font-variant-numeric:tabular-nums;}
+.sum-meta .stars{ color:var(--gold); letter-spacing:1px;}
+.sum-meta .are-high{ color:var(--red-ink); font-weight:900;}
+.sum-meta .are-mid{ color:var(--amber); font-weight:900;}
+.sum-meta .are-low{ color:var(--green); font-weight:900;}
+/* kaime type tabs */
+.ktabs{ display:flex; gap:6px; margin-top:14px;}
+.ktabs button{ flex:1; background:var(--card2); color:var(--ink2); border:1px solid var(--line2); border-radius:9px; padding:9px 4px; font-size:14px; font-weight:900; min-height:42px;}
+.ktabs button.on{ background:var(--blue-btn); border-color:var(--blue-btn); color:#fff;}
+.ktabs + .kaime{ margin-top:8px;}
+.kaime-note{ color:var(--ink2); font-size:12.5px; margin:8px 2px 0;}
+.kaime-note b{ color:var(--amber);}
+
+.foot{ margin-top:30px; color:var(--ink3); font-size:12px; line-height:1.7;}
+.toast{
+position:fixed; left:50%; bottom:22px; transform:translateX(-50%) translateY(20px);
+background:#eaf2fb; color:#0c1a2c; font-weight:700; font-size:14px;
+border-radius:999px; padding:10px 20px; opacity:0; pointer-events:none;
+transition:opacity.25s, transform.25s; z-index:50; box-shadow:0 6px 24px rgba(0,0,0,.45);
+max-width:88vw; text-align:center;
+}
+.toast.show{ opacity:1; transform:translateX(-50%) translateY(0);}
+@media (max-width:420px){
+.hero h1{ font-size:29px;}
+.panel-meta.upd{ font-size:22px;}
+table.cmp{ font-size:11px;}
+.racer-name-cell{ font-size:12px;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<h1>競艇AI予想</h1>
+<p>いま買えるレースの予想を、締切が近い順に表示</p>
+<div class="chips">
+<span class="chip" id="chipFetch">データ取得：読み込み中</span>
+<span class="chip" id="chipTarget">対象：―</span>
+<span class="chip">展示・周回タイム等の直前情報も掲載</span>
+</div>
+</header>
+
+<section class="panel" id="panel">
+<div class="panel-head">
+<div class="panel-status" id="panelStatus"><span class="dot load" id="panelDot"></span><span id="panelStatusText">データを読み込んでいます</span></div>
+<div class="clock">現在時刻 <span id="clock">--:--:--</span></div>
+</div>
+<div class="panel-meta">
+<span class="lbl">最終更新</span>
+<span class="upd" id="updAt">--:--</span>
+<span class="elapsed" id="elapsed">取得からの経過 --</span>
+<span class="fresh" id="fresh" style="display:none"></span>
+</div>
+<div class="panel-actions">
+<button class="btn-fetch" id="btnFetch" type="button">最新データを取得</button>
+<span class="next-auto" id="nextAuto">あと60秒で自動更新</span>
+</div>
+<p class="panel-err" id="panelErr" style="display:none"></p>
+<p class="panel-note">レースデータは外部のデータファイルから読み込んでいます。60秒ごとに自動で取り直し、データが新しくなっていれば画面を描き直します（読んでいる位置はそのまま保たれます）。「最新データを取得」ボタンでも、その場で取り直せます。最終更新はデータファイル側の更新時刻で、取得からの経過時間は毎秒カウントされます。</p>
+</section>
+
+<div class="howto">
+<b>このページの見方：</b>舟券が買えるのは<b>締切前のレースだけ</b>です。まず下の「いま買えるレース」で、締切が近い順に本命◎と3連単の買い目を確認してください。タップすると詳しい予想（全艇のAIスコアと根拠）に移動します。残り時間は端末の時刻で自動判定していて、締切を過ぎたレースは自動で一番下の「締切済み」へ移動します。
+</div>
+
+<nav class="filter" id="filter" aria-label="場フィルタ"></nav>
+
+<h2 class="sec">いま買えるレース <span class="cnt" id="openCnt"></span></h2>
+<div id="openList"></div>
+
+<h2 class="sec">レース詳細・AI予想</h2>
+<div id="detailList"></div>
+
+<h2 class="sec">締切済み <span class="cnt" id="closedCnt"></span></h2>
+<div id="closedList"></div>
+
+<p class="foot">
+AIスコアは全国勝率・当地勝率・モーター/ボート2連率・平均ST・今節成績・展示タイム・枠番をもとに100点満点で算出した目安です。予想は参考情報であり、舟券の購入は自己責任でお願いします。<br />
+データ出典：<span id="srcLabel">―</span>／予想モデル：<span id="modelLabel">―</span>
+</p>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+/* ===== 埋め込みスナップショット（作成時点の実データ） ===== */
+var SNAPSHOT = {
+ "updatedAt": "2026-12-03T16:20:00+09:00",
+ "source": "ボートフロンティア／公式直前情報（公式発表数値）",
+ "races": [
+  {
+   "venue": "徳山",
+   "raceNo": 12,
+   "raceName": "ＧＲドリーム",
+   "title": "徳山クラウン争奪戦開設７３周年記念競走（初日・G1）",
+   "deadline": "2026-12-03T16:21:00+09:00",
+   "deadlineLabel": "16:21",
+   "distance": "H1800m",
+   "weather": "気温16.0℃ 曇り 風速1m 水温16.0℃ 波高1cm（11R時点）",
+   "racers": [
+    {
+     "waku": 1,
+     "name": "白井英治",
+     "regNo": "3897",
+     "class": "A1",
+     "branch": "山口",
+     "age": 50,
+     "weightKg": 55,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 7.68,
+      "ren2": 49.0
+     },
+     "touchi": {
+      "win": 8.25,
+      "ren2": 62.65
+     },
+     "motor": {
+      "no": 74,
+      "ren2": 43.57
+     },
+     "boat": {
+      "no": 38,
+      "ren2": 50.0
+     },
+     "session": [],
+     "exhibition": {
+      "tenjiTime": 6.9,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.09,
+      "tilt": 0.0,
+      "shinnyu": 1
+     }
+    },
+    {
+     "waku": 2,
+     "name": "石野貴之",
+     "regNo": "4168",
+     "class": "A1",
+     "branch": "大阪",
+     "age": 44,
+     "weightKg": 55,
+     "f": 1,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 7.12,
+      "ren2": 59.0
+     },
+     "touchi": {
+      "win": 6.5,
+      "ren2": 50.0
+     },
+     "motor": {
+      "no": 56,
+      "ren2": 38.89
+     },
+     "boat": {
+      "no": 31,
+      "ren2": 42.11
+     },
+     "session": [],
+     "exhibition": {
+      "tenjiTime": 6.9,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.12,
+      "tilt": -0.5,
+      "shinnyu": 2
+     }
+    },
+    {
+     "waku": 3,
+     "name": "中島孝平",
+     "regNo": "4013",
+     "class": "A1",
+     "branch": "福井",
+     "age": 47,
+     "weightKg": 51,
+     "f": 1,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 7.11,
+      "ren2": 41.24
+     },
+     "touchi": {
+      "win": 6.68,
+      "ren2": 32.35
+     },
+     "motor": {
+      "no": 75,
+      "ren2": 33.76
+     },
+     "boat": {
+      "no": 30,
+      "ren2": 25.0
+     },
+     "session": [],
+     "exhibition": {
+      "tenjiTime": 7.03,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.08,
+      "tilt": 0.0,
+      "shinnyu": 3
+     }
+    },
+    {
+     "waku": 4,
+     "name": "桐生順平",
+     "regNo": "4444",
+     "class": "A1",
+     "branch": "埼玉",
+     "age": 40,
+     "weightKg": 51,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 7.72,
+      "ren2": 42.31
+     },
+     "touchi": {
+      "win": 7.06,
+      "ren2": 29.41
+     },
+     "motor": {
+      "no": 72,
+      "ren2": 33.77
+     },
+     "boat": {
+      "no": 72,
+      "ren2": 20.0
+     },
+     "session": [],
+     "exhibition": {
+      "tenjiTime": 6.94,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.07,
+      "tilt": 0.0,
+      "shinnyu": 4
+     }
+    },
+    {
+     "waku": 5,
+     "name": "篠崎仁志",
+     "regNo": "4477",
+     "class": "A1",
+     "branch": "福岡",
+     "age": 39,
+     "weightKg": 54,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 7.33,
+      "ren2": 45.95
+     },
+     "touchi": {
+      "win": 7.89,
+      "ren2": 62.96
+     },
+     "motor": {
+      "no": 18,
+      "ren2": 33.33
+     },
+     "boat": {
+      "no": 58,
+      "ren2": 22.22
+     },
+     "session": [],
+     "exhibition": {
+      "tenjiTime": 6.92,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.02,
+      "tilt": 0.0,
+      "shinnyu": 5
+     }
+    },
+    {
+     "waku": 6,
+     "name": "茅原悠紀",
+     "regNo": "4418",
+     "class": "A1",
+     "branch": "岡山",
+     "age": 39,
+     "weightKg": 54,
+     "f": 0,
+     "l": 0,
+     "st": 0.12,
+     "zenkoku": {
+      "win": 7.77,
+      "ren2": 59.17
+     },
+     "touchi": {
+      "win": 7.69,
+      "ren2": 61.11
+     },
+     "motor": {
+      "no": 65,
+      "ren2": 25.69
+     },
+     "boat": {
+      "no": 12,
+      "ren2": 55.0
+     },
+     "session": [],
+     "exhibition": {
+      "tenjiTime": 6.89,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.04,
+      "tilt": 0.5,
+      "shinnyu": 6
+     }
+    }
+   ]
+  },
+  {
+   "venue": "大村",
+   "raceNo": 3,
+   "raceName": "予選",
+   "title": "ＰａｙＰａｙ銀行杯（初日）",
+   "deadline": "2026-12-03T16:27:00+09:00",
+   "deadlineLabel": "16:27",
+   "distance": "H1800m",
+   "weather": "気温19.0℃ 晴 風速2m 水温17.0℃ 波高1cm（2R時点）",
+   "racers": [
+    {
+     "waku": 1,
+     "name": "森照夫",
+     "regNo": "4753",
+     "class": "B2",
+     "branch": "福岡",
+     "age": 38,
+     "weightKg": 57,
+     "f": 1,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 3.82,
+      "ren2": 19.61
+     },
+     "touchi": {
+      "win": 4.47,
+      "ren2": 6.67
+     },
+     "motor": {
+      "no": 46,
+      "ren2": 35.77
+     },
+     "boat": {
+      "no": 17,
+      "ren2": 31.07
+     },
+     "session": [],
+     "exhibition": {
+      "tenjiTime": 6.89,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.01,
+      "tilt": 0.0,
+      "shinnyu": 1
+     }
+    },
+    {
+     "waku": 2,
+     "name": "永田秀二",
+     "regNo": "4430",
+     "class": "A2",
+     "branch": "東京",
+     "age": 41,
+     "weightKg": 56,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.99,
+      "ren2": 41.23
+     },
+     "touchi": {
+      "win": 7.08,
+      "ren2": 61.54
+     },
+     "motor": {
+      "no": 12,
+      "ren2": 33.87
+     },
+     "boat": {
+      "no": 35,
+      "ren2": 32.17
+     },
+     "session": [],
+     "exhibition": {
+      "tenjiTime": 6.9,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.02,
+      "tilt": -0.5,
+      "shinnyu": 2
+     }
+    },
+    {
+     "waku": 3,
+     "name": "金子龍斗",
+     "regNo": "5329",
+     "class": "B1",
+     "branch": "兵庫",
+     "age": 22,
+     "weightKg": 49,
+     "f": 1,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.35,
+      "ren2": 34.41
+     },
+     "touchi": {
+      "win": 0.0,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 23,
+      "ren2": 29.6
+     },
+     "boat": {
+      "no": 41,
+      "ren2": 29.25
+     },
+     "session": [],
+     "exhibition": {
+      "tenjiTime": 6.88,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.03,
+      "tilt": 0.0,
+      "shinnyu": 3
+     }
+    },
+    {
+     "waku": 4,
+     "name": "伊藤啓三",
+     "regNo": "3838",
+     "class": "B1",
+     "branch": "埼玉",
+     "age": 51,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 5.01,
+      "ren2": 33.33
+     },
+     "touchi": {
+      "win": 5.06,
+      "ren2": 33.33
+     },
+     "motor": {
+      "no": 62,
+      "ren2": 33.33
+     },
+     "boat": {
+      "no": 27,
+      "ren2": 32.14
+     },
+     "session": [],
+     "exhibition": {
+      "tenjiTime": 6.87,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.05,
+      "tilt": -0.5,
+      "shinnyu": 4
+     }
+    },
+    {
+     "waku": 5,
+     "name": "渡邊雄斗",
+     "regNo": "5354",
+     "class": "B1",
+     "branch": "三重/宮崎",
+     "age": 22,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.22,
+     "zenkoku": {
+      "win": 5.05,
+      "ren2": 30.36
+     },
+     "touchi": {
+      "win": 3.0,
+      "ren2": 16.67
+     },
+     "motor": {
+      "no": 25,
+      "ren2": 30.77
+     },
+     "boat": {
+      "no": 40,
+      "ren2": 30.0
+     },
+     "session": [],
+     "exhibition": {
+      "tenjiTime": 6.87,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.01,
+      "tilt": 0.0,
+      "shinnyu": 5
+     }
+    },
+    {
+     "waku": 6,
+     "name": "笠置博之",
+     "regNo": "4538",
+     "class": "A1",
+     "branch": "大阪",
+     "age": 36,
+     "weightKg": 53,
+     "f": 1,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 6.04,
+      "ren2": 50.0
+     },
+     "touchi": {
+      "win": 5.43,
+      "ren2": 35.71
+     },
+     "motor": {
+      "no": 74,
+      "ren2": 34.23
+     },
+     "boat": {
+      "no": 36,
+      "ren2": 29.17
+     },
+     "session": [],
+     "exhibition": {
+      "tenjiTime": 6.78,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.18,
+      "tilt": 3.0,
+      "shinnyu": 6
+     }
+    }
+   ]
+  },
+  {
+   "venue": "若松",
+   "raceNo": 4,
+   "raceName": "予選",
+   "title": "若松夜王Ｓ２戦海属王決定戦ソフトバンクホークス杯（3日目）",
+   "deadline": "2026-12-03T16:35:00+09:00",
+   "deadlineLabel": "16:35",
+   "distance": "H1800m",
+   "weather": "気温19.0℃ 曇り 風速5m 水温16.0℃ 波高5cm（2R時点）",
+   "racers": [
+    {
+     "waku": 1,
+     "name": "冨田秀幸",
+     "regNo": "3519",
+     "class": "B1",
+     "branch": "愛知/愛知",
+     "age": 58,
+     "weightKg": 51,
+     "f": 1,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 4.17,
+      "ren2": 15.38
+     },
+     "touchi": {
+      "win": 4.44,
+      "ren2": 14.58
+     },
+     "motor": {
+      "no": 30,
+      "ren2": 0.0
+     },
+     "boat": {
+      "no": 34,
+      "ren2": 52.69
+     },
+     "session": [
+      "6",
+      "3",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "松本弓雄",
+     "regNo": "4390",
+     "class": "B1",
+     "branch": "徳島/高知",
+     "age": 40,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.21,
+     "zenkoku": {
+      "win": 3.95,
+      "ren2": 16.84
+     },
+     "touchi": {
+      "win": 4.24,
+      "ren2": 21.62
+     },
+     "motor": {
+      "no": 61,
+      "ren2": 0.0
+     },
+     "boat": {
+      "no": 39,
+      "ren2": 44.0
+     },
+     "session": [
+      "6",
+      "2",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "山本英志",
+     "regNo": "3888",
+     "class": "A2",
+     "branch": "東京/広島",
+     "age": 51,
+     "weightKg": 50,
+     "f": 1,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 5.66,
+      "ren2": 37.78
+     },
+     "touchi": {
+      "win": 5.74,
+      "ren2": 42.11
+     },
+     "motor": {
+      "no": 43,
+      "ren2": 0.0
+     },
+     "boat": {
+      "no": 53,
+      "ren2": 41.41
+     },
+     "session": [
+      "6",
+      "5",
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "北川潤二",
+     "regNo": "4199",
+     "class": "A1",
+     "branch": "愛知/愛知",
+     "age": 44,
+     "weightKg": 58,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 6.16,
+      "ren2": 45.16
+     },
+     "touchi": {
+      "win": 6.3,
+      "ren2": 43.48
+     },
+     "motor": {
+      "no": 47,
+      "ren2": 0.0
+     },
+     "boat": {
+      "no": 26,
+      "ren2": 44.86
+     },
+     "session": [
+      "2",
+      "2",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "井上恵一",
+     "regNo": "3627",
+     "class": "A2",
+     "branch": "福岡/福岡",
+     "age": 57,
+     "weightKg": 54,
+     "f": 1,
+     "l": 0,
+     "st": 0.18,
+     "zenkoku": {
+      "win": 3.97,
+      "ren2": 21.79
+     },
+     "touchi": {
+      "win": 5.11,
+      "ren2": 33.33
+     },
+     "motor": {
+      "no": 29,
+      "ren2": 0.0
+     },
+     "boat": {
+      "no": 20,
+      "ren2": 25.71
+     },
+     "session": [
+      "3",
+      "5",
+      "4",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "廣瀬真也",
+     "regNo": "4568",
+     "class": "B1",
+     "branch": "東京/神奈川",
+     "age": 38,
+     "weightKg": 51,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.14,
+      "ren2": 30.86
+     },
+     "touchi": {
+      "win": 6.14,
+      "ren2": 45.71
+     },
+     "motor": {
+      "no": 22,
+      "ren2": 14.29
+     },
+     "boat": {
+      "no": 23,
+      "ren2": 41.75
+     },
+     "session": [
+      "1",
+      "4",
+      "1"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "住之江",
+   "raceNo": 4,
+   "raceName": "予選",
+   "title": "ＢＴＳりんくう開設１４周年記念競走（3日目）",
+   "deadline": "2026-12-03T16:43:00+09:00",
+   "deadlineLabel": "16:43",
+   "distance": "H1800m",
+   "weather": "気温15.0℃ 雨 風速1m 水温13.0℃ 波高1cm（2R時点）",
+   "racers": [
+    {
+     "waku": 1,
+     "name": "為本智也",
+     "regNo": "5091",
+     "class": "B1",
+     "branch": "福井/石川",
+     "age": 26,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 6.23,
+      "ren2": 44.32
+     },
+     "touchi": {
+      "win": 6.3,
+      "ren2": 50.0
+     },
+     "motor": {
+      "no": 58,
+      "ren2": 40.54
+     },
+     "boat": {
+      "no": 65,
+      "ren2": 36.36
+     },
+     "session": [
+      "3",
+      "1",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "滝沢崚",
+     "regNo": "5077",
+     "class": "B1",
+     "branch": "埼玉/埼玉",
+     "age": 29,
+     "weightKg": 52,
+     "f": 1,
+     "l": 0,
+     "st": 0.2,
+     "zenkoku": {
+      "win": 2.59,
+      "ren2": 2.94
+     },
+     "touchi": {
+      "win": 3.92,
+      "ren2": 15.38
+     },
+     "motor": {
+      "no": 27,
+      "ren2": 36.73
+     },
+     "boat": {
+      "no": 38,
+      "ren2": 31.2
+     },
+     "session": [
+      "6",
+      "6",
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "鈴木柊介",
+     "regNo": "5385",
+     "class": "B1",
+     "branch": "静岡/静岡",
+     "age": 21,
+     "weightKg": 56,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 3.6,
+      "ren2": 16.25
+     },
+     "touchi": {
+      "win": 2.25,
+      "ren2": 6.25
+     },
+     "motor": {
+      "no": 54,
+      "ren2": 39.72
+     },
+     "boat": {
+      "no": 35,
+      "ren2": 32.03
+     },
+     "session": [
+      "4",
+      "4",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "西島義則",
+     "regNo": "3024",
+     "class": "B2",
+     "branch": "広島/島根",
+     "age": 65,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 7.36,
+      "ren2": 63.64
+     },
+     "touchi": {
+      "win": 7.21,
+      "ren2": 61.76
+     },
+     "motor": {
+      "no": 69,
+      "ren2": 31.76
+     },
+     "boat": {
+      "no": 61,
+      "ren2": 30.66
+     },
+     "session": [
+      "5",
+      "2",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "山一鉄也",
+     "regNo": "3514",
+     "class": "A2",
+     "branch": "福岡/福岡",
+     "age": 59,
+     "weightKg": 51,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.6,
+      "ren2": 38.02
+     },
+     "touchi": {
+      "win": 6.1,
+      "ren2": 50.0
+     },
+     "motor": {
+      "no": 11,
+      "ren2": 40.0
+     },
+     "boat": {
+      "no": 64,
+      "ren2": 31.39
+     },
+     "session": [
+      "1",
+      "2",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "廣瀬将亨",
+     "regNo": "4040",
+     "class": "A2",
+     "branch": "兵庫/兵庫",
+     "age": 47,
+     "weightKg": 58,
+     "f": 1,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 6.28,
+      "ren2": 39.64
+     },
+     "touchi": {
+      "win": 6.0,
+      "ren2": 26.32
+     },
+     "motor": {
+      "no": 62,
+      "ren2": 34.04
+     },
+     "boat": {
+      "no": 63,
+      "ren2": 33.04
+     },
+     "session": [
+      "4",
+      "2",
+      "3"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "大村",
+   "raceNo": 4,
+   "raceName": "予選",
+   "title": "ＰａｙＰａｙ銀行杯（初日）",
+   "deadline": "2026-12-03T16:51:00+09:00",
+   "deadlineLabel": "16:51",
+   "distance": "H1800m",
+   "weather": "気温19.0℃ 晴 風速2m 水温17.0℃ 波高1cm（2R時点）",
+   "racers": [
+    {
+     "waku": 1,
+     "name": "近藤稔也",
+     "regNo": "3477",
+     "class": "B1",
+     "branch": "徳島/徳島",
+     "age": 56,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 3.87,
+      "ren2": 16.67
+     },
+     "touchi": {
+      "win": 3.8,
+      "ren2": 9.76
+     },
+     "motor": {
+      "no": 54,
+      "ren2": 30.58
+     },
+     "boat": {
+      "no": 54,
+      "ren2": 31.07
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "安東幸治",
+     "regNo": "4122",
+     "class": "A2",
+     "branch": "福岡/福岡",
+     "age": 45,
+     "weightKg": 57,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.77,
+      "ren2": 35.04
+     },
+     "touchi": {
+      "win": 5.71,
+      "ren2": 33.87
+     },
+     "motor": {
+      "no": 27,
+      "ren2": 30.08
+     },
+     "boat": {
+      "no": 52,
+      "ren2": 32.2
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "前田翔",
+     "regNo": "5089",
+     "class": "A1",
+     "branch": "愛知/愛知",
+     "age": 26,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 7.35,
+      "ren2": 59.78
+     },
+     "touchi": {
+      "win": 5.94,
+      "ren2": 41.94
+     },
+     "motor": {
+      "no": 22,
+      "ren2": 28.57
+     },
+     "boat": {
+      "no": 82,
+      "ren2": 30.91
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "山田真聖",
+     "regNo": "5067",
+     "class": "B1",
+     "branch": "山口/山口",
+     "age": 28,
+     "weightKg": 58,
+     "f": 1,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 4.41,
+      "ren2": 28.75
+     },
+     "touchi": {
+      "win": 4.5,
+      "ren2": 25.0
+     },
+     "motor": {
+      "no": 26,
+      "ren2": 33.62
+     },
+     "boat": {
+      "no": 13,
+      "ren2": 27.0
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "荒川健太",
+     "regNo": "4049",
+     "class": "A2",
+     "branch": "三重/三重",
+     "age": 46,
+     "weightKg": 57,
+     "f": 1,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.57,
+      "ren2": 33.91
+     },
+     "touchi": {
+      "win": 5.67,
+      "ren2": 33.33
+     },
+     "motor": {
+      "no": 18,
+      "ren2": 32.76
+     },
+     "boat": {
+      "no": 84,
+      "ren2": 33.33
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "福嶋智之",
+     "regNo": "4054",
+     "class": "B1",
+     "branch": "岡山/岡山",
+     "age": 48,
+     "weightKg": 53,
+     "f": 1,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 4.14,
+      "ren2": 15.28
+     },
+     "touchi": {
+      "win": 5.0,
+      "ren2": 42.86
+     },
+     "motor": {
+      "no": 15,
+      "ren2": 22.5
+     },
+     "boat": {
+      "no": 16,
+      "ren2": 33.96
+     },
+     "session": [],
+     "exhibition": null
+    }
+   ]
+  }
+ ],
+ "weights": {
+  "zenkokuWin": 20,
+  "zenkokuRen2": 8,
+  "touchiWin": 10,
+  "motor": 15,
+  "boat": 5,
+  "st": 10,
+  "session": 10,
+  "exhibition": 15,
+  "waku": [
+   7,
+   5.5,
+   4.5,
+   3.5,
+   2.5,
+   1.5
+  ]
+ },
+ "modelVersion": "v2"
+};
+
+var SOURCES = [
+"https://kosukesss1112-hub.github.io/boatrace-data/data.json",
+"https://raw.githubusercontent.com/kosukesss1112-hub/boatrace-data/main/data.json",
+"https://cdn.jsdelivr.net/gh/kosukesss1112-hub/boatrace-data@main/data.json"
+];
+var DEFAULT_WEIGHTS = { zenkokuWin:20, zenkokuRen2:8, touchiWin:10, motor:15, boat:5, st:10, session:10, exhibition:15, waku:[7,5.5,4.5,3.5,2.5,1.5]};
+
+var state = {
+data: null, // 現在表示中のデータ
+dataIsSnapshot: true, // スナップショット表示中か
+lastFetchOkAt: null, // 最後に取得成功した時刻(ms)
+lastFetchOk: null, // 直近の取得成否 true/false/null
+fetching: false,
+nextIn: 60, // 次回自動取得まで秒
+filterVenue: "all",
+expanded: {}, // raceId|waku -> true
+ktype: {}, // raceId -> 買い目タイプ honmei/balance/ana
+openKey: "" // 締切前/済みの振り分けキー（変化検知用）
+};
+
+/* ---------- ユーティリティ ---------- */
+function $(id){ return document.getElementById(id);}
+function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function clamp(v,a,b){ return Math.max(a, Math.min(b, v));}
+function pad2(n){ return (n<10?"0":"")+n;}
+function fmtClock(d){ return pad2(d.getHours())+":"+pad2(d.getMinutes())+":"+pad2(d.getSeconds());}
+function fmtHM(iso){
+var d = new Date(iso); if(isNaN(d)) return "--:--";
+return (d.getMonth()+1)+"/"+d.getDate()+" "+pad2(d.getHours())+":"+pad2(d.getMinutes());
+}
+function fmtDur(sec){
+sec = Math.max(0, Math.floor(sec));
+var h = Math.floor(sec/3600), m = Math.floor((sec%3600)/60), s = sec%60;
+if(h>0) return h+"時間"+m+"分"+s+"秒";
+if(m>0) return m+"分"+s+"秒";
+return s+"秒";
+}
+function fmtRemain(ms){
+if(ms<=0) return "締切";
+var sec = Math.floor(ms/1000);
+var h = Math.floor(sec/3600), m = Math.floor((sec%3600)/60), s = sec%60;
+if(h>0) return "残り"+h+":"+pad2(m)+":"+pad2(s);
+return "残り"+m+":"+pad2(s);
+}
+var toastTimer = null;
+function toast(msg){
+var t = $("toast"); t.textContent = msg; t.classList.add("show");
+clearTimeout(toastTimer);
+toastTimer = setTimeout(function(){ t.classList.remove("show");}, 2600);
+}
+
+/* ---------- AIスコア計算 ---------- */
+function getWeights(data){
+var w = (data && data.weights)? data.weights: null;
+if(!w) return DEFAULT_WEIGHTS;
+var out = {};
+for(var k in DEFAULT_WEIGHTS){
+if(k==="waku"){ out.waku = (w.waku && w.waku.length===6)? w.waku: DEFAULT_WEIGHTS.waku;}
+else out[k] = (typeof w[k]==="number")? w[k]: DEFAULT_WEIGHTS[k];
+}
+return out;
+}
+
+var EX_KEYS = ["tenjiTime","shukaiTime","mawariashiTime"];
+function computeRace(race, W){
+var racers = race.racers || [];
+// 展示：艇ごとの相対評価（0..1）を先に計算
+var exRatio = racers.map(function(){ return null;});
+var ranges = EX_KEYS.map(function(key){
+var vals = [];
+racers.forEach(function(r){ if(r.exhibition && typeof r.exhibition[key]==="number") vals.push(r.exhibition[key]);});
+if(!vals.length) return null;
+return { min: Math.min.apply(null,vals), max: Math.max.apply(null,vals)};
+});
+racers.forEach(function(r, i){
+if(!r.exhibition){ exRatio[i] = null; return;}
+var rs = [];
+EX_KEYS.forEach(function(key, ki){
+var v = r.exhibition[key], rg = ranges[ki];
+if(typeof v==="number" && rg){
+rs.push(rg.max===rg.min? 0.5: (rg.max - v)/(rg.max - rg.min));
+}
+});
+exRatio[i] = rs.length? rs.reduce(function(a,b){return a+b;},0)/rs.length: null;
+});
+
+var scored = racers.map(function(r, i){
+var parts = {};
+parts.zenkokuWin = clamp((r.zenkoku? r.zenkoku.win||0: 0)/8.5, 0, 1) * W.zenkokuWin;
+parts.zenkokuRen2 = clamp((r.zenkoku? r.zenkoku.ren2||0: 0)/65, 0, 1) * W.zenkokuRen2;
+parts.touchiWin = clamp((r.touchi? r.touchi.win||0: 0)/8.5, 0, 1) * W.touchiWin;
+parts.motor = clamp((r.motor? r.motor.ren2||0: 0)/50, 0, 1) * W.motor;
+parts.boat = clamp((r.boat? r.boat.ren2||0: 0)/50, 0, 1) * W.boat;
+if(typeof r.st === "number") parts.st = clamp((0.25 - r.st)/0.15, 0, 1) * W.st;
+else parts.st = W.st/2;
+var sess = r.session || [];
+if(sess.length){
+var sum = 0;
+sess.forEach(function(s){
+var n = parseFloat(s);
+sum += isNaN(n)? 6: n;
+});
+var avg = sum/sess.length;
+parts.session = clamp((6.5 - avg)/5.5, 0, 1) * W.session;
+} else parts.session = W.session/2;
+if(!r.exhibition || exRatio[i]===null) parts.exhibition = W.exhibition/2;
+else parts.exhibition = exRatio[i] * W.exhibition;
+parts.waku = W.waku[(r.waku||1)-1] || 0;
+var total = 0; for(var k in parts) total += parts[k];
+return { racer:r, parts:parts, score: total, exRatio: exRatio[i]};
+});
+scored.sort(function(a,b){ return b.score - a.score || a.racer.waku - b.racer.waku;});
+var marks = ["◎","○","▲","△","",""];
+var maxScore = scored.length? scored[0].score: 0;
+var denom = 0;
+scored.forEach(function(s){ s._e = Math.exp((s.score - maxScore)/12); denom += s._e;});
+scored.forEach(function(s, idx){
+s.rank = idx+1;
+s.mark = marks[idx] || "";
+s.prob = denom>0? s._e/denom*100: 0;
+});
+return scored;
+}
+
+function sessionAvg(r){
+var sess = r.session || [];
+if(!sess.length) return null;
+var sum = 0;
+sess.forEach(function(s){ var n = parseFloat(s); sum += isNaN(n)?6:n;});
+return sum/sess.length;
+}
+
+/* 評価コメント生成 */
+function buildComment(sc, scored, race){
+var r = sc.racer, pts = [];
+function isBest(fn, mode){
+var vals = scored.map(function(s){ return fn(s.racer);}).filter(function(v){ return typeof v==="number";});
+if(!vals.length) return false;
+var target = mode==="min"? Math.min.apply(null,vals): Math.max.apply(null,vals);
+return fn(r) === target;
+}
+if(r.waku===1) pts.push("1コースから主導権を握れる枠順");
+if(isBest(function(x){ return x.zenkoku? x.zenkoku.win: null;})) pts.push("全国勝率は全艇トップ");
+if(isBest(function(x){ return x.touchi? x.touchi.win: null;})) pts.push("当地勝率が高く水面との相性が良い");
+if(isBest(function(x){ return x.motor? x.motor.ren2: null;})) pts.push("モーター2連率が最上位で機力に裏付けがある");
+if(isBest(function(x){ return x.st;}, "min")) pts.push("平均STが速くスタートで先行できる");
+if(r.exhibition && typeof r.exhibition.tenjiTime==="number" &&
+isBest(function(x){ return x.exhibition? x.exhibition.tenjiTime: null;}, "min")) pts.push("展示タイム最速で直前気配も上々");
+var avg = sessionAvg(r);
+if(avg!==null && avg<=2.5) pts.push("今節の平均着順"+avg.toFixed(1)+"と好調を維持");
+if(sc.exRatio!==null && sc.exRatio>=0.8 && pts.length<3) pts.push("展示の足色は上位評価");
+var neg = [];
+if((r.f||0)>=1) neg.push("F"+r.f+"持ちでスタートは慎重になりがち");
+if((r.l||0)>=1) neg.push("L"+r.l+"の減点歴あり");
+if(avg!==null && avg>=4.5) neg.push("今節は着順がまとまっていない");
+if(r.waku>=5) neg.push("外枠でコース取りが鍵になる");
+var txt = pts.length? pts.slice(0,3).join("。")+"。": "大きな強調材料はないが、スコア要素は平均的にまとまっている。";
+if(neg.length) txt += "一方で、"+neg.slice(0,2).join("、")+"点は割り引いて見たい。";
+if(sc.rank===1) txt += "総合スコアは全艇トップで、本命評価とした。";
+else if(sc.rank===2) txt += "本命に次ぐ評価で、逆転も十分ある。";
+else if(sc.rank===3) txt += "3番手評価。展開ひとつで浮上できる。";
+else if(sc.rank===4) txt += "押さえ評価。ヒモ穴として警戒したい。";
+return txt;
+}
+
+/* ---------- 根拠タグ ---------- */
+/* そのレース内で実際に最上位の項目だけを、スコア寄与の大きい順に最大3つ */
+function factorTags(sc, scored){
+var r = sc.racer;
+function isTop(fn, mode){
+var vals = scored.map(function(s){ return fn(s.racer);}).filter(function(v){ return typeof v==="number";});
+if(!vals.length) return false;
+var t = mode==="min"? Math.min.apply(null,vals): Math.max.apply(null,vals);
+var v = fn(r);
+return typeof v==="number" && v===t;
+}
+function exVal(x, key){ return x.exhibition? x.exhibition[key]: null;}
+var cands = [];
+function add(part, label, a, b, ok){ if(ok) cands.push({ part:part, label:label, a:a, b:b, val: sc.parts[part]||0});}
+add("exhibition","展示タイム最速","展示タイムは場内最速","展示タイムも場内最速", isTop(function(x){ return exVal(x,"tenjiTime");}, "min"));
+add("exhibition","周回タイム最速","周回タイムは場内最速","周回タイムも場内最速", isTop(function(x){ return exVal(x,"shukaiTime");}, "min"));
+add("exhibition","回り足タイム最速","回り足タイムは場内最速","回り足タイムも場内最速", isTop(function(x){ return exVal(x,"mawariashiTime");}, "min"));
+add("exhibition","直線タイム最速","直線タイムは場内最速","直線タイムも場内最速", isTop(function(x){ return exVal(x,"chokusenTime");}, "min"));
+add("zenkokuWin","全国勝率トップ","全国勝率は場内トップ","全国勝率も場内トップ", !!(r.zenkoku && r.zenkoku.win>0) && isTop(function(x){ return x.zenkoku? x.zenkoku.win: null;}));
+add("zenkokuRen2","全国2連率トップ","全国2連率は場内トップ","全国2連率も場内トップ", !!(r.zenkoku && r.zenkoku.ren2>0) && isTop(function(x){ return x.zenkoku? x.zenkoku.ren2: null;}));
+add("touchiWin","当地勝率1位","当地勝率は場内1位","当地勝率も場内1位", !!(r.touchi && r.touchi.win>0) && isTop(function(x){ return x.touchi? x.touchi.win: null;}));
+add("motor","モーター2連率トップ","モーター2連率は場内トップ","モーター2連率も場内トップ", !!(r.motor && r.motor.ren2>0) && isTop(function(x){ return x.motor? x.motor.ren2: null;}));
+add("boat","ボート2連率トップ","ボート2連率は場内トップ","ボート2連率も場内トップ", !!(r.boat && r.boat.ren2>0) && isTop(function(x){ return x.boat? x.boat.ren2: null;}));
+add("st","平均ST最速","平均STは場内最速","平均STも場内最速", isTop(function(x){ return x.st;}, "min"));
+var avg = sessionAvg(r);
+add("session","今節成績 好調","今節成績は好調","今節成績も好調", avg!==null && avg<=3.0 && isTop(function(x){ return sessionAvg(x);}, "min"));
+cands.sort(function(x,y){ return y.val - x.val;});
+var seen = {}, out = [];
+cands.forEach(function(c){ if(!seen[c.part]){ seen[c.part]=1; out.push(c);}});
+return out.slice(0,3);
+}
+
+/* ◎の理由（上位の根拠を組み合わせて1〜2文を自動生成） */
+function honmeiReason(sc, scored){
+var tags = factorTags(sc, scored);
+var r = sc.racer;
+var head;
+if(tags.length>=2) head = tags[0].a + "で、" + tags[1].b + "。";
+else if(tags.length===1) head = tags[0].a + "。";
+else head = "総合スコアは場内トップ。";
+var close;
+if(r.waku===1) close = "逃げ・先マイの両面で軸に最適。";
+else if(r.waku===2) close = "差し・まくりの両面で軸に最適。";
+else if(r.waku===3) close = "まくり・差しの両面で軸に最適。";
+else if(r.waku===4) close = "カド受けの位置からでも軸に最適。";
+else close = "外枠からでも軸に据えたい評価。";
+return head + close;
+}
+
+/* ---------- 自信度・荒れ度 ---------- */
+function raceMeta(scored, race){
+var stars = 1, diff = 0;
+if(scored.length>=2){
+diff = scored[0].score - scored[1].score;
+stars = diff>=8? 5: diff>=5? 4: diff>=3? 3: diff>=1.5? 2: 1;
+}
+var pts = 0;
+var one = null;
+scored.forEach(function(s){ if(s.racer.waku===1) one = s;});
+if(one){ if(one.rank===1) pts -= 1; else if(one.rank>=3) pts += 2;}
+if(scored.length>=4 && scored[0].score - scored[3].score <= 3) pts += 2;
+var tv = [];
+(race.racers||[]).forEach(function(r){ if(r.exhibition && typeof r.exhibition.tenjiTime==="number") tv.push(r.exhibition.tenjiTime);});
+if(tv.length>=2 && Math.max.apply(null,tv) - Math.min.apply(null,tv) >= 0.15) pts += 1;
+return { stars: stars, diff: diff, are: pts>=3? "高": pts>=1? "中": "低"};
+}
+function starsStr(n){ var s = ""; for(var i=0;i<5;i++) s += i<n? "★": "☆"; return s;}
+function areCls(are){ return are==="高"? "high": are==="中"? "mid": "low";}
+
+/* ---------- 直前アラート ---------- */
+function raceExBests(race){
+var tenji = null, st = null;
+(race.racers||[]).forEach(function(r){
+if(!r.exhibition) return;
+if(typeof r.exhibition.tenjiTime==="number") tenji = tenji===null? r.exhibition.tenjiTime: Math.min(tenji, r.exhibition.tenjiTime);
+if(typeof r.exhibition.tenjiSt==="number") st = st===null? r.exhibition.tenjiSt: Math.min(st, r.exhibition.tenjiSt);
+});
+return { tenji: tenji, st: st};
+}
+function alertBadges(r, bests){
+var out = [];
+if(!r.exhibition) return out;
+var ex = r.exhibition;
+if(typeof ex.tenjiTime==="number" && bests.tenji!==null && ex.tenjiTime===bests.tenji && r.waku!==1) out.push({ label:"まくり注意", cls:"makuri"});
+if(typeof ex.shinnyu==="number" && ex.shinnyu!==r.waku) out.push({ label:"前づけ", cls:"mae"});
+if(typeof ex.tilt==="number" && ex.tilt>=0.5) out.push({ label:"チルト跳ね", cls:"tilt"});
+if(typeof ex.tenjiSt==="number" && bests.st!==null && ex.tenjiSt===bests.st) out.push({ label:"ST最速", cls:"st"});
+return out;
+}
+function badgesHtml(list){
+return list.map(function(b){ return '<span class="abadge '+b.cls+'">'+b.label+'</span>';}).join("");
+}
+
+/* 3連単フォーメーション生成（順位インデックス指定） */
+function kaimeCombos(scored, first, second, third){
+var w = scored.map(function(s){ return s.racer.waku;});
+var out = [];
+first.forEach(function(a){
+second.forEach(function(b){
+if(b===a) return;
+third.forEach(function(c){
+if(c===a || c===b) return;
+out.push(w[a]+"-"+w[b]+"-"+w[c]);
+});
+});
+});
+return out;
+}
+
+/* 3連単 */
+function kaimeList(scored){
+var w = scored.map(function(s){ return s.racer.waku;});
+var honmei = [];
+if(w.length>=4){
+[1,2,3].forEach(function(a){
+[1,2,3].forEach(function(b){
+if(a!==b) honmei.push(w[0]+"-"+w[a]+"-"+w[b]);
+});
+});
+}
+var form = [];
+var first=[0,1], second=[0,1,2], third=[0,1,2,3];
+first.forEach(function(a){
+second.forEach(function(b){
+if(b===a) return;
+third.forEach(function(c){
+if(c===a||c===b) return;
+form.push(w[a]+"-"+w[b]+"-"+w[c]);
+});
+});
+});
+return { honmei: honmei, form: form};
+}
+
+function raceId(race){ return race.venue+"_"+race.raceNo+"_"+race.deadline;}
+function raceAnchor(race){ return "race-"+race.venue+"-"+race.raceNo+"-"+String(race.deadline).replace(/[^0-9]/g,"");}
+
+/* ---------- 描画 ---------- */
+function renderAll(){
+var data = state.data;
+if(!data){ return;}
+var W = getWeights(data);
+var now = Date.now();
+var races = (data.races||[]).slice().sort(function(a,b){ return new Date(a.deadline)-new Date(b.deadline);});
+var open = races.filter(function(r){ return new Date(r.deadline).getTime() > now;});
+var closed = races.filter(function(r){ return new Date(r.deadline).getTime() <= now;});
+state.openKey = open.map(raceId).join(",")+"|"+closed.map(raceId).join(",");
+
+/* フィルタ */
+var venues = [];
+races.forEach(function(r){ if(venues.indexOf(r.venue)<0) venues.push(r.venue);});
+if(state.filterVenue!=="all" && venues.indexOf(state.filterVenue)<0) state.filterVenue = "all";
+var fHtml = '<button type="button" data-venue="all" class="'+(state.filterVenue==="all"?"on":"")+'">全場</button>';
+venues.forEach(function(v){
+fHtml += '<button type="button" data-venue="'+esc(v)+'" class="'+(state.filterVenue===v?"on":"")+'">'+esc(v)+'</button>';
+});
+$("filter").innerHTML = fHtml;
+
+function match(r){ return state.filterVenue==="all" || r.venue===state.filterVenue;}
+var openF = open.filter(match), closedF = closed.filter(match);
+
+$("openCnt").textContent = openF.length+"レース";
+$("closedCnt").textContent = closedF.length+"レース";
+
+/* サマリー */
+if(!openF.length){
+$("openList").innerHTML = '<div class="empty">いま買えるレースはありません（全レース締切済み、または対象場のレースがありません）。</div>';
+} else {
+$("openList").innerHTML = openF.map(function(r){
+var scored = computeRace(r, W);
+var top = scored[0], km = kaimeList(scored);
+var meta = raceMeta(scored, r);
+var remain = new Date(r.deadline).getTime() - now;
+return '<button type="button" class="sum-card" data-goto="'+raceAnchor(r)+'">'
++ '<span class="sum-top"><span class="sum-venue">'+esc(r.venue)+'</span>'
++ '<span class="sum-rno">'+r.raceNo+'R</span>'
++ '<span class="sum-name">'+esc(r.raceName||"")+'</span>'
++ '<span class="count-chip'+(remain<5*60*1000?" soon":"")+'" data-countdown="'+esc(r.deadline)+'">'+fmtRemain(remain)+'</span></span>'
++ '<span class="sum-honmei"><span><span class="mark m1">◎</span> <span class="waku w'+top.racer.waku+'">'+top.racer.waku+'</span> '+esc(top.racer.name)+'（'+top.score.toFixed(1)+'点）</span>'
++ '<span class="sum-kaime">3連単 本命：'+km.honmei.join(" ／ ")+'</span></span>'
++ '<span class="sum-meta">自信度 <span class="stars">'+starsStr(meta.stars)+'</span>（2位との差 '+meta.diff.toFixed(1)+'点）・荒れ度 <span class="are-'+areCls(meta.are)+'">'+meta.are+'</span></span>'
++ '</button>';
+}).join("");
+}
+
+/* 詳細（締切前→締切済みの順） */
+var detailRaces = openF.concat(closedF);
+if(!detailRaces.length){
+$("detailList").innerHTML = '<div class="empty">表示できるレースがありません。</div>';
+} else {
+$("detailList").innerHTML = detailRaces.map(function(r){
+return raceCard(r, W, new Date(r.deadline).getTime() <= now);
+}).join("");
+}
+
+if(!closedF.length){
+$("closedList").innerHTML = '<div class="empty">締切済みのレースはまだありません。</div>';
+} else {
+$("closedList").innerHTML = closedF.map(function(r){
+return '<button type="button" class="sum-card" data-goto="'+raceAnchor(r)+'">'
++ '<span class="sum-top"><span class="sum-venue">'+esc(r.venue)+'</span>'
++ '<span class="sum-rno">'+r.raceNo+'R</span>'
++ '<span class="sum-name">'+esc(r.raceName||"")+'</span>'
++ '<span class="count-chip">締切 '+esc(r.deadlineLabel||"")+'</span></span></button>';
+}).join("");
+}
+
+/* パネル・チップ */
+$("updAt").textContent = data.updatedAt? fmtHM(data.updatedAt): "--:--";
+$("srcLabel").textContent = data.source || "―";
+$("modelLabel").textContent = data.modelVersion? ("AI予想モデル "+data.modelVersion): "―";
+var venuesCnt = venues.length;
+var dateLbl = data.updatedAt? ((new Date(data.updatedAt).getMonth()+1)+"/"+new Date(data.updatedAt).getDate()): "―";
+$("chipTarget").textContent = "対象："+dateLbl+"・"+venuesCnt+"場 "+races.length+"レース";
+updatePanel();
+}
+
+function raceCard(race, W, isClosed){
+var scored = computeRace(race, W);
+var meta = raceMeta(scored, race);
+var exBests = raceExBests(race);
+var byWaku = {};
+scored.forEach(function(s){ byWaku[s.racer.waku] = s;});
+var ordered = (race.racers||[]).slice().sort(function(a,b){ return a.waku-b.waku;});
+var km = kaimeList(scored);
+var remain = new Date(race.deadline).getTime() - Date.now();
+var id = raceAnchor(race);
+
+var h = '<article class="race'+(isClosed?" closed":"")+'" id="'+id+'">';
+h += '<div class="race-head"><div class="row1">'
++ '<span class="race-venue">'+esc(race.venue)+'</span>'
++ '<span class="race-rno">'+race.raceNo+'R</span>'
++ '<span class="race-name">'+esc(race.raceName||"")+'</span>'
++ (isClosed? '<span class="race-closed-badge">締切済み</span>': '')
++ '</div>'
++ (race.title? '<div class="race-title">'+esc(race.title)+'</div>': '')
++ '<div class="row2"><span class="race-deadline">締切 '+esc(race.deadlineLabel||"")+'</span>'
++ (isClosed? '': '<span class="race-count'+(remain<5*60*1000?" soon":"")+'" data-countdown="'+esc(race.deadline)+'">'+fmtRemain(remain)+'</span>')
++ (race.distance? '<span class="race-dist">'+esc(race.distance)+'</span>': '')
++ '<span class="mchip">自信度 <span class="stars">'+starsStr(meta.stars)+'</span></span>'
++ '<span class="mchip are-'+areCls(meta.are)+'">荒れ度 '+meta.are+'</span>'
++ '<button type="button" class="btn-share" data-share="'+id+'">シェア</button>'
++ '</div></div>';
+
+h += '<div class="race-body">';
+/* AI予想ランキング */
+h += '<h3 class="blk">AI予想<span class="sub">スコア順（100点満点）</span></h3>';
+scored.forEach(function(s){
+var r = s.racer;
+var ftags = factorTags(s, scored);
+var abdg = alertBadges(r, exBests);
+h += '<div class="rank-row'+(s.rank===1?" top":"")+'">'
++ '<span class="mark m'+s.rank+'">'+esc(s.mark||"・")+'</span>'
++ '<span class="waku w'+r.waku+'">'+r.waku+'</span>'
++ '<span><span class="rank-name">'+esc(r.name)+'</span><br /><span class="rank-meta">'+esc(r.class||"")+'／'+esc(r.branch||"")+'／登録'+esc(r.regNo||"")+'</span>'
++ (ftags.length? '<span class="ftags">'+ftags.map(function(t){ return '<span class="ftag">'+t.label+'</span>';}).join("")+'</span>': '')
++ (abdg.length? '<span class="abadges">'+badgesHtml(abdg)+'</span>': '')
++ '</span>'
++ '<span class="rank-right"><span class="rank-score">'+s.score.toFixed(1)+'<small>点</small></span><br /><span class="rank-prob">1着率の目安 '+s.prob.toFixed(0)+'%</span></span>'
++ '</div>'
++ '<div class="bar"><i style="width:'+clamp(s.score,0,100).toFixed(1)+'%"></i></div>';
+});
+
+/* ◎の根拠 */
+if(scored.length){
+h += '<div class="reason"><div class="r-lbl">◎ '+esc(scored[0].racer.name)+' の根拠</div>'+esc(honmeiReason(scored[0], scored))+'</div>';
+}
+
+/* 買い目（タイプ切替） */
+var kRid = raceId(race);
+var kt = state.ktype[kRid] || "honmei";
+h += '<div class="ktabs" role="tablist" aria-label="予想タイプ">'
++ '<button type="button" data-ktype="honmei" data-krace="'+esc(kRid)+'" class="'+(kt==="honmei"?"on":"")+'">本命</button>'
++ '<button type="button" data-ktype="balance" data-krace="'+esc(kRid)+'" class="'+(kt==="balance"?"on":"")+'">バランス</button>'
++ '<button type="button" data-ktype="ana" data-krace="'+esc(kRid)+'" class="'+(kt==="ana"?"on":"")+'">穴</button>'
++ '</div>';
+if(kt==="balance"){
+var bal = kaimeCombos(scored, [0,1,2], [0,1,2], [0,1,2,3]);
+h += '<div class="kaime"><div class="k-lbl">3連単・バランス<span>1着◎○▲／2着◎○▲／3着◎○▲△（'+bal.length+'点）</span></div><div class="k-list">'
++ bal.map(function(k){ return '<span class="k-item">'+k+'</span>';}).join("") + '</div></div>';
+} else if(kt==="ana"){
+var ana = kaimeCombos(scored, [2,3], [0], [0,1,2,3]);
+h += '<div class="kaime"><div class="k-lbl">3連単・穴<span>1着▲△／2着◎／3着◎○▲△（'+ana.length+'点）</span></div><div class="k-list">'
++ ana.map(function(k){ return '<span class="k-item">'+k+'</span>';}).join("") + '</div></div>';
+h += '<p class="kaime-note">'
++ (meta.are==="高"
+? 'このレースは<b>荒れ度：高</b>です。◎を2着に固定し、▲△の1着で高配当を狙う買い方です。'
+: '荒れ度が高いレース向けの買い方です（このレースの荒れ度：'+meta.are+'）。◎を2着に固定し、▲△の1着で高配当を狙います。')
++ '</p>';
+} else {
+h += '<div class="kaime"><div class="k-lbl">3連単・本命6点<span>◎→○▲△→○▲△</span></div><div class="k-list">'
++ km.honmei.map(function(k){ return '<span class="k-item">'+k+'</span>';}).join("") + '</div></div>';
+h += '<div class="kaime"><div class="k-lbl">3連単・フォーメーション<span>1着◎○／2着◎○▲／3着◎○▲△（'+km.form.length+'点）</span></div><div class="k-list">'
++ km.form.map(function(k){ return '<span class="k-item">'+k+'</span>';}).join("") + '</div></div>';
+}
+
+/* 出走表 */
+h += '<div class="tbl-wrap"><h3 class="blk">出走表・比較<span class="sub">各列の最良値は赤太字／選手行タップで詳細</span></h3>';
+var best = {
+zw: bestOf(ordered, function(r){ return r.zenkoku? r.zenkoku.win: null;}, "max"),
+zr: bestOf(ordered, function(r){ return r.zenkoku? r.zenkoku.ren2: null;}, "max"),
+tw: bestOf(ordered, function(r){ return r.touchi? r.touchi.win: null;}, "max"),
+st: bestOf(ordered, function(r){ return r.st;}, "min"),
+mo: bestOf(ordered, function(r){ return r.motor? r.motor.ren2: null;}, "max"),
+bo: bestOf(ordered, function(r){ return r.boat? r.boat.ren2: null;}, "max"),
+sa: bestOf(ordered, function(r){ return sessionAvg(r);}, "min")
+};
+h += '<table class="cmp"><colgroup><col style="width:26px" /><col style="width:76px" /><col /><col /><col /><col /><col /><col /><col /></colgroup>'
++ '<thead><tr><th>枠</th><th style="text-align:left">選手</th><th>全国<br />勝率</th><th>全国<br />2連率</th><th>当地<br />勝率</th><th>平均<br />ST</th><th>モーター<br />2連率</th><th>ボート<br />2連率</th><th>今節<br />平均</th></tr></thead><tbody>';
+ordered.forEach(function(r){
+var s = byWaku[r.waku];
+var isTop = s && s.rank===1;
+var rid = raceId(race)+"|"+r.waku;
+var openDetail =!!state.expanded[rid];
+h += '<tr class="racer-row'+(isTop?" top-row":"")+'" data-expand="'+esc(rid)+'">'
++ '<td><span class="waku w'+r.waku+'">'+r.waku+'</span></td>'
++ '<td class="nm"><span class="racer-name-cell">'+(s&&s.mark? '<span class="mark m'+s.rank+'">'+s.mark+'</span> ': '')+esc(r.name)+'</span><span class="racer-sub">'+esc(r.class||"")+' '+esc(r.branch||"")+' <span class="expand-hint">'+(openDetail?"▲閉じる":"▼詳細")+'</span></span></td>'
++ cell(r.zenkoku? r.zenkoku.win: null, best.zw, 2)
++ cell(r.zenkoku? r.zenkoku.ren2: null, best.zr, 1)
++ cell(r.touchi? r.touchi.win: null, best.tw, 2)
++ cell(r.st, best.st, 2)
++ cell(r.motor? r.motor.ren2: null, best.mo, 1)
++ cell(r.boat? r.boat.ren2: null, best.bo, 1)
++ cell(sessionAvg(r), best.sa, 1)
++ '</tr>';
+if(openDetail && s){
+h += '<tr><td colspan="9" style="text-align:left;padding:4px 2px 10px;">' + detailHtml(race, s, scored, W) + '</td></tr>';
+}
+});
+h += '</tbody></table></div>';
+
+/* 展示・直前情報 */
+h += exhibitionHtml(race, ordered);
+
+h += '</div></article>';
+return h;
+}
+
+function bestOf(list, fn, mode){
+var vals = list.map(fn).filter(function(v){ return typeof v==="number";});
+if(!vals.length) return null;
+return mode==="min"? Math.min.apply(null,vals): Math.max.apply(null,vals);
+}
+function cell(v, best, dec){
+if(typeof v!=="number") return '<td>―</td>';
+var cls = (best!==null && v===best)? ' class="best"': '';
+return '<td'+cls+'>'+v.toFixed(dec)+'</td>';
+}
+
+function detailHtml(race, s, scored, W){
+var r = s.racer;
+var sessTxt = (r.session&&r.session.length)? r.session.join("・"): "データなし（中立評価）";
+var labels = [
+["zenkokuWin","全国勝率", W.zenkokuWin],
+["zenkokuRen2","全国2連率", W.zenkokuRen2],
+["touchiWin","当地勝率", W.touchiWin],
+["motor","モーター", W.motor],
+["boat","ボート", W.boat],
+["st","平均ST", W.st],
+["session","今節成績", W.session],
+["exhibition","展示評価", W.exhibition],
+["waku","枠番", W.waku[0]]
+];
+var bd = labels.map(function(L){
+var v = s.parts[L[0]];
+var mx = L[0]==="waku"? W.waku[0]: L[2];
+var pct = mx>0? clamp(v/mx*100,0,100): 0;
+return '<div class="bd-row"><span class="bd-lbl">'+L[1]+'</span><span class="bd-bar"><i style="width:'+pct.toFixed(0)+'%"></i></span><span class="bd-val">'+v.toFixed(1)+' / '+mx.toFixed(1)+'</span></div>';
+}).join("");
+return '<div class="detail">'
++ '<div class="d-grid">'
++ '<span>登録番号 <b>'+esc(r.regNo||"―")+'</b></span>'
++ '<span>級別 <b>'+esc(r.class||"―")+'</b></span>'
++ '<span>支部 <b>'+esc(r.branch||"―")+'</b></span>'
++ '<span>年齢 <b>'+(r.age!=null? r.age+"歳":"―")+'</b></span>'
++ '<span>体重 <b>'+(r.weightKg!=null? r.weightKg+"kg":"―")+'</b></span>'
++ '<span>F <b>'+(r.f!=null? r.f:"―")+'</b>／L <b>'+(r.l!=null? r.l:"―")+'</b></span>'
++ '<span>モーター <b>No.'+(r.motor&&r.motor.no!=null? r.motor.no:"―")+'</b></span>'
++ '<span>ボート <b>No.'+(r.boat&&r.boat.no!=null? r.boat.no:"―")+'</b></span>'
++ '<span>今節成績 <b>'+esc(sessTxt)+'</b></span>'
++ '</div>'
++ '<h4>スコア内訳（AIスコア '+s.score.toFixed(1)+'点／'+s.rank+'位 '+esc(s.mark||"")+'）</h4>' + bd
++ '<h4>評価コメント</h4><p class="comment" style="margin:0">'+esc(buildComment(s, scored, race))+'</p>'
++ '</div>';
+}
+
+function exhibitionHtml(race, ordered){
+var anyEx = ordered.some(function(r){ return!!r.exhibition;});
+var h = '<div class="tbl-wrap"><h3 class="blk">展示・直前情報<span class="sub">最速は赤太字</span></h3>';
+if(!anyEx){
+h += '<div class="notyet">展示・直前情報はまだ発表されていません</div>';
+} else {
+var exB = raceExBests(race);
+var rows = [
+["展示タイム","tenjiTime",2],
+["周回タイム","shukaiTime",2],
+["回り足タイム","mawariashiTime",2],
+["直線タイム","chokusenTime",2],
+["展示ST","tenjiSt",2]
+];
+var bests = {};
+rows.forEach(function(row){
+bests[row[1]] = bestOf(ordered, function(r){ return r.exhibition? r.exhibition[row[1]]: null;}, "min");
+});
+h += '<table class="ex"><colgroup><col style="width:64px" />'+ordered.map(function(){return "<col />";}).join("")+'</colgroup>';
+h += '<thead><tr><th class="lbl"></th>'+ordered.map(function(r){ return '<th><span class="waku w'+r.waku+'">'+r.waku+'</span></th>';}).join("")+'</tr></thead><tbody>';
+rows.forEach(function(row){
+h += '<tr><td class="lbl">'+row[0]+'</td>';
+ordered.forEach(function(r){
+var v = r.exhibition? r.exhibition[row[1]]: null;
+if(typeof v!=="number"){ h += '<td>―</td>'; return;}
+var cls = (bests[row[1]]!==null && v===bests[row[1]])? ' class="best"': '';
+h += '<td'+cls+'>'+v.toFixed(row[2])+'</td>';
+});
+h += '</tr>';
+});
+h += '<tr><td class="lbl">チルト</td>'+ordered.map(function(r){
+var v = r.exhibition? r.exhibition.tilt: null;
+return '<td>'+(typeof v==="number"? v.toFixed(1): "―")+'</td>';
+}).join("")+'</tr>';
+h += '<tr><td class="lbl">進入コース</td>'+ordered.map(function(r){
+var v = r.exhibition? r.exhibition.shinnyu: null;
+return '<td>'+(typeof v==="number"? v: "―")+'</td>';
+}).join("")+'</tr>';
+h += '<tr><td class="lbl">直前アラート</td>'+ordered.map(function(r){
+var b = alertBadges(r, exB);
+return '<td>'+(b.length? badgesHtml(b): "―")+'</td>';
+}).join("")+'</tr>';
+h += '</tbody></table>';
+}
+if(race.weather){
+h += '<div class="wx"><b>水面気象：</b>'+esc(race.weather)+'</div>';
+}
+h += '</div>';
+return h;
+}
+
+/* ---------- パネル ---------- */
+function updatePanel(){
+var data = state.data;
+var panel = $("panel"), dot = $("panelDot"), txt = $("panelStatusText"), err = $("panelErr");
+panel.classList.remove("ok","fail");
+err.style.display = "none";
+if(state.fetching){
+dot.className = "dot load";
+txt.textContent = "最新データを取得しています…";
+txt.parentNode.classList.remove("fail");
+} else if(state.lastFetchOk === true){
+dot.className = "dot ok";
+panel.classList.add("ok");
+txt.textContent = state.dataIsSnapshot? "データを取得しました": "データを取得しました";
+txt.parentNode.classList.remove("fail");
+} else if(state.lastFetchOk === false){
+dot.className = "dot fail";
+panel.classList.add("fail");
+txt.textContent = "データの取得に失敗しました";
+txt.parentNode.classList.add("fail");
+err.style.display = "block";
+err.textContent = state.dataIsSnapshot
+? "取得先3系統すべてに応答がありませんでした。ページ内蔵のスナップショット（最終更新 "+(data&&data.updatedAt? fmtHM(data.updatedAt):"―")+"）を表示しています。60秒ごとに自動で再取得します。"
+: "取得先3系統すべてに応答がありませんでした。直近に取得できたデータを表示しています。60秒ごとに自動で再取得します。";
+} else {
+dot.className = "dot load";
+txt.textContent = "ページ内蔵データを表示中（取得を試行中）";
+txt.parentNode.classList.remove("fail");
+}
+$("chipFetch").textContent = "データ取得：" + (state.fetching? "取得中": (state.lastFetchOk===true? "成功": (state.lastFetchOk===false? "失敗（内蔵データを表示）": "読み込み中")));
+/* 経過・新鮮さ */
+if(state.lastFetchOkAt){
+var sec = (Date.now()-state.lastFetchOkAt)/1000;
+$("elapsed").textContent = "取得からの経過 "+fmtDur(sec);
+} else {
+$("elapsed").textContent = "取得からの経過 --";
+}
+var fresh = $("fresh");
+if(state.dataIsSnapshot){
+/* 内蔵スナップショット表示中は「最新」とは表示しない */
+fresh.style.display = "inline-block";
+fresh.className = "fresh mid";
+fresh.textContent = "内蔵データを表示中";
+} else if(state.lastFetchOk === false){
+fresh.style.display = "inline-block";
+fresh.className = "fresh mid";
+fresh.textContent = "前回取得したデータを表示中";
+} else if(data && data.updatedAt){
+var ageMin = (Date.now() - new Date(data.updatedAt).getTime())/60000;
+fresh.style.display = "inline-block";
+if(ageMin<=10){ fresh.className="fresh good"; fresh.textContent="データは最新です";}
+else if(ageMin<=25){ fresh.className="fresh mid"; fresh.textContent="データがやや古くなっています";}
+else { fresh.className="fresh bad"; fresh.textContent="データが古いです（"+Math.floor(ageMin)+"分前の更新）";}
+} else fresh.style.display = "none";
+$("btnFetch").disabled = state.fetching;
+$("nextAuto").textContent = state.fetching? "取得中…": ("あと"+state.nextIn+"秒で自動更新");
+}
+
+/* ---------- データ取得 ---------- */
+function fetchOne(url){
+return new Promise(function(resolve){
+var ctrl = ("AbortController" in window)? new AbortController(): null;
+var timer = ctrl? setTimeout(function(){ ctrl.abort();}, 9000): null;
+fetch(url + "?t=" + Date.now(), ctrl? { signal: ctrl.signal, cache: "no-store"}: { cache: "no-store"})
+.then(function(res){ if(timer) clearTimeout(timer); if(!res.ok) throw new Error("http "+res.status); return res.json();})
+.then(function(json){ resolve(json && json.races? json: null);})
+.catch(function(){ if(timer) clearTimeout(timer); resolve(null);});
+});
+}
+
+function fetchData(){
+if(state.fetching) return;
+state.fetching = true;
+updatePanel();
+var jobs = SOURCES.map(fetchOne);
+Promise.all(jobs).then(function(results){
+var ok = results.filter(Boolean);
+state.fetching = false;
+state.nextIn = 60;
+if(ok.length){
+ok.sort(function(a,b){ return new Date(b.updatedAt||0) - new Date(a.updatedAt||0);});
+var newest = ok[0];
+state.lastFetchOk = true;
+state.lastFetchOkAt = Date.now();
+var curUpd = state.data && state.data.updatedAt? new Date(state.data.updatedAt).getTime(): 0;
+var newUpd = newest.updatedAt? new Date(newest.updatedAt).getTime(): 0;
+if(newUpd >= curUpd){
+var changed = newUpd!== curUpd || state.dataIsSnapshot;
+state.data = newest;
+state.dataIsSnapshot = false;
+if(changed) renderAll(); else updatePanel();
+} else {
+updatePanel();
+}
+} else {
+state.lastFetchOk = false;
+updatePanel();
+}
+});
+}
+
+/* ---------- シェア ---------- */
+function shareRace(anchorId){
+var data = state.data; if(!data) return;
+var W = getWeights(data);
+var race = (data.races||[]).filter(function(r){ return raceAnchor(r)===anchorId;})[0];
+if(!race) return;
+var scored = computeRace(race, W);
+var km = kaimeList(scored);
+var top = scored[0];
+var text = ""+race.venue+" "+race.raceNo+"R "+(race.raceName||"")+"（締切 "+(race.deadlineLabel||"")+"）\n"
++ "◎ "+top.racer.waku+" "+top.racer.name+"（AIスコア "+top.score.toFixed(1)+"点）\n"
++ "3連単 本命："+km.honmei.join(" / ");
+if(navigator.share){
+navigator.share({ title:"競艇AI予想", text:text}).catch(function(){});
+} else if(navigator.clipboard && navigator.clipboard.writeText){
+navigator.clipboard.writeText(text).then(function(){ toast("予想テキストをコピーしました");}, function(){ toast("コピーできませんでした");});
+} else {
+toast("この端末ではシェア機能が使えません");
+}
+}
+
+/* ---------- イベント ---------- */
+document.addEventListener("click", function(e){
+var fb = e.target.closest? e.target.closest("#filter button"): null;
+if(fb){
+state.filterVenue = fb.getAttribute("data-venue");
+renderAll();
+return;
+}
+var go = e.target.closest? e.target.closest("[data-goto]"): null;
+if(go){
+var el = document.getElementById(go.getAttribute("data-goto"));
+if(el) el.scrollIntoView({ behavior:"smooth", block:"start"});
+return;
+}
+var kb = e.target.closest? e.target.closest("[data-ktype]"): null;
+if(kb){
+var ksy = window.scrollY;
+state.ktype[kb.getAttribute("data-krace")] = kb.getAttribute("data-ktype");
+renderAll();
+window.scrollTo(0, ksy);
+return;
+}
+var sh = e.target.closest? e.target.closest("[data-share]"): null;
+if(sh){ shareRace(sh.getAttribute("data-share")); return;}
+var ex = e.target.closest? e.target.closest("[data-expand]"): null;
+if(ex){
+var key = ex.getAttribute("data-expand");
+var sy = window.scrollY;
+state.expanded[key] =!state.expanded[key];
+renderAll();
+window.scrollTo(0, sy);
+return;
+}
+});
+$("btnFetch").addEventListener("click", function(){ state.nextIn = 60; fetchData();});
+
+/* ---------- 毎秒タイマー ---------- */
+setInterval(function(){
+var now = new Date();
+$("clock").textContent = fmtClock(now);
+/* カウントダウン表示の更新 */
+var nodes = document.querySelectorAll("[data-countdown]");
+for(var i=0;i<nodes.length;i++){
+var dl = new Date(nodes[i].getAttribute("data-countdown")).getTime();
+nodes[i].textContent = fmtRemain(dl - now.getTime());
+if(dl - now.getTime() < 5*60*1000) nodes[i].classList.add("soon");
+}
+/* 締切の前/済みが変わったら描き直し */
+if(state.data){
+var rawKey = (state.data.races||[]).slice().sort(function(a,b){ return new Date(a.deadline)-new Date(b.deadline);})
+.filter(function(r){ return new Date(r.deadline).getTime() > now.getTime();}).map(raceId).join(",")
++ "|" +
+(state.data.races||[]).slice().sort(function(a,b){ return new Date(a.deadline)-new Date(b.deadline);})
+.filter(function(r){ return new Date(r.deadline).getTime() <= now.getTime();}).map(raceId).join(",");
+if(state._rawKey && state._rawKey!== rawKey){
+var sy = window.scrollY;
+renderAll();
+window.scrollTo(0, sy);
+}
+state._rawKey = rawKey;
+}
+/* 経過時間 */
+if(state.lastFetchOkAt){
+$("elapsed").textContent = "取得からの経過 " + fmtDur((Date.now()-state.lastFetchOkAt)/1000);
+}
+/* 自動更新カウントダウン */
+if(!state.fetching){
+state.nextIn -= 1;
+if(state.nextIn <= 0){ fetchData();}
+else $("nextAuto").textContent = "あと"+state.nextIn+"秒で自動更新";
+}
+}, 1000);
+
+/* ---------- 初期化：スナップショットを即表示 → 取得 ---------- */
+if(SNAPSHOT && SNAPSHOT.races){
+state.data = SNAPSHOT;
+state.dataIsSnapshot = true;
+}
+$("clock").textContent = fmtClock(new Date());
+renderAll();
+fetchData();
+</script>
+</body>
+</html>
