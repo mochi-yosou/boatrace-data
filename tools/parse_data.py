@@ -72,6 +72,16 @@ def main():
         r["racers"].sort(key=lambda x: x["waku"])
     races.sort(key=lambda x: x["deadline"])
     data = {"updatedAt": fetched_dt.isoformat(), "source": "ボートフロンティア／公式直前情報（公式発表数値）", "races": races}
+    # 配点（weights）とモデル版数は既存の data.json から引き継ぐ（毎日の見直しジョブが調整する）
+    import os
+    if os.path.exists(out):
+        try:
+            prev = json.load(open(out, encoding="utf-8"))
+            for k in ("weights", "modelVersion"):
+                if k in prev:
+                    data[k] = prev[k]
+        except Exception:
+            pass
     with open(out, "w", encoding="utf-8") as fp:
         json.dump(data, fp, ensure_ascii=False, indent=1)
     print(f"races={len(races)} racers={sum(len(r['racers']) for r in races)}")
