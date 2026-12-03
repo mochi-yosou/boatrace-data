@@ -1,38 +1,54 @@
 #!/usr/bin/env python3
-"""ボートフロンティア取得データ(md)を data.json に変換する。
+"""ボートフロンティア等の取得データ(md)を data.json に変換する。
 使い方: parse_data.py 入力md 出力json 取得時刻ISO(例 2026-12-03T15:56:00+09:00)
-締切を過ぎたレースは除外する。"""
+締切を過ぎたレースは除外する。
+md形式: レース見出し行「場: ○○ | NR レース名 | 締切 HH:MM | H1800m | 大会名」
+        任意で「気象: 」行、選手行「N枠: ...」、任意で選手行の直後に「展示: 」行。"""
 import json, re, sys
 from datetime import datetime, timezone, timedelta
 
 JST = timezone(timedelta(hours=9))
+
+RACE_RE = re.compile(r"^場: (.+?) \| (\d+)R (.+?) \| 締切 (\d{1,2}):(\d{2}) \| (\S+) \| (.+)$")
+RACER_RE = re.compile(
+    r"^(\d)枠: (.+?) \((\d+)/([AB]\d)/(.+?)/(\d+)歳/(\d+)kg\) F(\d) L(\d) ST([\d.]+|—) \| "
+    r"全国 ([\d.]+)/([\d.]+) \| 当地 ([\d.]+)/([\d.]+) \| M(\d+) ([\d.]+) \| B(\d+) ([\d.]+) \| 今節: (.+)$")
+EXH_RE = re.compile(
+    r"^展示: 展示タイム ([\d.]+|―) / 周回 ([\d.]+|―) / 周り足 ([\d.]+|―) / 直線 ([\d.]+|―) / "
+    r"展示ST ([\d.]+|―) / チルト (-?[\d.]+|―) / 進入 (\d+|―)$")
+
+def num(s):
+    return None if s in ("―", "—") else float(s)
 
 def main():
     src, out, fetched_at = sys.argv[1], sys.argv[2], sys.argv[3]
     fetched_dt = datetime.fromisoformat(fetched_at)
     race_date = fetched_dt.strftime("%Y-%m-%d")
     now = datetime.now(JST)
-    text = open(src, encoding="utf-8").read()
-
-    race_re = re.compile(r"^場: (.+?) \| (\d+)R (.+?) \| 締切 (\d{1,2}):(\d{2}) \| (\S+) \| (.+)$", re.M)
-    racer_re = re.compile(
-        r"^(\d)枠: (.+?) \((\d+)/([AB]\d)/(.+?)/(\d+)歳/(\d+)kg\) F(\d) L(\d) ST([\d.]+|—) \| "
-        r"全国 ([\d.]+)/([\d.]+) \| 当地 ([\d.]+)/([\d.]+) \| M(\d+) ([\d.]+) \| B(\d+) ([\d.]+) \| 今節: (.+)$", re.M)
-
     races = []
-    matches = list(race_re.finditer(text))
-    for i, m in enumerate(matches):
-        venue, rno, rname, hh, mm, dist, title = m.groups()
-        deadline = datetime.fromisoformat(f"{race_date}T{int(hh):02d}:{mm}:00+09:00")
-        if deadline <= now:
+    cur = None
+    for line in open(src, encoding="utf-8"):
+        line = line.strip()
+        m = RACE_RE.match(line)
+        if m:
+            venue, rno, rname, hh, mm, dist, title = m.groups()
+            deadline = datetime.fromisoformat(f"{race_date}T{int(hh):02d}:{mm}:00+09:00")
+            cur = {"venue": venue, "raceNo": int(rno), "raceName": rname, "title": title,
+                   "deadline": deadline.isoformat(), "deadlineLabel": f"{int(hh)}:{mm}",
+                   "distance": dist, "weather": None, "racers": [], "_deadline": deadline}
+            races.append(cur)
             continue
-        block = text[m.end(): matches[i + 1].start() if i + 1 < len(matches) else len(text)]
-        racers = []
-        for r in racer_re.finditer(block):
+        if cur is None:
+            continue
+        if line.startswith("気象:"):
+            cur["weather"] = line[len("気象:"):].strip()
+            continue
+        m = RACER_RE.match(line)
+        if m:
             (waku, name, reg, klass, branch, age, weight, f, l, st,
-             zw, z2, tw, t2, mno, m2, bno, b2, session) = r.groups()
+             zw, z2, tw, t2, mno, m2, bno, b2, session) = m.groups()
             sess = [] if session.strip() in ("—", "-") else [s.strip() for s in session.split(",")]
-            racers.append({
+            cur["racers"].append({
                 "waku": int(waku), "name": name, "regNo": reg, "class": klass,
                 "branch": branch, "age": int(age), "weightKg": int(weight),
                 "f": int(f), "l": int(l), "st": None if st == "—" else float(st),
@@ -40,16 +56,22 @@ def main():
                 "touchi": {"win": float(tw), "ren2": float(t2)},
                 "motor": {"no": int(mno), "ren2": float(m2)},
                 "boat": {"no": int(bno), "ren2": float(b2)},
-                "session": sess, "exhibition": None,
-            })
-        racers.sort(key=lambda x: x["waku"])
-        races.append({
-            "venue": venue, "raceNo": int(rno), "raceName": rname, "title": title,
-            "deadline": deadline.isoformat(), "deadlineLabel": f"{int(hh)}:{mm}",
-            "distance": dist, "racers": racers,
-        })
+                "session": sess, "exhibition": None})
+            continue
+        m = EXH_RE.match(line)
+        if m and cur["racers"]:
+            tenji, shukai, mawari, choku, tenji_st, tilt, shinnyu = m.groups()
+            cur["racers"][-1]["exhibition"] = {
+                "tenjiTime": num(tenji), "shukaiTime": num(shukai),
+                "mawariashiTime": num(mawari), "chokusenTime": num(choku),
+                "tenjiSt": num(tenji_st), "tilt": num(tilt),
+                "shinnyu": None if shinnyu == "―" else int(shinnyu)}
+    races = [r for r in races if r["_deadline"] > now]
+    for r in races:
+        del r["_deadline"]
+        r["racers"].sort(key=lambda x: x["waku"])
     races.sort(key=lambda x: x["deadline"])
-    data = {"updatedAt": fetched_dt.isoformat(), "source": "ボートフロンティア（公式発表数値）", "races": races}
+    data = {"updatedAt": fetched_dt.isoformat(), "source": "ボートフロンティア／公式直前情報（公式発表数値）", "races": races}
     with open(out, "w", encoding="utf-8") as fp:
         json.dump(data, fp, ensure_ascii=False, indent=1)
     print(f"races={len(races)} racers={sum(len(r['racers']) for r in races)}")
