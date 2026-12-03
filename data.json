@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T20:28:44+09:00",
+ "updatedAt": "2026-12-03T20:30:00+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -582,7 +582,15 @@
      "session": [
       "4"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.84,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.02,
+      "tilt": 0.0,
+      "shinnyu": 1
+     }
     },
     {
      "waku": 2,
@@ -614,7 +622,15 @@
      "session": [
       "3"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.93,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.1,
+      "tilt": 0.0,
+      "shinnyu": 2
+     }
     },
     {
      "waku": 3,
@@ -646,7 +662,15 @@
      "session": [
       "1"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.89,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.04,
+      "tilt": 0.0,
+      "shinnyu": 3
+     }
     },
     {
      "waku": 4,
@@ -678,7 +702,15 @@
      "session": [
       "2"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.88,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.05,
+      "tilt": 0.0,
+      "shinnyu": 4
+     }
     },
     {
      "waku": 5,
@@ -710,7 +742,15 @@
      "session": [
       "5"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.75,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.07,
+      "tilt": 3.0,
+      "shinnyu": 5
+     }
     },
     {
      "waku": 6,
@@ -742,7 +782,15 @@
      "session": [
       "1"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.89,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.1,
+      "tilt": 0.0,
+      "shinnyu": 6
+     }
     }
    ]
   }
