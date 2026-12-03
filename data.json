@@ -1,7 +1,248 @@
 {
- "updatedAt": "2026-12-03T20:57:00+09:00",
+ "updatedAt": "2026-12-03T21:02:00+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
- "races": [],
+ "races": [
+  {
+   "venue": "下関",
+   "raceNo": 9,
+   "raceName": "準優進出戦",
+   "title": "ＭＮＢＲ下関８ｔｈ　ニッカン・コム杯準優進出バトル（5日目）",
+   "deadline": "2026-12-03T21:25:00+09:00",
+   "deadlineLabel": "21:25",
+   "distance": "H1800m",
+   "weather": "気温16.0℃ 曇り 風速5m 水温15.0℃ 波高5cm（7R時点）",
+   "racers": [
+    {
+     "waku": 1,
+     "name": "北中元樹",
+     "regNo": "3965",
+     "class": "A1",
+     "branch": "滋賀/滋賀",
+     "age": 47,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 6.32,
+      "ren2": 48.36
+     },
+     "touchi": {
+      "win": 6.05,
+      "ren2": 42.86
+     },
+     "motor": {
+      "no": 39,
+      "ren2": 41.41
+     },
+     "boat": {
+      "no": 11,
+      "ren2": 29.77
+     },
+     "session": [
+      "5",
+      "3",
+      "3",
+      "4",
+      "1",
+      "2",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "飛田江己",
+     "regNo": "5191",
+     "class": "A1",
+     "branch": "埼玉/東京",
+     "age": 25,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 7.01,
+      "ren2": 49.59
+     },
+     "touchi": {
+      "win": 6.32,
+      "ren2": 39.29
+     },
+     "motor": {
+      "no": 15,
+      "ren2": 33.33
+     },
+     "boat": {
+      "no": 45,
+      "ren2": 41.86
+     },
+     "session": [
+      "3",
+      "5",
+      "2",
+      "1",
+      "6",
+      "4",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "吉村正明",
+     "regNo": "4108",
+     "class": "A1",
+     "branch": "山口/山口",
+     "age": 46,
+     "weightKg": 50,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 6.01,
+      "ren2": 42.19
+     },
+     "touchi": {
+      "win": 6.09,
+      "ren2": 47.27
+     },
+     "motor": {
+      "no": 28,
+      "ren2": 29.77
+     },
+     "boat": {
+      "no": 53,
+      "ren2": 30.53
+     },
+     "session": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "6",
+      "3",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "後藤正宗",
+     "regNo": "3987",
+     "class": "A1",
+     "branch": "静岡/静岡",
+     "age": 48,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.99,
+      "ren2": 42.45
+     },
+     "touchi": {
+      "win": 4.54,
+      "ren2": 17.86
+     },
+     "motor": {
+      "no": 57,
+      "ren2": 40.0
+     },
+     "boat": {
+      "no": 26,
+      "ren2": 33.59
+     },
+     "session": [
+      "2",
+      "6",
+      "4",
+      "1",
+      "4",
+      "5",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "石川真二",
+     "regNo": "3473",
+     "class": "A1",
+     "branch": "福岡/福岡",
+     "age": 56,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 7.12,
+      "ren2": 57.5
+     },
+     "touchi": {
+      "win": 6.54,
+      "ren2": 53.85
+     },
+     "motor": {
+      "no": 72,
+      "ren2": 27.91
+     },
+     "boat": {
+      "no": 58,
+      "ren2": 42.64
+     },
+     "session": [
+      "2",
+      "1",
+      "2",
+      "2",
+      "1",
+      "2",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "小野寺智洋",
+     "regNo": "3975",
+     "class": "A2",
+     "branch": "香川/香川",
+     "age": 49,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 5.44,
+      "ren2": 38.1
+     },
+     "touchi": {
+      "win": 6.17,
+      "ren2": 50.0
+     },
+     "motor": {
+      "no": 63,
+      "ren2": 43.51
+     },
+     "boat": {
+      "no": 70,
+      "ren2": 35.88
+     },
+     "session": [
+      "2",
+      "5",
+      "3",
+      "4",
+      "1",
+      "6",
+      "1"
+     ],
+     "exhibition": null
+    }
+   ]
+  }
+ ],
  "weights": {
   "zenkokuWin": 20,
   "zenkokuRen2": 8,
