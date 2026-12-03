@@ -1,277 +1,7 @@
 {
- "updatedAt": "2026-12-03T18:48:00+09:00",
+ "updatedAt": "2026-12-03T18:57:00+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
-  {
-   "venue": "若松",
-   "raceNo": 9,
-   "raceName": "予選",
-   "title": "若松夜王Ｓ２戦海属王決定戦ソフトバンクホークス杯（3日目）",
-   "deadline": "2026-12-03T18:55:00+09:00",
-   "deadlineLabel": "18:55",
-   "distance": "H1800m",
-   "weather": "気温17.0℃ 晴 風速0m 水温16.0℃ 波高1cm（8R時点）",
-   "racers": [
-    {
-     "waku": 1,
-     "name": "枝尾賢",
-     "regNo": "4148",
-     "class": "A2",
-     "branch": "福岡/福岡",
-     "age": 44,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.14,
-     "zenkoku": {
-      "win": 6.69,
-      "ren2": 51.4
-     },
-     "touchi": {
-      "win": 6.43,
-      "ren2": 50.0
-     },
-     "motor": {
-      "no": 27,
-      "ren2": 0.0
-     },
-     "boat": {
-      "no": 46,
-      "ren2": 33.0
-     },
-     "session": [
-      "2",
-      "3",
-      "2",
-      "1"
-     ],
-     "exhibition": {
-      "tenjiTime": 6.86,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.03,
-      "tilt": 0.0,
-      "shinnyu": 1
-     }
-    },
-    {
-     "waku": 2,
-     "name": "待鳥雄紀",
-     "regNo": "4022",
-     "class": "B1",
-     "branch": "福岡/福岡",
-     "age": 46,
-     "weightKg": 55,
-     "f": 0,
-     "l": 0,
-     "st": 0.16,
-     "zenkoku": {
-      "win": 4.63,
-      "ren2": 26.67
-     },
-     "touchi": {
-      "win": 5.65,
-      "ren2": 37.21
-     },
-     "motor": {
-      "no": 53,
-      "ren2": 0.0
-     },
-     "boat": {
-      "no": 66,
-      "ren2": 26.6
-     },
-     "session": [
-      "3",
-      "4",
-      "5",
-      "1"
-     ],
-     "exhibition": {
-      "tenjiTime": 6.9,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.11,
-      "tilt": 0.0,
-      "shinnyu": 2
-     }
-    },
-    {
-     "waku": 3,
-     "name": "山本稔太朗",
-     "regNo": "5120",
-     "class": "B1",
-     "branch": "愛知/愛知",
-     "age": 25,
-     "weightKg": 54,
-     "f": 0,
-     "l": 0,
-     "st": 0.16,
-     "zenkoku": {
-      "win": 5.06,
-      "ren2": 35.29
-     },
-     "touchi": {
-      "win": 4.67,
-      "ren2": 29.17
-     },
-     "motor": {
-      "no": 21,
-      "ren2": 0.0
-     },
-     "boat": {
-      "no": 57,
-      "ren2": 31.31
-     },
-     "session": [
-      "6",
-      "4",
-      "4",
-      "4"
-     ],
-     "exhibition": {
-      "tenjiTime": 6.84,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.13,
-      "tilt": 0.0,
-      "shinnyu": 3
-     }
-    },
-    {
-     "waku": 4,
-     "name": "大月遊雅",
-     "regNo": "5190",
-     "class": "B1",
-     "branch": "東京/茨城",
-     "age": 25,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.18,
-     "zenkoku": {
-      "win": 4.41,
-      "ren2": 19.64
-     },
-     "touchi": {
-      "win": 0.0,
-      "ren2": 0.0
-     },
-     "motor": {
-      "no": 57,
-      "ren2": 42.86
-     },
-     "boat": {
-      "no": 73,
-      "ren2": 26.92
-     },
-     "session": [
-      "5",
-      "6",
-      "3",
-      "4"
-     ],
-     "exhibition": {
-      "tenjiTime": 6.83,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.04,
-      "tilt": 0.0,
-      "shinnyu": 4
-     }
-    },
-    {
-     "waku": 5,
-     "name": "冨田秀幸",
-     "regNo": "3519",
-     "class": "B1",
-     "branch": "愛知/愛知",
-     "age": 58,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.16,
-     "zenkoku": {
-      "win": 4.17,
-      "ren2": 15.38
-     },
-     "touchi": {
-      "win": 4.44,
-      "ren2": 14.58
-     },
-     "motor": {
-      "no": 30,
-      "ren2": 0.0
-     },
-     "boat": {
-      "no": 34,
-      "ren2": 52.69
-     },
-     "session": [
-      "6",
-      "3",
-      "5",
-      "2"
-     ],
-     "exhibition": {
-      "tenjiTime": 6.95,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.05,
-      "tilt": -0.5,
-      "shinnyu": 5
-     }
-    },
-    {
-     "waku": 6,
-     "name": "前原大道",
-     "regNo": "5058",
-     "class": "A1",
-     "branch": "岡山/岡山",
-     "age": 30,
-     "weightKg": 52,
-     "f": 1,
-     "l": 0,
-     "st": 0.17,
-     "zenkoku": {
-      "win": 6.61,
-      "ren2": 50.94
-     },
-     "touchi": {
-      "win": 6.66,
-      "ren2": 50.0
-     },
-     "motor": {
-      "no": 54,
-      "ren2": 28.57
-     },
-     "boat": {
-      "no": 68,
-      "ren2": 33.64
-     },
-     "session": [
-      "1",
-      "4",
-      "F",
-      "1"
-     ],
-     "exhibition": {
-      "tenjiTime": 6.92,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.06,
-      "tilt": -0.5,
-      "shinnyu": 6
-     }
-    }
-   ]
-  },
   {
    "venue": "下関",
    "raceNo": 4,
@@ -280,7 +10,7 @@
    "deadline": "2026-12-03T19:03:00+09:00",
    "deadlineLabel": "19:03",
    "distance": "H1800m",
-   "weather": "気温18.0℃ 曇り 風速1m 水温15.0℃ 波高1cm（2R時点）",
+   "weather": "気温18.0℃ 曇り 風速1m 水温15.0℃ 波高1cm（3R時点）",
    "racers": [
     {
      "waku": 1,
@@ -317,7 +47,15 @@
       "2",
       "2"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.77,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.2,
+      "tilt": 0.0,
+      "shinnyu": 1
+     }
     },
     {
      "waku": 2,
@@ -354,7 +92,15 @@
       "2",
       "1"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.71,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.09,
+      "tilt": 0.0,
+      "shinnyu": 2
+     }
     },
     {
      "waku": 3,
@@ -391,7 +137,15 @@
       "4",
       "1"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.79,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.09,
+      "tilt": 0.0,
+      "shinnyu": 3
+     }
     },
     {
      "waku": 4,
@@ -428,7 +182,15 @@
       "3",
       "6"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.74,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.04,
+      "tilt": 0.0,
+      "shinnyu": 4
+     }
     },
     {
      "waku": 5,
@@ -465,7 +227,15 @@
       "5",
       "4"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.79,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.13,
+      "tilt": 0.0,
+      "shinnyu": 5
+     }
     },
     {
      "waku": 6,
@@ -501,6 +271,234 @@
       "5",
       "4",
       "3"
+     ],
+     "exhibition": {
+      "tenjiTime": 6.77,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.11,
+      "tilt": 0.0,
+      "shinnyu": 6
+     }
+    }
+   ]
+  },
+  {
+   "venue": "住之江",
+   "raceNo": 9,
+   "raceName": "予選",
+   "title": "ＢＴＳりんくう開設１４周年記念競走（3日目）",
+   "deadline": "2026-12-03T19:10:00+09:00",
+   "deadlineLabel": "19:10",
+   "distance": "H1800m",
+   "weather": "気温15.0℃ 雨 風速1m 水温13.0℃ 波高1cm（7R時点）",
+   "racers": [
+    {
+     "waku": 1,
+     "name": "中島真二",
+     "regNo": "4094",
+     "class": "B1",
+     "branch": "福岡/福岡",
+     "age": 45,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.18,
+     "zenkoku": {
+      "win": 4.4,
+      "ren2": 22.67
+     },
+     "touchi": {
+      "win": 3.18,
+      "ren2": 11.76
+     },
+     "motor": {
+      "no": 61,
+      "ren2": 34.69
+     },
+     "boat": {
+      "no": 87,
+      "ren2": 29.37
+     },
+     "session": [
+      "4",
+      "3",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "柳橋宏紀",
+     "regNo": "4146",
+     "class": "A2",
+     "branch": "滋賀/京都",
+     "age": 45,
+     "weightKg": 53,
+     "f": 1,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 4.95,
+      "ren2": 32.67
+     },
+     "touchi": {
+      "win": 4.31,
+      "ren2": 13.79
+     },
+     "motor": {
+      "no": 75,
+      "ren2": 35.46
+     },
+     "boat": {
+      "no": 71,
+      "ren2": 34.38
+     },
+     "session": [
+      "4",
+      "2",
+      "4",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "坂井康嗣",
+     "regNo": "4106",
+     "class": "B1",
+     "branch": "佐賀/佐賀",
+     "age": 47,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 3.7,
+      "ren2": 13.7
+     },
+     "touchi": {
+      "win": 2.7,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 55,
+      "ren2": 32.37
+     },
+     "boat": {
+      "no": 89,
+      "ren2": 30.15
+     },
+     "session": [
+      "5",
+      "4",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "平石和男",
+     "regNo": "3251",
+     "class": "A2",
+     "branch": "埼玉/埼玉",
+     "age": 60,
+     "weightKg": 51,
+     "f": 0,
+     "l": 0,
+     "st": 0.2,
+     "zenkoku": {
+      "win": 6.1,
+      "ren2": 40.52
+     },
+     "touchi": {
+      "win": 4.72,
+      "ren2": 27.78
+     },
+     "motor": {
+      "no": 16,
+      "ren2": 35.51
+     },
+     "boat": {
+      "no": 80,
+      "ren2": 30.99
+     },
+     "session": [
+      "4",
+      "6",
+      "5",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "井上尚悟",
+     "regNo": "4750",
+     "class": "B1",
+     "branch": "大阪/大阪",
+     "age": 39,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 4.28,
+      "ren2": 20.0
+     },
+     "touchi": {
+      "win": 3.77,
+      "ren2": 17.31
+     },
+     "motor": {
+      "no": 83,
+      "ren2": 34.51
+     },
+     "boat": {
+      "no": 76,
+      "ren2": 28.99
+     },
+     "session": [
+      "1",
+      "6",
+      "1",
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "宗行治哉",
+     "regNo": "4991",
+     "class": "A1",
+     "branch": "広島/広島",
+     "age": 29,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.18,
+     "zenkoku": {
+      "win": 5.92,
+      "ren2": 37.65
+     },
+     "touchi": {
+      "win": 0.0,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 71,
+      "ren2": 35.86
+     },
+     "boat": {
+      "no": 18,
+      "ren2": 28.26
+     },
+     "session": [
+      "5",
+      "2",
+      "4",
+      "5"
      ],
      "exhibition": null
     }
