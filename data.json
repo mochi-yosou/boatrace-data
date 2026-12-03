@@ -2636,14 +2636,14 @@
   }
  ],
  "weights": {
-  "zenkokuWin": 20,
+  "zenkokuWin": 23,
   "zenkokuRen2": 8,
   "touchiWin": 10,
   "motor": 15,
   "boat": 5,
   "st": 10,
   "session": 10,
-  "exhibition": 15,
+  "exhibition": 12,
   "waku": [
    7,
    5.5,
@@ -2653,5 +2653,5 @@
    1.5
   ]
  },
- "modelVersion": "v2"
+ "modelVersion": "v3"
 }
