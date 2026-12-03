@@ -71,17 +71,34 @@ def main():
         del r["_deadline"]
         r["racers"].sort(key=lambda x: x["waku"])
     races.sort(key=lambda x: x["deadline"])
-    data = {"updatedAt": fetched_dt.isoformat(), "source": "ボートフロンティア／公式直前情報（公式発表数値）", "races": races}
-    # 配点（weights）とモデル版数は既存の data.json から引き継ぐ（毎日の見直しジョブが調整する）
+    # 既存 data.json とマージする：今回取得したレースは新しい内容で置き換え、
+    # 取得範囲外で締切がまだ来ていないレースは既存の内容を保持する。
+    # 締切を過ぎたレースは保持しない。配点（weights）とモデル版数も引き継ぐ。
     import os
+    prev_races = []
+    prev_meta = {}
     if os.path.exists(out):
         try:
             prev = json.load(open(out, encoding="utf-8"))
+            prev_races = prev.get("races", [])
             for k in ("weights", "modelVersion"):
                 if k in prev:
-                    data[k] = prev[k]
+                    prev_meta[k] = prev[k]
         except Exception:
             pass
+    new_keys = {(r["venue"], r["raceNo"]) for r in races}
+    for r in prev_races:
+        if (r["venue"], r["raceNo"]) in new_keys:
+            continue
+        try:
+            dl = datetime.fromisoformat(r["deadline"])
+        except Exception:
+            continue
+        if dl > now:
+            races.append(r)
+    races.sort(key=lambda x: x["deadline"])
+    data = {"updatedAt": fetched_dt.isoformat(), "source": "ボートフロンティア／公式直前情報（公式発表数値）", "races": races}
+    data.update(prev_meta)
     with open(out, "w", encoding="utf-8") as fp:
         json.dump(data, fp, ensure_ascii=False, indent=1)
     print(f"races={len(races)} racers={sum(len(r['racers']) for r in races)}")
