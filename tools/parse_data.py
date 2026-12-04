@@ -15,7 +15,7 @@ RACER_RE = re.compile(
     r"全国 ([\d.]+)/([\d.]+) \| 当地 ([\d.]+)/([\d.]+) \| M(\d+) ([\d.]+) \| B(\d+) ([\d.]+) \| 今節: (.+)$")
 EXH_RE = re.compile(
     r"^展示: 展示タイム ([\d.]+|―) / 周回 ([\d.]+|―) / 周り足 ([\d.]+|―) / 直線 ([\d.]+|―) / "
-    r"展示ST ([\d.]+|―) / チルト (-?[\d.]+|―) / 進入 (\d+|―)$")
+    r"展示ST (F?[\d.]+|―) / チルト (-?[\d.]+|―) / 進入 (\d+|―)$")
 
 def num(s):
     return None if s in ("―", "—") else float(s)
@@ -64,7 +64,7 @@ def main():
             cur["racers"][-1]["exhibition"] = {
                 "tenjiTime": num(tenji), "shukaiTime": num(shukai),
                 "mawariashiTime": num(mawari), "chokusenTime": num(choku),
-                "tenjiSt": num(tenji_st), "tilt": num(tilt),
+                "tenjiSt": num(tenji_st.lstrip("F")), "tilt": num(tilt),
                 "shinnyu": None if shinnyu == "―" else int(shinnyu)}
     races = [r for r in races if r["_deadline"] > now]
     for r in races:
