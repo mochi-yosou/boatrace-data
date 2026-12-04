@@ -11,7 +11,7 @@ JST = timezone(timedelta(hours=9))
 
 RACE_RE = re.compile(r"^場: (.+?) \| (\d+)R (.+?) \| 締切 (\d{1,2}):(\d{2}) \| (\S+) \| (.+)$")
 RACER_RE = re.compile(
-    r"^(\d)枠: (.+?) \((\d+)/([AB]\d)/(.+?)/(\d+)歳/(\d+)kg\) F(\d) L(\d) ST([\d.]+|—) \| "
+    r"^(\d)枠: (.+?) \((\d+)/([AB]\d)/(.+?)/(\d+)歳/(\d+)kg\) F(\d) L(\d) ST([\d.]+|[―—]) \| "
     r"全国 ([\d.]+)/([\d.]+) \| 当地 ([\d.]+)/([\d.]+) \| M(\d+) ([\d.]+) \| B(\d+) ([\d.]+) \| 今節: (.+)$")
 EXH_RE = re.compile(
     r"^展示: 展示タイム ([\d.]+|―) / 周回 ([\d.]+|―) / 周り足 ([\d.]+|―) / 直線 ([\d.]+|―) / "
@@ -47,11 +47,11 @@ def main():
         if m:
             (waku, name, reg, klass, branch, age, weight, f, l, st,
              zw, z2, tw, t2, mno, m2, bno, b2, session) = m.groups()
-            sess = [] if session.strip() in ("—", "-") else [s.strip() for s in session.split(",")]
+            sess = [] if session.strip() in ("―", "—", "-") else [s.strip() for s in session.split(",")]
             cur["racers"].append({
                 "waku": int(waku), "name": name, "regNo": reg, "class": klass,
                 "branch": branch, "age": int(age), "weightKg": int(weight),
-                "f": int(f), "l": int(l), "st": None if st == "—" else float(st),
+                "f": int(f), "l": int(l), "st": None if st in ("―", "—") else float(st),
                 "zenkoku": {"win": float(zw), "ren2": float(z2)},
                 "touchi": {"win": float(tw), "ren2": float(t2)},
                 "motor": {"no": int(mno), "ren2": float(m2)},
