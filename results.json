@@ -4252,6 +4252,132 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "大村",
+   "raceNo": 5,
+   "deadline": "2026-12-05T17:19:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "笠置博之",
+   "result": [
+    2,
+    5,
+    3
+   ],
+   "payout3t": 4030,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      2,
+      5
+     ],
+     "payout": 1040,
+     "rank": 4
+    },
+    "t2f": {
+     "combo": [
+      2,
+      5
+     ],
+     "payout": 710,
+     "rank": 3
+    },
+    "t3": {
+     "combo": [
+      2,
+      5,
+      3
+     ],
+     "payout": 4030,
+     "rank": 6
+    },
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "若松",
+   "raceNo": 6,
+   "deadline": "2026-12-05T17:25:00+09:00",
+   "honmeiWaku": 6,
+   "honmeiName": "浜先真範",
+   "result": [
+    2,
+    4,
+    6
+   ],
+   "payout3t": 11660,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": {
+     "combo": [
+      2,
+      4,
+      6
+     ],
+     "payout": 1240,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "住之江",
+   "raceNo": 6,
+   "deadline": "2026-12-05T17:31:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "前出達吉",
+   "result": [
+    1,
+    2,
+    3
+   ],
+   "payout3t": 520,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 330,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 170,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 520,
+     "rank": 2
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 260,
+     "rank": 2
+    }
+   }
   }
  ]
 }
