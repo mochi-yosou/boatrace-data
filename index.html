@@ -165,13 +165,13 @@ overflow:hidden; margin-bottom:18px; scroll-margin-top:10px;
 background:linear-gradient(120deg,var(--navy) 0%,var(--navy2) 100%);
 padding:13px 14px; color:#fff;
 }
-.race-head.row1{ display:flex; align-items:center; gap:9px; flex-wrap:wrap;}
+.race-head .row1{ display:flex; align-items:center; gap:9px; flex-wrap:wrap;}
 .race-venue{ font-size:21px; font-weight:900;}
 .race-rno{ background:#fff; color:var(--navy); border-radius:6px; font-weight:900; padding:1px 9px; font-size:14.5px;}
 .race-name{ font-size:15.5px; font-weight:700;}
 .race-closed-badge{ background:var(--red); color:#fff; border-radius:999px; font-size:12px; font-weight:900; padding:3px 10px;}
 .race-title{ color:#bcd2ea; font-size:12.5px; margin-top:3px;}
-.race-head.row2{ display:flex; align-items:center; gap:10px; margin-top:8px; flex-wrap:wrap;}
+.race-head .row2{ display:flex; align-items:center; gap:10px; margin-top:8px; flex-wrap:wrap;}
 .race-deadline{ font-weight:900; font-size:15px; font-variant-numeric:tabular-nums;}
 .race-count{ font-weight:900; font-size:13.5px; background:rgba(255,255,255,.14); border-radius:999px; padding:3px 11px; font-variant-numeric:tabular-nums;}
 .race-count.soon{ background:#a1262e;}
@@ -234,6 +234,16 @@ color:#eaf2fb; padding:10px 12px; margin-bottom:8px;
 .vtbl tr.vhot td{ background:rgba(200,30,30,.10); }
 .vtbl td.vidx{ font-weight:900; }
 .vtag{ background:#c81e1e; color:#fff; border-radius:999px; font-size:10.5px; padding:2px 7px; margin-left:4px; }
+.hit-stats{ background:#152a44; color:#eaf2fb; border-radius:10px; padding:10px 12px; font-size:13.5px; margin-bottom:8px; line-height:1.7; }
+.hit-stats b{ color:#ffd54a; font-size:15px; }
+.hit-chip{ display:inline-block; background:rgba(200,30,30,.08); border:1px solid rgba(200,30,30,.35); color:#8f1414; border-radius:8px; padding:6px 10px; font-size:13px; font-weight:700; margin:0 6px 6px 0; }
+.hit-chip .pay{ color:#152a44; }
+.result-banner{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; background:linear-gradient(120deg,#7a5b00,#a87f0a); color:#fff; border-radius:10px; padding:10px 12px; margin-bottom:10px; }
+.rb-lbl{ font-weight:900; }
+.rb-combo{ font-size:18px; font-weight:900; letter-spacing:1px; }
+.rb-badge{ background:#c81e1e; border-radius:999px; padding:3px 10px; font-size:12px; font-weight:900; }
+.rb-none{ background:rgba(255,255,255,.18); border-radius:999px; padding:3px 10px; font-size:12px; font-weight:700; }
+.rb-pay{ margin-left:auto; font-weight:900; }
 .rnav{ display:flex; align-items:center; gap:8px; margin:12px 0; flex-wrap:wrap; }
 .btn-back{ background:#152a44; color:#fff; border:1px solid #152a44; border-radius:8px; font-size:13.5px; font-weight:700; padding:9px 14px; min-height:40px; cursor:pointer; }
 .rnav-links{ margin-left:auto; display:flex; gap:8px; }
@@ -396,6 +406,9 @@ table.cmp{ font-size:11px;}
 
 <h2 class="sec" id="liveSec">レースライブ <span class="cnt">各場の公式YouTubeへ</span></h2>
 <div class="live-grid" id="liveGrid"></div>
+
+<h2 class="sec" id="hitSec">本日の的中</h2>
+<div id="hitList"><div class="empty">結果を読み込み中…</div></div>
 
 <h2 class="sec">締切済み <span class="cnt" id="closedCnt"></span></h2>
 <div id="closedList"></div>
@@ -1555,6 +1568,7 @@ var SOURCES = [
 "https://raw.githubusercontent.com/mochi-yosou/boatrace-data/main/data.json",
 "https://cdn.jsdelivr.net/gh/mochi-yosou/boatrace-data@main/data.json"
 ];
+var RESULTS_SOURCES = SOURCES.map(function(u){ return u.replace("data.json", "results.json"); });
 var DEFAULT_WEIGHTS = { zenkokuWin:20, zenkokuRen2:8, touchiWin:10, motor:15, boat:5, st:10, session:10, exhibition:15, waku:[7,5.5,4.5,3.5,2.5,1.5]};
 
 var state = {
@@ -1922,6 +1936,7 @@ var venuesCnt = venues.length;
 var dateLbl = data.updatedAt? ((new Date(data.updatedAt).getMonth()+1)+"/"+new Date(data.updatedAt).getDate()): "―";
 $("chipTarget").textContent = "対象："+dateLbl+"・"+venuesCnt+"場 "+races.length+"レース";
 updatePanel();
+renderHits();
 applyRoute();
 }
 
@@ -1983,6 +1998,62 @@ if(state._routeAnchor){ location.hash = ""; setTimeout(go, 60); } else { go(); }
 });
 });
 
+/* ---------- 的中（結果） ---------- */
+function todayStr(){ var d = new Date(); return d.getFullYear()+"-"+pad2(d.getMonth()+1)+"-"+pad2(d.getDate()); }
+function renderHits(){
+var box = $("hitList"); if(!box) return;
+var all = state.results || [];
+var t = todayStr();
+var todays = all.filter(function(r){ return r.date === t; });
+function rate(hits, total){ return total? Math.round(hits/total*100): 0; }
+var hN = todays.filter(function(r){ return r.hitHonmei; }).length;
+var tN = todays.filter(function(r){ return r.hit3t; }).length;
+var aH = all.filter(function(r){ return r.hitHonmei; }).length;
+var aT = all.filter(function(r){ return r.hit3t; }).length;
+var h = '<div class="hit-stats">本日：結果確定 <b>'+todays.length+'</b>レース ／ ◎1着 <b>'+hN+'</b>（'+rate(hN, todays.length)+'%） ／ 3連単本命 <b>'+tN+'</b>（'+rate(tN, todays.length)+'%）<br />通算：'+all.length+'レース ／ ◎1着率 '+rate(aH, all.length)+'% ／ 3連単本命 '+rate(aT, all.length)+'%</div>';
+var hits = todays.filter(function(r){ return r.hitHonmei || r.hit3t; });
+if(hits.length){
+h += '<div>' + hits.map(function(r){
+var parts = [];
+if(r.hitHonmei) parts.push('◎'+r.honmeiWaku+' '+esc(r.honmeiName||"")+' 1着');
+if(r.hit3t) parts.push('3連単 '+(r.result||[]).join("-")+' 的中'+(r.payout3t? ' <span class="pay">払戻 ¥'+Number(r.payout3t).toLocaleString()+'</span>': ''));
+return '<span class="hit-chip">'+esc(r.venue)+' '+r.raceNo+'R｜'+parts.join('・')+'</span>';
+}).join("") + '</div>';
+} else if(todays.length){
+h += '<div class="empty">本日の的中はまだありません。</div>';
+} else {
+h += '<div class="empty">本日の結果はまだありません。</div>';
+}
+box.innerHTML = h;
+}
+function fetchResults(){
+var jobs = RESULTS_SOURCES.map(function(url){
+return fetch(url + "?t=" + Date.now(), { cache: "no-store" }).then(function(res){ if(!res.ok) throw new Error("http "+res.status); return res.json(); }).catch(function(){ return null; });
+});
+Promise.all(jobs).then(function(rs){
+var ok = rs.filter(function(r){ return r && Array.isArray(r.results); });
+if(!ok.length) return;
+ok.sort(function(a,b){ return (b.results.length||0)-(a.results.length||0); });
+state.results = ok[0].results;
+renderHits();
+applyRoute();
+});
+}
+function resultBanner(race){
+var all = state.results || [];
+var t = race.deadline? String(race.deadline).slice(0,10): "";
+var r = all.filter(function(x){ return x.venue===race.venue && x.raceNo===race.raceNo && x.date===t; })[0];
+if(!r) return "";
+var badges = "";
+if(r.hitHonmei) badges += '<span class="rb-badge">◎的中</span>';
+if(r.hit3t) badges += '<span class="rb-badge">3連単的中</span>';
+if(!badges){
+var pos = r.result? r.result.indexOf(r.honmeiWaku): -1;
+badges = '<span class="rb-none">◎は'+(pos>=0? (pos+1)+'着': '着外')+'</span>';
+}
+return '<div class="result-banner"><span class="rb-lbl">結果</span><span class="rb-combo">'+(r.result||[]).join("-")+'</span>'+badges+(r.payout3t? '<span class="rb-pay">3連単払戻 ¥'+Number(r.payout3t).toLocaleString()+'</span>': '')+'</div>';
+}
+
 /* ---------- 画面遷移（一覧⇔レース詳細） ---------- */
 function applyRoute(){
 var lv = $("listView"), rv = $("raceView");
@@ -2005,7 +2076,7 @@ var next = (idx>=0 && idx<sorted.length-1)? sorted[idx+1]: null;
 rv.innerHTML = '<div class="rnav"><button type="button" class="btn-back" data-back="1">← 一覧に戻る</button><span class="rnav-links">'
 + (prev? '<button type="button" class="btn-nav" data-goto="'+raceAnchor(prev)+'">← 前のレース</button>': '')
 + (next? '<button type="button" class="btn-nav" data-goto="'+raceAnchor(next)+'">次のレース →</button>': '')
-+ '</span></div>' + raceCard(race, W, isClosed);
++ '</span></div>' + resultBanner(race) + raceCard(race, W, isClosed);
 lv.style.display = "none";
 rv.style.display = "";
 if(state._routeAnchor !== anchor) window.scrollTo(0,0); else window.scrollTo(0, sy);
@@ -2473,7 +2544,7 @@ $("elapsed").textContent = "取得からの経過 " + fmtDur((Date.now()-state.l
 /* 自動更新カウントダウン */
 if(!state.fetching){
 state.nextIn -= 1;
-if(state.nextIn <= 0){ fetchData();}
+if(state.nextIn <= 0){ fetchData(); fetchResults(); }
 else $("nextAuto").textContent = "あと"+state.nextIn+"秒で自動更新";
 }
 }, 1000);
@@ -2486,6 +2557,7 @@ state.dataIsSnapshot = true;
 $("clock").textContent = fmtClock(new Date());
 renderAll();
 fetchData();
+fetchResults();
 </script>
 </body>
 </html>
