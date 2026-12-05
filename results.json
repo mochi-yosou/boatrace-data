@@ -3634,6 +3634,146 @@
      "rank": 2
     }
    }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "江戸川",
+   "raceNo": 12,
+   "deadline": "2026-12-05T16:00:00+09:00",
+   "honmeiWaku": 4,
+   "honmeiName": "竹下大樹",
+   "result": [
+    2,
+    4,
+    5
+   ],
+   "payout3t": 6890,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      2,
+      4
+     ],
+     "payout": 2770,
+     "rank": 4
+    },
+    "t2f": {
+     "combo": [
+      2,
+      4
+     ],
+     "payout": 920,
+     "rank": 2
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      2,
+      4,
+      5
+     ],
+     "payout": 1210,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "びわこ",
+   "raceNo": 12,
+   "deadline": "2026-12-05T16:02:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "井上遥妃",
+   "result": [
+    1,
+    2,
+    3
+   ],
+   "payout3t": 680,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 310,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 260,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 680,
+     "rank": 1
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 250,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "若松",
+   "raceNo": 3,
+   "deadline": "2026-12-05T16:11:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "佐藤謙史朗",
+   "result": [
+    6,
+    1,
+    3
+   ],
+   "payout3t": 14580,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "丸亀",
+   "raceNo": 3,
+   "deadline": "2026-12-05T16:13:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "池田浩美",
+   "result": [
+    4,
+    6,
+    3
+   ],
+   "payout3t": 25520,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
