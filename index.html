@@ -191,7 +191,16 @@ display:inline-flex; align-items:center; white-space:nowrap;
 /* ライブ場グリッド＋下部タブバー */
 body{ padding-bottom:86px; }
 h2.sec, #filter{ scroll-margin-top:8px; }
-.live-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+.live-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+.vtile{ position:relative; background:#152a44; border:1px solid rgba(255,255,255,.14); border-radius:10px; color:#eaf2fb; text-align:center; padding:15px 4px 0; cursor:pointer; overflow:hidden; display:flex; flex-direction:column; align-items:center; min-height:88px; }
+.vtile.off{ background:rgba(21,42,68,.4); color:#7e97b5; cursor:default; justify-content:center; padding:10px 4px; }
+.vt-name{ font-size:16.5px; font-weight:900; }
+.vt-day{ font-size:11.5px; color:#9fc0e4; margin-top:2px; }
+.vt-ladies{ font-size:10px; color:#ff8fb3; font-weight:700; }
+.vt-next{ margin-top:auto; width:100%; background:rgba(255,255,255,.08); font-size:13px; font-weight:900; padding:5px 0 6px; color:#7db8ff; font-variant-numeric:tabular-nums; }
+.vt-next.soon{ color:#ff6b6b; }
+.vt-live{ position:absolute; top:5px; right:7px; color:#ff5252; text-decoration:none; font-size:11px; z-index:2; }
+.vt-dn{ position:absolute; top:5px; left:7px; font-size:10.5px; }
 .live-tile{
 background:#152a44; border:1px solid rgba(255,255,255,.14); border-radius:10px;
 color:#eaf2fb; text-decoration:none; text-align:center; padding:11px 4px 9px;
@@ -404,7 +413,7 @@ table.cmp{ font-size:11px;}
 <h2 class="sec" id="openSec">いま買えるレース <span class="cnt" id="openCnt"></span></h2>
 <div id="openList"></div>
 
-<h2 class="sec" id="liveSec">レースライブ <span class="cnt">各場の公式YouTubeへ</span></h2>
+<h2 class="sec" id="liveSec">本日のレース予想 <span class="cnt">場タップで次レースのAI予想／▶はYouTubeライブ</span></h2>
 <div class="live-grid" id="liveGrid"></div>
 
 <h2 class="sec" id="hitSec">本日の的中</h2>
@@ -1977,12 +1986,23 @@ var nextByVenue = {};
 var cur = nextByVenue[r.venue];
 if(!cur || new Date(r.deadline).getTime() < new Date(cur.deadline).getTime()) nextByVenue[r.venue] = r;
 });
+var now = Date.now();
 el.innerHTML = VENUE_ORDER.map(function(v){
 var r = nextByVenue[v];
-var sub = r? (r.raceNo+"R / 締切 "+(r.deadlineLabel||"")) : "本日の対象なし";
-return '<a class="live-tile'+(r?"":" off")+'" href="'+VENUE_LIVE[v]+'" target="_blank" rel="noopener">'
-+ '<span class="lt-name">'+v+'</span>'
-+ '<span class="lt-sub">'+sub+'</span></a>';
+if(!r) return '<div class="vtile off"><span class="vt-name">'+v+'</span></div>';
+var day = "";
+if(r.title){ var mm = r.title.match(/（(.+?)）\s*$/); if(mm) day = mm[1]; }
+var ladies = /レディース|女子|ヴィーナス/.test((r.title||"")+" "+(r.raceName||""));
+var soon = new Date(r.deadline).getTime() - now < 15*60*1000;
+var night = new Date(r.deadline).getHours() >= 17;
+return '<div class="vtile" data-goto="'+raceAnchor(r)+'">'
++ '<span class="vt-dn">'+(night? "🌙": "☀")+'</span>'
++ '<a class="vt-live" href="'+VENUE_LIVE[v]+'" target="_blank" rel="noopener" aria-label="YouTubeライブ">▶</a>'
++ '<span class="vt-name">'+v+'</span>'
++ '<span class="vt-day">'+(day? esc(day): "　")+'</span>'
++ (ladies? '<span class="vt-ladies">♥女子</span>': '')
++ '<span class="vt-next'+(soon?" soon":"")+'">'+r.raceNo+'R '+(r.deadlineLabel||"")+'</span>'
++ '</div>';
 }).join("");
 }
 
@@ -2483,6 +2503,8 @@ var bk = e.target.closest? e.target.closest("[data-back]"): null;
 if(bk){ location.hash = ""; return; }
 var go = e.target.closest? e.target.closest("[data-goto]"): null;
 if(go){
+var innerA = e.target.closest? e.target.closest("a[href]"): null;
+if(innerA && innerA !== go) return;
 if(go.closest && go.closest(".tabbar")) return;
 var gid = go.getAttribute("data-goto");
 if(gid.indexOf("race-")===0){ location.hash = gid; return; }
