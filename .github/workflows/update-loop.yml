@@ -1,0 +1,46 @@
+name: update-loop
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+concurrency:
+  group: boatrace-update-loop
+  cancel-in-progress: false
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: pip install -q beautifulsoup4
+      - name: Configure git
+        run: |
+          git config user.name "mochi-yosou"
+          git config user.email "mochi-yosou@users.noreply.github.com"
+      - name: Update loop (about 9 minutes, cycles every ~75s, race hours only)
+        run: |
+          python3 - <<'PY'
+          import subprocess, sys, time
+          from datetime import datetime, timezone, timedelta
+          JST = timezone(timedelta(hours=9))
+          start = time.time()
+          while time.time() - start < 9 * 60:
+              now = datetime.now(JST)
+              if not (8 <= now.hour < 23 or (now.hour == 23 and now.minute <= 10)):
+                  print(f"{now:%H:%M} outside race hours, exit", flush=True)
+                  break
+              t0 = time.time()
+              r = subprocess.run([sys.executable, "tools/fetch_official.py", "cycle", "--repo", "."])
+              print(f"cycle done rc={r.returncode} in {time.time()-t0:.0f}s at {datetime.now(JST):%H:%M:%S}", flush=True)
+              wait = 75 - (time.time() - t0)
+              if time.time() - start >= 9 * 60:
+                  break
+              if wait > 0:
+                  time.sleep(wait)
+          PY
