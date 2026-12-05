@@ -5755,6 +5755,80 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-06",
+   "venue": "鳴門",
+   "raceNo": 1,
+   "deadline": "2026-12-06T08:35:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "野間大樹",
+   "result": [
+    6,
+    3,
+    2
+   ],
+   "payout3t": 14570,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "venue": "三国",
+   "raceNo": 1,
+   "deadline": "2026-12-06T08:51:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "黒井達矢",
+   "result": [
+    1,
+    3,
+    5
+   ],
+   "payout3t": 770,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      3
+     ],
+     "payout": 210,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      3
+     ],
+     "payout": 260,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      1,
+      3,
+      5
+     ],
+     "payout": 770,
+     "rank": 1
+    },
+    "t3f": {
+     "combo": [
+      1,
+      3,
+      5
+     ],
+     "payout": 420,
+     "rank": 1
+    }
+   }
   }
  ]
 }
