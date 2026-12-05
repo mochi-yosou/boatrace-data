@@ -12,6 +12,7 @@ jobs:
     timeout-minutes: 12
     permissions:
       contents: write
+      actions: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -44,3 +45,14 @@ jobs:
               if wait > 0:
                   time.sleep(wait)
           PY
+      - name: Chain next run (self-dispatch during race hours; cron is backup)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          H=$(TZ=Asia/Tokyo date +%H)
+          if [ "$H" -ge 8 ] && [ "$H" -lt 23 ]; then
+            gh workflow run update-loop.yml && echo "chained next run"
+          else
+            echo "night hours: not chaining (cron restarts in the morning)"
+          fi
