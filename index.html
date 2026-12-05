@@ -247,6 +247,20 @@ color:#eaf2fb; padding:10px 12px; margin-bottom:8px;
 .hit-stats b{ color:#ffd54a; font-size:15px; }
 .hit-chip{ display:inline-block; background:rgba(255,255,255,.95); border:1px solid rgba(255,255,255,.95); color:#22344d; border-radius:8px; padding:7px 11px; font-size:13.5px; font-weight:700; margin:0 6px 6px 0; }
 .hit-chip .pay{ color:#c81e1e; font-weight:900; }
+.hit-sub{ font-size:14.5px; font-weight:900; color:var(--ink); margin:14px 0 8px; }
+.pay-row{ display:flex; align-items:center; gap:10px; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:9px 12px; margin-bottom:7px; }
+.pay-rank{ flex:none; width:26px; height:26px; border-radius:50%; color:#fff; font-weight:900; font-size:14px; display:inline-flex; align-items:center; justify-content:center; background:#5b7aa6; }
+.pay-rank.r1{ background:#c9a227; }
+.pay-rank.r2{ background:#8d99a6; }
+.pay-rank.r3{ background:#b0763a; }
+.pay-main{ display:flex; flex-direction:column; gap:3px; }
+.pay-vr{ font-weight:900; font-size:14.5px; }
+.pay-date{ color:var(--ink3); font-size:12px; font-weight:700; margin-left:6px; }
+.pay-combo{ display:inline-flex; gap:3px; }
+.pay-amt{ margin-left:auto; color:#ff6b6b; font-weight:900; font-size:17px; font-variant-numeric:tabular-nums; }
+.hit-day{ display:flex; align-items:baseline; gap:10px; margin:14px 0 8px; }
+.hit-day .d{ font-size:15px; font-weight:900; }
+.hit-day .n{ color:var(--ink3); font-size:12.5px; font-weight:700; }
 .result-banner{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; background:linear-gradient(120deg,#7a5b00,#a87f0a); color:#fff; border-radius:10px; padding:10px 12px; margin-bottom:10px; }
 .rb-lbl{ font-weight:900; }
 .rb-combo{ font-size:18px; font-weight:900; letter-spacing:1px; }
@@ -2031,16 +2045,37 @@ var tN = todays.filter(function(r){ return r.hit3t; }).length;
 var aH = all.filter(function(r){ return r.hitHonmei; }).length;
 var aT = all.filter(function(r){ return r.hit3t; }).length;
 var h = '<div class="hit-stats">本日：結果確定 <b>'+todays.length+'</b>レース ／ ◎1着 <b>'+hN+'</b>（'+rate(hN, todays.length)+'%） ／ 3連単本命 <b>'+tN+'</b>（'+rate(tN, todays.length)+'%）<br />通算：'+all.length+'レース ／ ◎1着率 '+rate(aH, all.length)+'% ／ 3連単本命 '+rate(aT, all.length)+'%</div>';
-var hits = todays.filter(function(r){ return r.hitHonmei || r.hit3t; });
-if(hits.length){
-h += '<div>' + hits.map(function(r){
-var parts = [];
-if(r.hitHonmei) parts.push('◎'+r.honmeiWaku+' '+esc(r.honmeiName||"")+' 1着');
-if(r.hit3t) parts.push('3連単 '+(r.result||[]).join("-")+' 的中'+(r.payout3t? ' <span class="pay">払戻 ¥'+Number(r.payout3t).toLocaleString()+'</span>': ''));
-return '<span class="hit-chip">'+esc(r.venue)+' '+r.raceNo+'R｜'+parts.join('・')+'</span>';
-}).join("") + '</div>';
+function comboChips(r){
+return '<span class="pay-combo">'+(r.result||[]).map(function(w){ return '<span class="waku w'+w+'">'+w+'</span>'; }).join("")+'</span>';
+}
+function fmtDate(ds){
+var d = new Date(ds+"T00:00:00");
+var wd = "日月火水木金土".charAt(d.getDay());
+return (d.getMonth()+1)+"/"+d.getDate()+"（"+wd+"）";
+}
+function payRow(r, rank){
+return '<div class="pay-row">'
++ (rank? '<span class="pay-rank r'+rank+'">'+rank+'</span>': '')
++ '<span class="pay-main"><span><span class="pay-vr">'+esc(r.venue)+' '+r.raceNo+'R</span><span class="pay-date">'+fmtDate(r.date)+'</span></span>'
++ comboChips(r) + '</span>'
++ '<span class="pay-amt">'+(r.payout3t? Number(r.payout3t).toLocaleString()+'円': '―')+'</span></div>';
+}
+var hits3 = all.filter(function(r){ return r.hit3t; });
+hits3.sort(function(a,b){ return (a.date+(a.deadline||"")) < (b.date+(b.deadline||""))? 1: -1; });
+if(hits3.length){
+var top = hits3.slice().sort(function(a,b){ return (b.payout3t||0)-(a.payout3t||0); }).slice(0,3);
+h += '<div class="hit-sub">最近の高配当（3連単）</div>' + top.map(function(r, i){ return payRow(r, i+1); }).join("");
+var days = [];
+hits3.forEach(function(r){ if(days.indexOf(r.date)<0) days.push(r.date); });
+days.sort().reverse();
+days = days.slice(0, 7);
+days.forEach(function(ds){
+var rows = hits3.filter(function(r){ return r.date === ds; });
+h += '<div class="hit-day"><span class="d">'+fmtDate(ds)+'</span><span class="n">3連単的中 '+rows.length+'件</span></div>'
++ rows.map(function(r){ return payRow(r, 0); }).join("");
+});
 } else if(todays.length){
-h += '<div class="empty">本日の的中はまだありません。</div>';
+h += '<div class="empty">3連単の的中はまだありません。</div>';
 } else {
 h += '<div class="empty">本日の結果はまだありません。</div>';
 }
