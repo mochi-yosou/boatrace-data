@@ -203,8 +203,14 @@ def parse_beforeinfo(html):
             st = clean(tim.get_text())
             if st.startswith("."):
                 st = "0" + st
+            # コース番号は行の先頭セル（「コース ST」）から読む。欠場艇があると
+            # 行番号+1 ≠ コースになるため行順に頼ってはならない（2026-12-05 徳山11Rで
+            # 5枠・6枠の進入を 4・5 と誤読した）。Number span は枠番、Time span が展示ST。
+            rowtxt = clean(row.get_text(" "))
+            cm = re.match(r"^([1-6])\b", rowtxt)
+            course = cm.group(1) if cm else str(i + 1)
             e = exh.setdefault(waku, {"tenji": "", "tilt": "", "course": "", "st": ""})
-            e["course"] = str(i + 1)
+            e["course"] = course
             e["st"] = st
     return {"weather": weather, "exh": exh}
 
