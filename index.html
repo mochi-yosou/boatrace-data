@@ -177,15 +177,15 @@ padding:13px 14px; color:#fff;
 .race-count.soon{ background:#a1262e;}
 .race-dist{ color:#bcd2ea; font-size:12.5px;}
 .btn-share{
-background:rgba(255,255,255,.12); color:#fff;
+margin-left:auto; background:rgba(255,255,255,.12); color:#fff;
 border:1px solid rgba(255,255,255,.4); border-radius:8px;
 font-size:13px; font-weight:700; padding:7px 13px; min-height:38px;
 }
 .btn-live{
 margin-left:auto; background:#c81e1e; color:#fff; text-decoration:none;
 border:1px solid rgba(255,255,255,.4); border-radius:8px;
-font-size:13px; font-weight:700; padding:7px 13px; min-height:38px;
-display:inline-flex; align-items:center;
+font-size:13px; font-weight:700; padding:5px 12px; min-height:34px;
+display:inline-flex; align-items:center; white-space:nowrap;
 }
 .race-body{ padding:14px;}
 h3.blk{ font-size:15.5px; font-weight:900; margin:4px 0 10px; color:var(--ink);}
@@ -1915,6 +1915,7 @@ h += '<div class="race-head"><div class="row1">'
 + '<span class="race-rno">'+race.raceNo+'R</span>'
 + '<span class="race-name">'+esc(race.raceName||"")+'</span>'
 + (isClosed? '<span class="race-closed-badge">締切済み</span>': '')
++ (VENUE_LIVE[race.venue]? '<a class="btn-live" href="'+VENUE_LIVE[race.venue]+'" target="_blank" rel="noopener">▶ YouTubeライブ</a>': '')
 + '</div>'
 + (race.title? '<div class="race-title">'+esc(race.title)+'</div>': '')
 + '<div class="row2"><span class="race-deadline">締切 '+esc(race.deadlineLabel||"")+'</span>'
@@ -1922,7 +1923,6 @@ h += '<div class="race-head"><div class="row1">'
 + (race.distance? '<span class="race-dist">'+esc(race.distance)+'</span>': '')
 + '<span class="mchip">自信度 <span class="stars">'+starsStr(meta.stars)+'</span></span>'
 + '<span class="mchip are-'+areCls(meta.are)+'">荒れ度 '+meta.are+'</span>'
-+ (VENUE_LIVE[race.venue]? '<a class="btn-live" href="'+VENUE_LIVE[race.venue]+'" target="_blank" rel="noopener">▶ YouTubeライブ</a>': '')
 + '<button type="button" class="btn-share" data-share="'+id+'">シェア</button>'
 + '</div></div>';
 
