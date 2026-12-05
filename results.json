@@ -2747,6 +2747,58 @@
   },
   {
    "date": "2026-12-05",
+   "venue": "宮島",
+   "raceNo": 10,
+   "deadline": "2026-12-05T14:36:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "石倉洋行",
+   "result": [
+    1,
+    4,
+    6
+   ],
+   "payout3t": 700,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 320,
+     "rank": 3
+    },
+    "t2f": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 230,
+     "rank": 2
+    },
+    "t3": {
+     "combo": [
+      1,
+      4,
+      6
+     ],
+     "payout": 700,
+     "rank": 2
+    },
+    "t3f": {
+     "combo": [
+      1,
+      4,
+      6
+     ],
+     "payout": 360,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
    "venue": "徳山",
    "raceNo": 9,
    "deadline": "2026-12-05T14:39:00+09:00",
