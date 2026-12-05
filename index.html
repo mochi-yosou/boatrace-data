@@ -177,9 +177,15 @@ padding:13px 14px; color:#fff;
 .race-count.soon{ background:#a1262e;}
 .race-dist{ color:#bcd2ea; font-size:12.5px;}
 .btn-share{
-margin-left:auto; background:rgba(255,255,255,.12); color:#fff;
+background:rgba(255,255,255,.12); color:#fff;
 border:1px solid rgba(255,255,255,.4); border-radius:8px;
 font-size:13px; font-weight:700; padding:7px 13px; min-height:38px;
+}
+.btn-live{
+margin-left:auto; background:#c81e1e; color:#fff; text-decoration:none;
+border:1px solid rgba(255,255,255,.4); border-radius:8px;
+font-size:13px; font-weight:700; padding:7px 13px; min-height:38px;
+display:inline-flex; align-items:center;
 }
 .race-body{ padding:14px;}
 h3.blk{ font-size:15.5px; font-weight:900; margin:4px 0 10px; color:var(--ink);}
@@ -1865,6 +1871,33 @@ $("chipTarget").textContent = "対象："+dateLbl+"・"+venuesCnt+"場 "+races.l
 updatePanel();
 }
 
+var VENUE_LIVE = {
+"桐生": "https://www.youtube.com/@boatracejpkiryu/live",
+"戸田": "https://www.youtube.com/@BoatRace_TODA/live",
+"江戸川": "https://www.youtube.com/@uichi-edogawanice/live",
+"平和島": "https://www.youtube.com/@pstarheiwajima/live",
+"多摩川": "https://www.youtube.com/@brtamagawa/live",
+"浜名湖": "https://www.youtube.com/@%E3%83%AC%E3%83%BC%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%96%E5%85%AC%E5%BC%8F%E3%83%9C%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9%E6%B5%9C%E5%90%8D/live",
+"蒲郡": "https://www.youtube.com/@%E3%83%9C%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9%E8%92%B2%E9%83%A1%E5%85%AC%E5%BC%8Fyoutube%E3%83%81%E3%83%A3/live",
+"常滑": "https://www.youtube.com/@tokotan08/live",
+"津": "https://www.youtube.com/@%E3%83%9C%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9%E6%B4%A5%E3%81%85%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB/live",
+"三国": "https://www.youtube.com/@BOATRACE_MIKUNI/live",
+"びわこ": "https://www.youtube.com/@%E3%83%9C%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9%E3%81%B3%E3%82%8F%E3%81%93%E5%85%AC%E5%BC%8F%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D/live",
+"住之江": "https://www.youtube.com/@%E3%83%9C%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9%E4%BD%8F%E4%B9%8B%E6%B1%9F%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D/live",
+"尼崎": "https://www.youtube.com/@AMABOATRACE/live",
+"鳴門": "https://www.youtube.com/@%E3%83%9C%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9%E3%81%AA%E3%82%8B%E3%81%A8%E5%85%AC%E5%BC%8F%E3%81%A1%E3%82%83%E3%82%93%E3%81%AD%E3%82%8B/live",
+"丸亀": "https://www.youtube.com/@boatrace129/live",
+"児島": "https://www.youtube.com/@boatracekojima/live",
+"宮島": "https://www.youtube.com/@%E3%83%9C%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9%E5%AE%AE%E5%B3%B6%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E5%85%AC%E5%BC%8F/live",
+"徳山": "https://www.youtube.com/@%E3%83%9C%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9%E5%BE%B3%E5%B1%B1/live",
+"下関": "https://www.youtube.com/@%E3%83%9C%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9%E4%B8%8B%E9%96%A2%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB/live",
+"若松": "https://www.youtube.com/@%E3%83%9C%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9%E8%8B%A5%E6%9D%BE%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D-f2q/live",
+"芦屋": "https://www.youtube.com/@tvyoutube2909/live",
+"福岡": "https://www.youtube.com/@boatracejpfukuoka/live",
+"唐津": "https://www.youtube.com/@boatracekaratsu/live",
+"大村": "https://www.youtube.com/@boat-race-omura/live"
+};
+
 function raceCard(race, W, isClosed){
 var scored = computeRace(race, W);
 var meta = raceMeta(scored, race);
@@ -1889,6 +1922,7 @@ h += '<div class="race-head"><div class="row1">'
 + (race.distance? '<span class="race-dist">'+esc(race.distance)+'</span>': '')
 + '<span class="mchip">自信度 <span class="stars">'+starsStr(meta.stars)+'</span></span>'
 + '<span class="mchip are-'+areCls(meta.are)+'">荒れ度 '+meta.are+'</span>'
++ (VENUE_LIVE[race.venue]? '<a class="btn-live" href="'+VENUE_LIVE[race.venue]+'" target="_blank" rel="noopener">▶ YouTubeライブ</a>': '')
 + '<button type="button" class="btn-share" data-share="'+id+'">シェア</button>'
 + '</div></div>';
 

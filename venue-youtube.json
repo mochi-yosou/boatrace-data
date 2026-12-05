@@ -1,0 +1,133 @@
+{
+  "venues": {
+    "桐生": {
+      "channel": "https://www.youtube.com/@boatracejpkiryu",
+      "live": "https://www.youtube.com/@boatracejpkiryu/live",
+      "verified": true
+    },
+    "戸田": {
+      "channel": "https://www.youtube.com/@BoatRace_TODA",
+      "live": "https://www.youtube.com/@BoatRace_TODA/live",
+      "verified": true
+    },
+    "江戸川": {
+      "channel": "https://www.youtube.com/@uichi-edogawanice",
+      "live": "https://www.youtube.com/@uichi-edogawanice/live",
+      "verified": true
+    },
+    "平和島": {
+      "channel": "https://www.youtube.com/@pstarheiwajima",
+      "live": "https://www.youtube.com/@pstarheiwajima/live",
+      "verified": true
+    },
+    "多摩川": {
+      "channel": "https://www.youtube.com/@brtamagawa",
+      "live": "https://www.youtube.com/@brtamagawa/live",
+      "verified": true
+    },
+    "浜名湖": {
+      "channel": "https://www.youtube.com/@レースライブ公式ボートレース浜名",
+      "live": "https://www.youtube.com/@レースライブ公式ボートレース浜名/live",
+      "verified": true
+    },
+    "蒲郡": {
+      "channel": "https://www.youtube.com/@ボートレース蒲郡公式youtubeチャ",
+      "live": "https://www.youtube.com/@ボートレース蒲郡公式youtubeチャ/live",
+      "verified": true
+    },
+    "常滑": {
+      "channel": "https://www.youtube.com/@tokotan08",
+      "live": "https://www.youtube.com/@tokotan08/live",
+      "verified": true
+    },
+    "津": {
+      "channel": "https://www.youtube.com/@ボートレース津ぅ公式チャンネル",
+      "live": "https://www.youtube.com/@ボートレース津ぅ公式チャンネル/live",
+      "verified": true
+    },
+    "三国": {
+      "channel": "https://www.youtube.com/@BOATRACE_MIKUNI",
+      "live": "https://www.youtube.com/@BOATRACE_MIKUNI/live",
+      "verified": true
+    },
+    "びわこ": {
+      "channel": "https://www.youtube.com/@ボートレースびわこ公式メインチャンネ",
+      "live": "https://www.youtube.com/@ボートレースびわこ公式メインチャンネ/live",
+      "verified": true
+    },
+    "住之江": {
+      "channel": "https://www.youtube.com/@ボートレース住之江公式チャンネ",
+      "live": "https://www.youtube.com/@ボートレース住之江公式チャンネ/live",
+      "verified": true
+    },
+    "尼崎": {
+      "channel": "https://www.youtube.com/@AMABOATRACE",
+      "live": "https://www.youtube.com/@AMABOATRACE/live",
+      "verified": true
+    },
+    "鳴門": {
+      "channel": "https://www.youtube.com/@ボートレースなると公式ちゃんねる",
+      "live": "https://www.youtube.com/@ボートレースなると公式ちゃんねる/live",
+      "verified": true
+    },
+    "丸亀": {
+      "channel": "https://www.youtube.com/@boatrace129",
+      "live": "https://www.youtube.com/@boatrace129/live",
+      "verified": true
+    },
+    "児島": {
+      "channel": "https://www.youtube.com/@boatracekojima",
+      "live": "https://www.youtube.com/@boatracekojima/live",
+      "verified": true
+    },
+    "宮島": {
+      "channel": "https://www.youtube.com/@ボートレース宮島チャンネル公式",
+      "live": "https://www.youtube.com/@ボートレース宮島チャンネル公式/live",
+      "verified": true
+    },
+    "徳山": {
+      "channel": "https://www.youtube.com/@ボートレース徳山",
+      "live": "https://www.youtube.com/@ボートレース徳山/live",
+      "verified": true
+    },
+    "下関": {
+      "channel": "https://www.youtube.com/@ボートレース下関公式チャンネル",
+      "live": "https://www.youtube.com/@ボートレース下関公式チャンネル/live",
+      "verified": true
+    },
+    "若松": {
+      "channel": "https://www.youtube.com/@ボートレース若松公式チャンネ-f2q",
+      "live": "https://www.youtube.com/@ボートレース若松公式チャンネ-f2q/live",
+      "verified": true
+    },
+    "芦屋": {
+      "channel": "https://www.youtube.com/@tvyoutube2909",
+      "live": "https://www.youtube.com/@tvyoutube2909/live",
+      "verified": true
+    },
+    "福岡": {
+      "channel": "https://www.youtube.com/@boatracejpfukuoka",
+      "live": "https://www.youtube.com/@boatracejpfukuoka/live",
+      "verified": true
+    },
+    "唐津": {
+      "channel": "https://www.youtube.com/@boatracekaratsu",
+      "live": "https://www.youtube.com/@boatracekaratsu/live",
+      "verified": true
+    },
+    "大村": {
+      "channel": "https://www.youtube.com/@boat-race-omura",
+      "live": "https://www.youtube.com/@boat-race-omura/live",
+      "verified": true
+    }
+  },
+  "_notes": [
+    "全24場を確認済み（2026-12-05、各チャンネルページを実際に開いてチャンネル名・概要が公式であることを照合）。未確認の場はなし。",
+    "平和島: kcbn.jpのレースライブ一覧がリンクする公式チャンネルは「ピースターチャンネル」(@pstarheiwajima) で、レースライブ配信はここ。別名義「ボートレース平和島」のチャンネルも存在するがライブ用途はピースターチャンネルを採用。",
+    "津: メインの @ボートレース津ぅ公式チャンネル（出演者あり配信）を採用。純レース映像のサブチャンネルの存在がブログで言及されるが未検証のため不採用。",
+    "大村: メインch @boat-race-omura を採用。公式概要欄によると別途「レースライブch」も存在する。",
+    "児島: メイン @boatracekojima を採用。公式サブ「ガァ～コチャンネル」が別途存在する。",
+    "浜名湖・蒲郡・びわこ・住之江のハンドルは末尾が単語の途中で終わる形が正式ハンドル（実際に開いて表示確認済み）。",
+    "尼崎のハンドルは大文字 @AMABOATRACE（小文字 @amaboatrace でも同一チャンネルに解決される）。"
+  ]
+}
