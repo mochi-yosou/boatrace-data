@@ -1,827 +1,7 @@
 {
- "updatedAt": "2026-12-05T13:04:33+09:00",
+ "updatedAt": "2026-12-05T13:09:03+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
-  {
-   "venue": "徳山",
-   "raceNo": 6,
-   "raceName": "予選",
-   "title": "徳山クラウン争奪戦開設７３周年記念競走（3日目）",
-   "deadline": "2026-12-05T13:05:00+09:00",
-   "deadlineLabel": "13:05",
-   "distance": "H1800m",
-   "weather": "気温19.0℃ 晴 風速1m 水温16.0℃ 波高1cm（4R時点）",
-   "racers": [
-    {
-     "waku": 1,
-     "name": "山田祐也",
-     "regNo": "4757",
-     "class": "A1",
-     "branch": "徳島/高知",
-     "age": 37,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.15,
-     "zenkoku": {
-      "win": 6.74,
-      "ren2": 49.17
-     },
-     "touchi": {
-      "win": 6.59,
-      "ren2": 48.65
-     },
-     "motor": {
-      "no": 48,
-      "ren2": 33.73
-     },
-     "boat": {
-      "no": 62,
-      "ren2": 38.46
-     },
-     "session": [
-      "4",
-      "1",
-      "5"
-     ],
-     "exhibition": {
-      "tenjiTime": 6.94,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.0,
-      "tilt": 0.0,
-      "shinnyu": 1
-     }
-    },
-    {
-     "waku": 2,
-     "name": "桐生順平",
-     "regNo": "4444",
-     "class": "A1",
-     "branch": "埼玉/福島",
-     "age": 40,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.13,
-     "zenkoku": {
-      "win": 7.72,
-      "ren2": 42.31
-     },
-     "touchi": {
-      "win": 7.06,
-      "ren2": 29.41
-     },
-     "motor": {
-      "no": 72,
-      "ren2": 33.77
-     },
-     "boat": {
-      "no": 72,
-      "ren2": 20.0
-     },
-     "session": [
-      "5",
-      "2",
-      "3"
-     ],
-     "exhibition": {
-      "tenjiTime": 6.87,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.06,
-      "tilt": 0.0,
-      "shinnyu": 2
-     }
-    },
-    {
-     "waku": 3,
-     "name": "深谷知博",
-     "regNo": "4524",
-     "class": "A1",
-     "branch": "静岡/静岡",
-     "age": 38,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.11,
-     "zenkoku": {
-      "win": 6.81,
-      "ren2": 43.62
-     },
-     "touchi": {
-      "win": 6.89,
-      "ren2": 38.89
-     },
-     "motor": {
-      "no": 30,
-      "ren2": 38.51
-     },
-     "boat": {
-      "no": 21,
-      "ren2": 21.05
-     },
-     "session": [
-      "4",
-      "5",
-      "1"
-     ],
-     "exhibition": {
-      "tenjiTime": 6.83,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.03,
-      "tilt": 0.0,
-      "shinnyu": 3
-     }
-    },
-    {
-     "waku": 4,
-     "name": "塩田北斗",
-     "regNo": "4566",
-     "class": "A1",
-     "branch": "福岡/福岡",
-     "age": 38,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.14,
-     "zenkoku": {
-      "win": 6.61,
-      "ren2": 42.86
-     },
-     "touchi": {
-      "win": 6.41,
-      "ren2": 37.84
-     },
-     "motor": {
-      "no": 13,
-      "ren2": 39.16
-     },
-     "boat": {
-      "no": 25,
-      "ren2": 27.27
-     },
-     "session": [
-      "5",
-      "3"
-     ],
-     "exhibition": {
-      "tenjiTime": 6.88,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.17,
-      "tilt": 0.0,
-      "shinnyu": 4
-     }
-    },
-    {
-     "waku": 5,
-     "name": "稲田浩二",
-     "regNo": "4290",
-     "class": "A1",
-     "branch": "兵庫/兵庫",
-     "age": 41,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.12,
-     "zenkoku": {
-      "win": 6.76,
-      "ren2": 47.66
-     },
-     "touchi": {
-      "win": 5.96,
-      "ren2": 36.0
-     },
-     "motor": {
-      "no": 12,
-      "ren2": 34.48
-     },
-     "boat": {
-      "no": 45,
-      "ren2": 60.0
-     },
-     "session": [
-      "3",
-      "5",
-      "3"
-     ],
-     "exhibition": {
-      "tenjiTime": 6.9,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.13,
-      "tilt": 0.0,
-      "shinnyu": 5
-     }
-    },
-    {
-     "waku": 6,
-     "name": "原田篤志",
-     "regNo": "4064",
-     "class": "A1",
-     "branch": "山口/山口",
-     "age": 47,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.17,
-     "zenkoku": {
-      "win": 6.92,
-      "ren2": 56.59
-     },
-     "touchi": {
-      "win": 7.0,
-      "ren2": 56.73
-     },
-     "motor": {
-      "no": 54,
-      "ren2": 35.63
-     },
-     "boat": {
-      "no": 41,
-      "ren2": 27.27
-     },
-     "session": [
-      "4",
-      "1",
-      "6"
-     ],
-     "exhibition": {
-      "tenjiTime": 6.87,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.16,
-      "tilt": 0.0,
-      "shinnyu": 6
-     }
-    }
-   ],
-   "odds": {
-    "at": "12:52",
-    "t3": {
-     "1-2-3": 6.6,
-     "1-2-4": 11.8,
-     "1-2-5": 10.9,
-     "1-2-6": 24.2,
-     "1-3-2": 12.2,
-     "1-3-4": 22.1,
-     "1-3-5": 21.3,
-     "1-3-6": 42.5,
-     "1-4-2": 29.7,
-     "1-4-3": 48.5,
-     "1-4-5": 54.5,
-     "1-4-6": 73.5,
-     "1-5-2": 35.2,
-     "1-5-3": 49.4,
-     "1-5-4": 74.8,
-     "1-5-6": 83.0,
-     "1-6-2": 110.9,
-     "1-6-3": 176.4,
-     "1-6-4": 157.5,
-     "1-6-5": 213.2,
-     "2-1-3": 16.8,
-     "2-1-4": 28.0,
-     "2-1-5": 29.1,
-     "2-1-6": 52.1,
-     "2-3-1": 33.3,
-     "2-3-4": 66.0,
-     "2-3-5": 67.5,
-     "2-3-6": 138.1,
-     "2-4-1": 91.3,
-     "2-4-3": 122.5,
-     "2-4-5": 184.2,
-     "2-4-6": 263.4,
-     "2-5-1": 115.2,
-     "2-5-3": 126.3,
-     "2-5-4": 227.9,
-     "2-5-6": 260.9,
-     "2-6-1": 235.0,
-     "2-6-3": 435.4,
-     "2-6-4": 489.5,
-     "2-6-5": 428.6,
-     "3-1-2": 42.3,
-     "3-1-4": 66.1,
-     "3-1-5": 64.5,
-     "3-1-6": 115.3,
-     "3-2-1": 60.3,
-     "3-2-4": 103.1,
-     "3-2-5": 97.3,
-     "3-2-6": 224.2,
-     "3-4-1": 180.6,
-     "3-4-2": 156.6,
-     "3-4-5": 223.6,
-     "3-4-6": 297.6,
-     "3-5-1": 188.8,
-     "3-5-2": 165.4,
-     "3-5-4": 366.0,
-     "3-5-6": 286.2,
-     "3-6-1": 352.0,
-     "3-6-2": 492.4,
-     "3-6-4": 617.4,
-     "3-6-5": 379.5,
-     "4-1-2": 124.0,
-     "4-1-3": 239.8,
-     "4-1-5": 200.3,
-     "4-1-6": 211.5,
-     "4-2-1": 181.0,
-     "4-2-3": 294.4,
-     "4-2-5": 323.1,
-     "4-2-6": 501.4,
-     "4-3-1": 371.0,
-     "4-3-2": 369.3,
-     "4-3-5": 540.7,
-     "4-3-6": 478.2,
-     "4-5-1": 339.0,
-     "4-5-2": 352.0,
-     "4-5-3": 595.2,
-     "4-5-6": 467.4,
-     "4-6-1": 523.6,
-     "4-6-2": 586.7,
-     "4-6-3": 1074.0,
-     "4-6-5": 656.6,
-     "5-1-2": 91.4,
-     "5-1-3": 122.3,
-     "5-1-4": 210.5,
-     "5-1-6": 179.8,
-     "5-2-1": 165.4,
-     "5-2-3": 184.6,
-     "5-2-4": 386.6,
-     "5-2-6": 296.5,
-     "5-3-1": 323.1,
-     "5-3-2": 260.9,
-     "5-3-4": 586.7,
-     "5-3-6": 678.1,
-     "5-4-1": 393.9,
-     "5-4-2": 481.0,
-     "5-4-3": 732.1,
-     "5-4-6": 586.7,
-     "5-6-1": 574.5,
-     "5-6-2": 547.9,
-     "5-6-3": 880.1,
-     "5-6-4": 996.8,
-     "6-1-2": 329.6,
-     "6-1-3": 540.7,
-     "6-1-4": 919.2,
-     "6-1-5": 713.2,
-     "6-2-1": 478.2,
-     "6-2-3": 962.0,
-     "6-2-4": 1199.0,
-     "6-2-5": 1088.0,
-     "6-3-1": 1047.0,
-     "6-3-2": 1181.0,
-     "6-3-4": 1838.0,
-     "6-3-5": 1760.0,
-     "6-4-1": 1149.0,
-     "6-4-2": 1074.0,
-     "6-4-3": 1969.0,
-     "6-4-5": 1402.0,
-     "6-5-1": 1181.0,
-     "6-5-2": 973.3,
-     "6-5-3": 1378.0,
-     "6-5-4": 1477.0
-    },
-    "t2": {
-     "1-2": 2.4,
-     "1-3": 6.1,
-     "1-4": 14.0,
-     "1-5": 12.1,
-     "1-6": 36.5,
-     "2-1": 5.2,
-     "2-3": 23.8,
-     "2-4": 45.7,
-     "2-5": 46.6,
-     "2-6": 66.4,
-     "3-1": 15.2,
-     "3-2": 24.1,
-     "3-4": 33.7,
-     "3-5": 43.0,
-     "3-6": 47.6,
-     "4-1": 53.5,
-     "4-2": 87.7,
-     "4-3": 115.4,
-     "4-5": 156.6,
-     "4-6": 274.2,
-     "5-1": 56.2,
-     "5-2": 129.0,
-     "5-3": 146.2,
-     "5-4": 182.8,
-     "5-6": 274.2,
-     "6-1": 274.2,
-     "6-2": 219.3,
-     "6-3": 731.2,
-     "6-4": 731.2,
-     "6-5": 438.7
-    }
-   }
-  },
-  {
-   "venue": "江戸川",
-   "raceNo": 6,
-   "raceName": "予選",
-   "title": "にっぽん未来プロジェクト競走ｉｎ江戸川（初日）",
-   "deadline": "2026-12-05T13:09:00+09:00",
-   "deadlineLabel": "13:09",
-   "distance": "H1800m",
-   "weather": "気温15.0℃ 晴 風速1m 水温18.0℃ 波高5cm（4R時点）",
-   "racers": [
-    {
-     "waku": 1,
-     "name": "成貞琳平",
-     "regNo": "5178",
-     "class": "B1",
-     "branch": "愛知/岡山",
-     "age": 30,
-     "weightKg": 53,
-     "f": 0,
-     "l": 0,
-     "st": 0.19,
-     "zenkoku": {
-      "win": 4.63,
-      "ren2": 23.08
-     },
-     "touchi": {
-      "win": 3.42,
-      "ren2": 9.3
-     },
-     "motor": {
-      "no": 64,
-      "ren2": 48.36
-     },
-     "boat": {
-      "no": 52,
-      "ren2": 23.33
-     },
-     "session": [],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.26,
-      "tilt": 0.0,
-      "shinnyu": 1
-     }
-    },
-    {
-     "waku": 2,
-     "name": "石岡将太",
-     "regNo": "4550",
-     "class": "A2",
-     "branch": "群馬/群馬",
-     "age": 38,
-     "weightKg": 55,
-     "f": 0,
-     "l": 0,
-     "st": 0.16,
-     "zenkoku": {
-      "win": 5.32,
-      "ren2": 30.0
-     },
-     "touchi": {
-      "win": 5.63,
-      "ren2": 45.59
-     },
-     "motor": {
-      "no": 40,
-      "ren2": 30.95
-     },
-     "boat": {
-      "no": 65,
-      "ren2": 25.83
-     },
-     "session": [],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.23,
-      "tilt": 1.0,
-      "shinnyu": 2
-     }
-    },
-    {
-     "waku": 3,
-     "name": "南佑典",
-     "regNo": "4466",
-     "class": "A2",
-     "branch": "三重/三重",
-     "age": 40,
-     "weightKg": 51,
-     "f": 0,
-     "l": 0,
-     "st": 0.19,
-     "zenkoku": {
-      "win": 5.8,
-      "ren2": 38.89
-     },
-     "touchi": {
-      "win": 5.37,
-      "ren2": 23.33
-     },
-     "motor": {
-      "no": 38,
-      "ren2": 34.45
-     },
-     "boat": {
-      "no": 63,
-      "ren2": 33.33
-     },
-     "session": [],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.23,
-      "tilt": 1.5,
-      "shinnyu": 3
-     }
-    },
-    {
-     "waku": 4,
-     "name": "中岡駿",
-     "regNo": "5407",
-     "class": "B1",
-     "branch": "香川/香川",
-     "age": 22,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.19,
-     "zenkoku": {
-      "win": 3.75,
-      "ren2": 18.06
-     },
-     "touchi": {
-      "win": 0.0,
-      "ren2": 0.0
-     },
-     "motor": {
-      "no": 37,
-      "ren2": 51.22
-     },
-     "boat": {
-      "no": 24,
-      "ren2": 32.52
-     },
-     "session": [
-      "6"
-     ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.2,
-      "tilt": 1.0,
-      "shinnyu": 4
-     }
-    },
-    {
-     "waku": 5,
-     "name": "若林麗",
-     "regNo": "5285",
-     "class": "B1",
-     "branch": "東京/山梨",
-     "age": 27,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.19,
-     "zenkoku": {
-      "win": 3.72,
-      "ren2": 16.87
-     },
-     "touchi": {
-      "win": 2.59,
-      "ren2": 5.33
-     },
-     "motor": {
-      "no": 17,
-      "ren2": 40.98
-     },
-     "boat": {
-      "no": 71,
-      "ren2": 38.52
-     },
-     "session": [
-      "5"
-     ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.18,
-      "tilt": 0.5,
-      "shinnyu": 5
-     }
-    },
-    {
-     "waku": 6,
-     "name": "竹下大樹",
-     "regNo": "5018",
-     "class": "A1",
-     "branch": "福岡/福岡",
-     "age": 27,
-     "weightKg": 54,
-     "f": 0,
-     "l": 0,
-     "st": 0.14,
-     "zenkoku": {
-      "win": 6.89,
-      "ren2": 51.49
-     },
-     "touchi": {
-      "win": 7.2,
-      "ren2": 59.02
-     },
-     "motor": {
-      "no": 13,
-      "ren2": 42.86
-     },
-     "boat": {
-      "no": 20,
-      "ren2": 17.12
-     },
-     "session": [],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": 0.03,
-      "tilt": 0.5,
-      "shinnyu": 6
-     }
-    }
-   ],
-   "odds": {
-    "at": "12:54",
-    "t3": {
-     "1-2-3": 33.6,
-     "1-2-4": 61.1,
-     "1-2-5": 72.8,
-     "1-2-6": 34.9,
-     "1-3-2": 43.2,
-     "1-3-4": 79.7,
-     "1-3-5": 97.1,
-     "1-3-6": 57.6,
-     "1-4-2": 84.3,
-     "1-4-3": 98.1,
-     "1-4-5": 117.2,
-     "1-4-6": 134.2,
-     "1-5-2": 118.6,
-     "1-5-3": 125.9,
-     "1-5-4": 121.4,
-     "1-5-6": 121.4,
-     "1-6-2": 53.4,
-     "1-6-3": 59.6,
-     "1-6-4": 121.4,
-     "1-6-5": 196.2,
-     "2-1-3": 35.9,
-     "2-1-4": 68.9,
-     "2-1-5": 113.3,
-     "2-1-6": 33.0,
-     "2-3-1": 54.5,
-     "2-3-4": 51.0,
-     "2-3-5": 99.0,
-     "2-3-6": 15.2,
-     "2-4-1": 67.1,
-     "2-4-3": 88.7,
-     "2-4-5": 172.9,
-     "2-4-6": 117.2,
-     "2-5-1": 175.9,
-     "2-5-3": 130.8,
-     "2-5-4": 283.4,
-     "2-5-6": 147.8,
-     "2-6-1": 46.1,
-     "2-6-3": 20.3,
-     "2-6-4": 107.4,
-     "2-6-5": 137.8,
-     "3-1-2": 71.8,
-     "3-1-4": 129.1,
-     "3-1-5": 98.1,
-     "3-1-6": 67.5,
-     "3-2-1": 69.8,
-     "3-2-4": 56.6,
-     "3-2-5": 82.2,
-     "3-2-6": 37.5,
-     "3-4-1": 164.5,
-     "3-4-2": 167.2,
-     "3-4-5": 204.0,
-     "3-4-6": 129.1,
-     "3-5-1": 136.0,
-     "3-5-2": 69.4,
-     "3-5-4": 182.2,
-     "3-5-6": 161.9,
-     "3-6-1": 66.6,
-     "3-6-2": 41.9,
-     "3-6-4": 122.9,
-     "3-6-5": 156.9,
-     "4-1-2": 172.9,
-     "4-1-3": 188.9,
-     "4-1-5": 137.8,
-     "4-1-6": 130.8,
-     "4-2-1": 212.5,
-     "4-2-3": 161.9,
-     "4-2-5": 164.5,
-     "4-2-6": 132.5,
-     "4-3-1": 167.2,
-     "4-3-2": 175.9,
-     "4-3-5": 179.0,
-     "4-3-6": 120.0,
-     "4-5-1": 110.9,
-     "4-5-2": 97.1,
-     "4-5-3": 139.7,
-     "4-5-6": 84.3,
-     "4-6-1": 97.1,
-     "4-6-2": 108.5,
-     "4-6-3": 137.8,
-     "4-6-5": 99.0,
-     "5-1-2": 172.9,
-     "5-1-3": 121.4,
-     "5-1-4": 275.7,
-     "5-1-6": 268.5,
-     "5-2-1": 200.0,
-     "5-2-3": 217.1,
-     "5-2-4": 275.7,
-     "5-2-6": 208.2,
-     "5-3-1": 237.2,
-     "5-3-2": 172.9,
-     "5-3-4": 364.4,
-     "5-3-6": 268.5,
-     "5-4-1": 175.9,
-     "5-4-2": 159.4,
-     "5-4-3": 318.8,
-     "5-4-6": 161.9,
-     "5-6-1": 283.4,
-     "5-6-2": 212.5,
-     "5-6-3": 275.7,
-     "5-6-4": 463.8,
-     "6-1-2": 44.1,
-     "6-1-3": 50.5,
-     "6-1-4": 117.2,
-     "6-1-5": 255.0,
-     "6-2-1": 43.0,
-     "6-2-3": 23.1,
-     "6-2-4": 121.4,
-     "6-2-5": 217.1,
-     "6-3-1": 61.4,
-     "6-3-2": 23.6,
-     "6-3-4": 113.3,
-     "6-3-5": 179.0,
-     "6-4-1": 188.9,
-     "6-4-2": 167.2,
-     "6-4-3": 185.5,
-     "6-4-5": 255.0,
-     "6-5-1": 425.1,
-     "6-5-2": 164.5,
-     "6-5-3": 226.7,
-     "6-5-4": 248.8
-    },
-    "t2": {
-     "1-2": 6.1,
-     "1-3": 20.0,
-     "1-4": 26.6,
-     "1-5": 16.0,
-     "1-6": 7.0,
-     "2-1": 11.4,
-     "2-3": 12.6,
-     "2-4": 21.8,
-     "2-5": 80.0,
-     "2-6": 10.0,
-     "3-1": 26.6,
-     "3-2": 18.4,
-     "3-4": 40.0,
-     "3-5": 40.0,
-     "3-6": 24.0,
-     "4-1": 60.0,
-     "4-2": 34.2,
-     "4-3": 48.0,
-     "4-5": 80.0,
-     "4-6": 60.0,
-     "5-1": 26.6,
-     "5-3": 60.0,
-     "5-4": 240.0,
-     "5-6": 240.0,
-     "6-1": 17.1,
-     "6-2": 26.6,
-     "6-3": 26.6,
-     "6-4": 18.4,
-     "6-5": 40.0
-    }
-   }
-  },
   {
    "venue": "常滑",
    "raceNo": 7,
@@ -1242,7 +422,7 @@
    "deadline": "2026-12-05T13:17:00+09:00",
    "deadlineLabel": "13:17",
    "distance": "H1800m",
-   "weather": "気温20.0℃ 晴 風速3m 水温17.0℃ 波高3cm（4R時点）",
+   "weather": null,
    "racers": [
     {
      "waku": 1,
@@ -1275,15 +455,7 @@
       "5",
       "5"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 2,
@@ -1316,15 +488,7 @@
       "5",
       "3"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 3,
@@ -1357,15 +521,7 @@
       "6",
       "5"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 4,
@@ -1397,15 +553,7 @@
      "session": [
       "2"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 5,
@@ -1438,15 +586,7 @@
       "6",
       "6"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": -0.5,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 6,
@@ -1478,15 +618,7 @@
      "session": [
       "3"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": -0.5,
-      "shinnyu": null
-     }
+     "exhibition": null
     }
    ]
   },
@@ -1498,7 +630,7 @@
    "deadline": "2026-12-05T13:23:00+09:00",
    "deadlineLabel": "13:23",
    "distance": "H1800m",
-   "weather": "気温13.0℃ 曇 風速0m 水温16.0℃ 波高1cm（6R時点）",
+   "weather": null,
    "racers": [
     {
      "waku": 1,
@@ -1534,15 +666,7 @@
       "5",
       "5"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": -0.5,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 2,
@@ -1579,15 +703,7 @@
       "3",
       "4"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 3,
@@ -1623,15 +739,7 @@
       "6",
       "5"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": -0.5,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 4,
@@ -1668,15 +776,7 @@
       "1",
       "2"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 5,
@@ -1712,15 +812,7 @@
       "3",
       "4"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 6,
@@ -1756,15 +848,7 @@
       "1",
       "4"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     }
    ]
   },
@@ -1776,7 +860,7 @@
    "deadline": "2026-12-05T13:25:00+09:00",
    "deadlineLabel": "13:25",
    "distance": "H1800m",
-   "weather": "気温11.0℃ 晴 風速2m 水温12.0℃ 波高2cm（5R時点）",
+   "weather": null,
    "racers": [
     {
      "waku": 1,
@@ -1812,15 +896,7 @@
       "5",
       "1"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 2,
@@ -1856,15 +932,7 @@
       "1",
       "2"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 3,
@@ -1900,15 +968,7 @@
       "6",
       "6"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": -0.5,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 4,
@@ -1944,15 +1004,7 @@
       "5",
       "3"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 5,
@@ -1988,15 +1040,7 @@
       "6",
       "6"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": -0.5,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 6,
@@ -2032,15 +1076,7 @@
       "5",
       "3"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     }
    ]
   },
@@ -2052,7 +1088,7 @@
    "deadline": "2026-12-05T13:27:00+09:00",
    "deadlineLabel": "13:27",
    "distance": "H1800m",
-   "weather": "気温14.0℃ 晴 風速2m 水温10.0℃ 波高1cm（5R時点）",
+   "weather": null,
    "racers": [
     {
      "waku": 1,
@@ -2087,15 +1123,7 @@
       "2",
       "3"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 2,
@@ -2130,15 +1158,7 @@
       "1",
       "1"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": -0.5,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 3,
@@ -2173,15 +1193,7 @@
       "4",
       "2"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": -0.5,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 4,
@@ -2216,15 +1228,7 @@
       "4",
       "2"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 5,
@@ -2258,15 +1262,7 @@
       "5",
       "5"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 6,
@@ -2300,15 +1296,7 @@
       "1",
       "4"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     }
    ]
   },
@@ -2320,7 +1308,7 @@
    "deadline": "2026-12-05T13:33:00+09:00",
    "deadlineLabel": "13:33",
    "distance": "H1800m",
-   "weather": "気温19.0℃ 晴 風速4m 水温14.0℃ 波高4cm（9R時点）",
+   "weather": null,
    "racers": [
     {
      "waku": 1,
@@ -2356,15 +1344,7 @@
       "1",
       "3"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": -0.5,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 2,
@@ -2400,15 +1380,7 @@
       "3",
       "2"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 3,
@@ -2444,15 +1416,7 @@
       "4",
       "1"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 4,
@@ -2487,15 +1451,7 @@
       "1",
       "2"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 5,
@@ -2531,15 +1487,7 @@
       "6",
       "3"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": -0.5,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 6,
@@ -2574,15 +1522,3722 @@
       "3",
       "2"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "江戸川",
+   "raceNo": 7,
+   "raceName": "予選",
+   "title": "にっぽん未来プロジェクト競走ｉｎ江戸川（初日）",
+   "deadline": "2026-12-05T13:35:00+09:00",
+   "deadlineLabel": "13:35",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "笹木香吾",
+     "regNo": "5238",
+     "class": "A2",
+     "branch": "山口/山口",
+     "age": 27,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 5.89,
+      "ren2": 45.12
+     },
+     "touchi": {
+      "win": 5.0,
+      "ren2": 30.77
+     },
+     "motor": {
+      "no": 35,
+      "ren2": 24.8
+     },
+     "boat": {
+      "no": 18,
+      "ren2": 24.8
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "羽野諒",
+     "regNo": "5008",
+     "class": "B1",
+     "branch": "福岡/福岡",
+     "age": 29,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 4.85,
+      "ren2": 28.0
+     },
+     "touchi": {
+      "win": 4.27,
+      "ren2": 27.27
+     },
+     "motor": {
+      "no": 21,
+      "ren2": 25.22
+     },
+     "boat": {
+      "no": 30,
+      "ren2": 34.4
+     },
+     "session": [
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "近藤颯斗",
+     "regNo": "5319",
+     "class": "B1",
+     "branch": "愛知/愛知",
+     "age": 25,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 5.24,
+      "ren2": 35.56
+     },
+     "touchi": {
+      "win": 3.08,
+      "ren2": 10.26
+     },
+     "motor": {
+      "no": 34,
+      "ren2": 41.8
+     },
+     "boat": {
+      "no": 64,
+      "ren2": 47.5
+     },
+     "session": [
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "渡辺豊",
+     "regNo": "3303",
+     "class": "B1",
+     "branch": "東京/神奈川",
+     "age": 59,
+     "weightKg": 54,
+     "f": 0,
+     "l": 0,
+     "st": 0.2,
+     "zenkoku": {
+      "win": 4.68,
+      "ren2": 27.68
+     },
+     "touchi": {
+      "win": 6.01,
+      "ren2": 40.94
+     },
+     "motor": {
+      "no": 57,
+      "ren2": 41.6
+     },
+     "boat": {
+      "no": 50,
+      "ren2": 26.83
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "田村隆信",
+     "regNo": "4028",
+     "class": "A1",
+     "branch": "徳島/徳島",
+     "age": 48,
+     "weightKg": 56,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 5.84,
+      "ren2": 35.19
+     },
+     "touchi": {
+      "win": 6.33,
+      "ren2": 33.33
+     },
+     "motor": {
+      "no": 18,
+      "ren2": 28.1
+     },
+     "boat": {
+      "no": 22,
+      "ren2": 27.78
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "品川賢次",
+     "regNo": "3653",
+     "class": "B2",
+     "branch": "群馬/群馬",
+     "age": 53,
+     "weightKg": 54,
+     "f": 0,
+     "l": 0,
+     "st": 0.2,
+     "zenkoku": {
+      "win": 3.42,
+      "ren2": 6.06
+     },
+     "touchi": {
+      "win": 5.11,
+      "ren2": 29.82
+     },
+     "motor": {
+      "no": 45,
+      "ren2": 29.41
+     },
+     "boat": {
+      "no": 23,
+      "ren2": 24.58
+     },
+     "session": [
+      "4"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "徳山",
+   "raceNo": 7,
+   "raceName": "予選",
+   "title": "徳山クラウン争奪戦開設７３周年記念競走（3日目）",
+   "deadline": "2026-12-05T13:36:00+09:00",
+   "deadlineLabel": "13:36",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "上田龍星",
+     "regNo": "4908",
+     "class": "A1",
+     "branch": "大阪/大阪",
+     "age": 31,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 6.87,
+      "ren2": 47.62
+     },
+     "touchi": {
+      "win": 8.14,
+      "ren2": 72.22
+     },
+     "motor": {
+      "no": 29,
+      "ren2": 34.34
+     },
+     "boat": {
+      "no": 52,
+      "ren2": 16.67
+     },
+     "session": [
+      "3",
+      "3",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "寺田祥",
+     "regNo": "3942",
+     "class": "A1",
+     "branch": "山口/山口",
+     "age": 48,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 6.12,
+      "ren2": 36.26
+     },
+     "touchi": {
+      "win": 6.96,
+      "ren2": 46.15
+     },
+     "motor": {
+      "no": 37,
+      "ren2": 24.82
+     },
+     "boat": {
+      "no": 46,
+      "ren2": 54.55
+     },
+     "session": [
+      "2",
+      "6",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "末永和也",
+     "regNo": "5084",
+     "class": "A1",
+     "branch": "佐賀/佐賀",
+     "age": 27,
+     "weightKg": 51,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 7.16,
+      "ren2": 49.37
+     },
+     "touchi": {
+      "win": 7.29,
+      "ren2": 47.06
+     },
+     "motor": {
+      "no": 23,
+      "ren2": 35.19
+     },
+     "boat": {
+      "no": 59,
+      "ren2": 33.33
+     },
+     "session": [
+      "6",
+      "6",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "石渡鉄兵",
+     "regNo": "3716",
+     "class": "A1",
+     "branch": "東京/千葉",
+     "age": 51,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.12,
+     "zenkoku": {
+      "win": 6.17,
+      "ren2": 32.46
+     },
+     "touchi": {
+      "win": 3.78,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 20,
+      "ren2": 35.88
+     },
+     "boat": {
+      "no": 15,
+      "ren2": 55.0
+     },
+     "session": [
+      "3",
+      "1",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "茅原悠紀",
+     "regNo": "4418",
+     "class": "A1",
+     "branch": "岡山/岡山",
+     "age": 39,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 7.77,
+      "ren2": 59.17
+     },
+     "touchi": {
+      "win": 7.69,
+      "ren2": 61.11
+     },
+     "motor": {
+      "no": 65,
+      "ren2": 25.69
+     },
+     "boat": {
+      "no": 12,
+      "ren2": 55.0
+     },
+     "session": [
+      "6",
+      "3",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "石本裕武",
+     "regNo": "5267",
+     "class": "A1",
+     "branch": "大阪/大阪",
+     "age": 26,
+     "weightKg": 51,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 6.95,
+      "ren2": 58.0
+     },
+     "touchi": {
+      "win": 6.66,
+      "ren2": 55.17
+     },
+     "motor": {
+      "no": 33,
+      "ren2": 56.33
+     },
+     "boat": {
+      "no": 49,
+      "ren2": 40.0
+     },
+     "session": [
+      "3",
+      "4",
+      "3"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "芦屋",
+   "raceNo": 11,
+   "raceName": "一般戦",
+   "title": "ＢＴＳ金峰開設２２周年記念（最終日）",
+   "deadline": "2026-12-05T13:40:00+09:00",
+   "deadlineLabel": "13:40",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "鈴木裕隆",
+     "regNo": "4231",
+     "class": "B1",
+     "branch": "愛知/愛知",
+     "age": 43,
+     "weightKg": 55,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.55,
+      "ren2": 35.29
+     },
+     "touchi": {
+      "win": 5.12,
+      "ren2": 30.95
+     },
+     "motor": {
+      "no": 12,
+      "ren2": 36.3
+     },
+     "boat": {
+      "no": 147,
+      "ren2": 23.39
+     },
+     "session": [
+      "3",
+      "2",
+      "2",
+      "3",
+      "1",
+      "2",
+      "3",
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "松山将吾",
+     "regNo": "4828",
+     "class": "A1",
+     "branch": "滋賀/京都",
+     "age": 32,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 6.1,
+      "ren2": 47.89
+     },
+     "touchi": {
+      "win": 6.93,
+      "ren2": 46.67
+     },
+     "motor": {
+      "no": 26,
+      "ren2": 34.51
+     },
+     "boat": {
+      "no": 114,
+      "ren2": 40.67
+     },
+     "session": [
+      "1",
+      "2",
+      "6",
+      "1",
+      "2",
+      "5",
+      "6",
+      "4",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "山本梨菜",
+     "regNo": "4994",
+     "class": "A2",
+     "branch": "佐賀/佐賀",
+     "age": 28,
+     "weightKg": 47,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.48,
+      "ren2": 32.1
+     },
+     "touchi": {
+      "win": 5.56,
+      "ren2": 31.25
+     },
+     "motor": {
+      "no": 52,
+      "ren2": 29.63
+     },
+     "boat": {
+      "no": 112,
+      "ren2": 39.19
+     },
+     "session": [
+      "2",
+      "3",
+      "4",
+      "1",
+      "4",
+      "1",
+      "4",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "香月大輝",
+     "regNo": "5338",
+     "class": "B1",
+     "branch": "福岡/福岡",
+     "age": 26,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 4.85,
+      "ren2": 27.17
+     },
+     "touchi": {
+      "win": 3.12,
+      "ren2": 7.32
+     },
+     "motor": {
+      "no": 13,
+      "ren2": 40.27
+     },
+     "boat": {
+      "no": 124,
+      "ren2": 30.99
+     },
+     "session": [
+      "2",
+      "4",
+      "5",
+      "1",
+      "1",
+      "5",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "喜井つかさ",
+     "regNo": "4536",
+     "class": "A2",
+     "branch": "岡山/岡山",
+     "age": 36,
+     "weightKg": 47,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 6.16,
+      "ren2": 44.57
+     },
+     "touchi": {
+      "win": 5.36,
+      "ren2": 30.3
+     },
+     "motor": {
+      "no": 8,
+      "ren2": 46.76
+     },
+     "boat": {
+      "no": 130,
+      "ren2": 23.77
+     },
+     "session": [
+      "1",
+      "5",
+      "2",
+      "2",
+      "4",
+      "2",
+      "6",
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "乙津康志",
+     "regNo": "3463",
+     "class": "B1",
+     "branch": "東京/東京",
+     "age": 59,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 4.67,
+      "ren2": 26.58
+     },
+     "touchi": {
+      "win": 5.7,
+      "ren2": 40.0
+     },
+     "motor": {
+      "no": 47,
+      "ren2": 34.09
+     },
+     "boat": {
+      "no": 165,
+      "ren2": 35.14
+     },
+     "session": [
+      "1",
+      "5",
+      "4",
+      "3",
+      "3",
+      "3",
+      "6"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "福岡",
+   "raceNo": 7,
+   "raceName": "予選",
+   "title": "福岡Ｊ・アンクラス杯（2日目）",
+   "deadline": "2026-12-05T13:47:00+09:00",
+   "deadlineLabel": "13:47",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "齊藤大将",
+     "regNo": "4956",
+     "class": "B1",
+     "branch": "東京/千葉",
+     "age": 31,
+     "weightKg": 56,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 3.8,
+      "ren2": 30.0
+     },
+     "touchi": {
+      "win": 0.0,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 60,
+      "ren2": 25.0
+     },
+     "boat": {
+      "no": 170,
+      "ren2": 38.46
+     },
+     "session": [
+      "2",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "木村仁紀",
+     "regNo": "4743",
+     "class": "A1",
+     "branch": "滋賀/京都",
+     "age": 34,
+     "weightKg": 54,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 6.75,
+      "ren2": 47.06
+     },
+     "touchi": {
+      "win": 7.7,
+      "ren2": 70.0
+     },
+     "motor": {
+      "no": 58,
+      "ren2": 36.16
+     },
+     "boat": {
+      "no": 115,
+      "ren2": 35.29
+     },
+     "session": [
+      "1",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "鈴木成美",
+     "regNo": "4244",
+     "class": "B2",
+     "branch": "静岡/静岡",
+     "age": 40,
+     "weightKg": 45,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 4.21,
+      "ren2": 23.29
+     },
+     "touchi": {
+      "win": 4.32,
+      "ren2": 26.32
+     },
+     "motor": {
+      "no": 64,
+      "ren2": 30.49
+     },
+     "boat": {
+      "no": 141,
+      "ren2": 40.13
+     },
+     "session": [
+      "4",
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "浜野孝志",
+     "regNo": "4156",
+     "class": "A2",
+     "branch": "三重/三重",
+     "age": 45,
+     "weightKg": 56,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 6.03,
+      "ren2": 41.94
+     },
+     "touchi": {
+      "win": 6.91,
+      "ren2": 63.64
+     },
+     "motor": {
+      "no": 52,
+      "ren2": 33.54
+     },
+     "boat": {
+      "no": 163,
+      "ren2": 27.92
+     },
+     "session": [
+      "3",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "三木晴斗",
+     "regNo": "5249",
+     "class": "B1",
+     "branch": "徳島/徳島",
+     "age": 24,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 4.97,
+      "ren2": 29.21
+     },
+     "touchi": {
+      "win": 5.15,
+      "ren2": 30.0
+     },
+     "motor": {
+      "no": 73,
+      "ren2": 32.23
+     },
+     "boat": {
+      "no": 153,
+      "ren2": 28.77
+     },
+     "session": [
+      "1",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "谷川祐一",
+     "regNo": "4594",
+     "class": "B1",
+     "branch": "滋賀/滋賀",
+     "age": 45,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 6.26,
+      "ren2": 47.56
+     },
+     "touchi": {
+      "win": 6.37,
+      "ren2": 40.0
+     },
+     "motor": {
+      "no": 53,
+      "ren2": 26.37
+     },
+     "boat": {
+      "no": 113,
+      "ren2": 24.0
+     },
+     "session": [
+      "5",
+      "3"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "びわこ",
+   "raceNo": 8,
+   "raceName": "予選",
+   "title": "オールレディース ビーナスちゃんカップ（4日目）",
+   "deadline": "2026-12-05T13:55:00+09:00",
+   "deadlineLabel": "13:55",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "飯塚響",
+     "regNo": "5184",
+     "class": "B2",
+     "branch": "群馬/栃木",
+     "age": 27,
+     "weightKg": 46,
+     "f": 0,
+     "l": 0,
+     "st": 0.21,
+     "zenkoku": {
+      "win": 4.44,
+      "ren2": 23.08
+     },
+     "touchi": {
+      "win": 3.39,
+      "ren2": 11.11
+     },
+     "motor": {
+      "no": 37,
+      "ren2": 42.31
+     },
+     "boat": {
+      "no": 66,
+      "ren2": 30.92
+     },
+     "session": [
+      "6",
+      "1",
+      "5",
+      "4",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "孫崎百世",
+     "regNo": "4941",
+     "class": "B1",
+     "branch": "滋賀/北海道",
+     "age": 38,
+     "weightKg": 47,
+     "f": 0,
+     "l": 0,
+     "st": 0.21,
+     "zenkoku": {
+      "win": 4.54,
+      "ren2": 29.63
+     },
+     "touchi": {
+      "win": 5.09,
+      "ren2": 30.36
+     },
+     "motor": {
+      "no": 49,
+      "ren2": 39.47
+     },
+     "boat": {
+      "no": 31,
+      "ren2": 41.94
+     },
+     "session": [
+      "5",
+      "4",
+      "4",
+      "5",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "原田佑実",
+     "regNo": "4372",
+     "class": "A2",
+     "branch": "大阪/愛知",
+     "age": 39,
+     "weightKg": 46,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 6.43,
+      "ren2": 46.07
+     },
+     "touchi": {
+      "win": 5.68,
+      "ren2": 40.91
+     },
+     "motor": {
+      "no": 29,
+      "ren2": 36.49
+     },
+     "boat": {
+      "no": 40,
+      "ren2": 30.67
+     },
+     "session": [
+      "3",
+      "3",
+      "4",
+      "6",
+      "1",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "藤原早菜",
+     "regNo": "5189",
+     "class": "A2",
+     "branch": "岡山/岡山",
+     "age": 26,
+     "weightKg": 45,
+     "f": 0,
+     "l": 0,
+     "st": 0.2,
+     "zenkoku": {
+      "win": 5.66,
+      "ren2": 31.9
+     },
+     "touchi": {
+      "win": 4.09,
+      "ren2": 21.74
+     },
+     "motor": {
+      "no": 56,
+      "ren2": 30.63
+     },
+     "boat": {
+      "no": 21,
+      "ren2": 29.22
+     },
+     "session": [
+      "4",
+      "1",
+      "6",
+      "2",
+      "2",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "出穂和鼓",
+     "regNo": "5391",
+     "class": "B2",
+     "branch": "山口/山口",
+     "age": 18,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.23,
+     "zenkoku": {
+      "win": 1.76,
+      "ren2": 4.48
+     },
+     "touchi": {
+      "win": 1.57,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 62,
+      "ren2": 28.1
+     },
+     "boat": {
+      "no": 30,
+      "ren2": 32.47
+     },
+     "session": [
+      "5",
+      "6",
+      "5",
+      "6",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "深尾巴恵",
+     "regNo": "4843",
+     "class": "B1",
+     "branch": "静岡/群馬",
+     "age": 34,
+     "weightKg": 47,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 4.18,
+      "ren2": 17.07
+     },
+     "touchi": {
+      "win": 5.1,
+      "ren2": 24.14
+     },
+     "motor": {
+      "no": 31,
+      "ren2": 34.87
+     },
+     "boat": {
+      "no": 25,
+      "ren2": 36.54
+     },
+     "session": [
+      "6",
+      "1",
+      "3",
+      "2",
+      "5"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "戸田",
+   "raceNo": 8,
+   "raceName": "予選",
+   "title": "ステラアートカップ（3日目）",
+   "deadline": "2026-12-05T13:55:00+09:00",
+   "deadlineLabel": "13:55",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "柴田大輔",
+     "regNo": "4204",
+     "class": "B1",
+     "branch": "福岡/福岡",
+     "age": 44,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 4.81,
+      "ren2": 30.61
+     },
+     "touchi": {
+      "win": 2.0,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 19,
+      "ren2": 39.02
+     },
+     "boat": {
+      "no": 35,
+      "ren2": 32.91
+     },
+     "session": [
+      "3",
+      "6",
+      "3",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "小黒竜吾",
+     "regNo": "3748",
+     "class": "B1",
+     "branch": "埼玉/埼玉",
+     "age": 51,
+     "weightKg": 54,
+     "f": 1,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 3.89,
+      "ren2": 15.79
+     },
+     "touchi": {
+      "win": 4.31,
+      "ren2": 18.09
+     },
+     "motor": {
+      "no": 9,
+      "ren2": 31.71
+     },
+     "boat": {
+      "no": 61,
+      "ren2": 36.36
+     },
+     "session": [
+      "3",
+      "1",
+      "3",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "赤坂俊輔",
+     "regNo": "4174",
+     "class": "A1",
+     "branch": "長崎/長崎",
+     "age": 44,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 6.76,
+      "ren2": 53.4
+     },
+     "touchi": {
+      "win": 5.65,
+      "ren2": 23.53
+     },
+     "motor": {
+      "no": 40,
+      "ren2": 27.16
+     },
+     "boat": {
+      "no": 64,
+      "ren2": 18.57
+     },
+     "session": [
+      "2",
+      "5",
+      "4",
+      "3",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "鈴木秀茉",
+     "regNo": "4840",
+     "class": "B1",
+     "branch": "静岡/静岡",
+     "age": 35,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 3.82,
+      "ren2": 20.73
+     },
+     "touchi": {
+      "win": 4.6,
+      "ren2": 28.0
+     },
+     "motor": {
+      "no": 54,
+      "ren2": 48.72
+     },
+     "boat": {
+      "no": 15,
+      "ren2": 35.48
+     },
+     "session": [
+      "1",
+      "4",
+      "4",
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "吉川昭男",
+     "regNo": "3582",
+     "class": "A2",
+     "branch": "滋賀/滋賀",
+     "age": 53,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 6.72,
+      "ren2": 56.03
+     },
+     "touchi": {
+      "win": 5.45,
+      "ren2": 40.0
+     },
+     "motor": {
+      "no": 22,
+      "ren2": 25.4
+     },
+     "boat": {
+      "no": 73,
+      "ren2": 30.14
+     },
+     "session": [
+      "転",
+      "3",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "黒澤佳蓮",
+     "regNo": "5474",
+     "class": "B2",
+     "branch": "東京/福島",
+     "age": 25,
+     "weightKg": 48,
+     "f": 0,
+     "l": 0,
+     "st": null,
+     "zenkoku": {
+      "win": 1.13,
+      "ren2": 0.0
+     },
+     "touchi": {
+      "win": 0.0,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 12,
+      "ren2": 28.92
+     },
+     "boat": {
+      "no": 22,
+      "ren2": 24.32
+     },
+     "session": [
+      "6",
+      "6",
+      "6"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "江戸川",
+   "raceNo": 8,
+   "raceName": "予選",
+   "title": "にっぽん未来プロジェクト競走ｉｎ江戸川（初日）",
+   "deadline": "2026-12-05T14:02:00+09:00",
+   "deadlineLabel": "14:02",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "鳥居塚孝博",
+     "regNo": "3686",
+     "class": "A2",
+     "branch": "群馬/群馬",
+     "age": 51,
+     "weightKg": 51,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 5.45,
+      "ren2": 31.43
+     },
+     "touchi": {
+      "win": 6.23,
+      "ren2": 34.67
+     },
+     "motor": {
+      "no": 63,
+      "ren2": 31.67
+     },
+     "boat": {
+      "no": 19,
+      "ren2": 32.77
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "森作雄大",
+     "regNo": "4438",
+     "class": "B1",
+     "branch": "東京/茨城",
+     "age": 40,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 5.34,
+      "ren2": 35.85
+     },
+     "touchi": {
+      "win": 5.43,
+      "ren2": 36.32
+     },
+     "motor": {
+      "no": 39,
+      "ren2": 21.85
+     },
+     "boat": {
+      "no": 69,
+      "ren2": 27.5
+     },
+     "session": [
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "庄島潤成",
+     "regNo": "5375",
+     "class": "B1",
+     "branch": "山口/山口",
+     "age": 22,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 3.51,
+      "ren2": 9.57
+     },
+     "touchi": {
+      "win": 0.0,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 26,
+      "ren2": 35.83
+     },
+     "boat": {
+      "no": 37,
+      "ren2": 32.79
+     },
+     "session": [
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "芝田京介",
+     "regNo": "5103",
+     "class": "B2",
+     "branch": "埼玉/埼玉",
+     "age": 28,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.2,
+     "zenkoku": {
+      "win": 4.15,
+      "ren2": 24.69
+     },
+     "touchi": {
+      "win": 4.37,
+      "ren2": 22.0
+     },
+     "motor": {
+      "no": 22,
+      "ren2": 32.52
+     },
+     "boat": {
+      "no": 48,
+      "ren2": 30.0
+     },
+     "session": [
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "佐藤博亮",
+     "regNo": "4786",
+     "class": "A1",
+     "branch": "愛知/愛知",
+     "age": 38,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 7.12,
+      "ren2": 62.5
+     },
+     "touchi": {
+      "win": 6.6,
+      "ren2": 50.0
+     },
+     "motor": {
+      "no": 65,
+      "ren2": 34.92
+     },
+     "boat": {
+      "no": 62,
+      "ren2": 37.4
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "川島圭司",
+     "regNo": "4254",
+     "class": "A2",
+     "branch": "滋賀/滋賀",
+     "age": 43,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 5.54,
+      "ren2": 35.29
+     },
+     "touchi": {
+      "win": 0.0,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 56,
+      "ren2": 45.83
+     },
+     "boat": {
+      "no": 21,
+      "ren2": 28.93
+     },
+     "session": [],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "徳山",
+   "raceNo": 8,
+   "raceName": "予選",
+   "title": "徳山クラウン争奪戦開設７３周年記念競走（3日目）",
+   "deadline": "2026-12-05T14:07:00+09:00",
+   "deadlineLabel": "14:07",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "加藤翔馬",
+     "regNo": "4857",
+     "class": "A1",
+     "branch": "兵庫/兵庫",
+     "age": 29,
+     "weightKg": 54,
+     "f": 1,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 6.51,
+      "ren2": 41.27
+     },
+     "touchi": {
+      "win": 7.0,
+      "ren2": 45.45
+     },
+     "motor": {
+      "no": 43,
+      "ren2": 24.2
+     },
+     "boat": {
+      "no": 35,
+      "ren2": 40.0
+     },
+     "session": [
+      "6",
+      "5",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "仲谷颯仁",
+     "regNo": "4848",
+     "class": "A1",
+     "branch": "福岡/福岡",
+     "age": 32,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 7.29,
+      "ren2": 47.62
+     },
+     "touchi": {
+      "win": 5.28,
+      "ren2": 22.22
+     },
+     "motor": {
+      "no": 71,
+      "ren2": 31.21
+     },
+     "boat": {
+      "no": 68,
+      "ren2": 25.0
+     },
+     "session": [
+      "2",
+      "3",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "大上卓人",
+     "regNo": "4682",
+     "class": "A1",
+     "branch": "広島/広島",
+     "age": 36,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 6.88,
+      "ren2": 43.48
+     },
+     "touchi": {
+      "win": 6.37,
+      "ren2": 31.43
+     },
+     "motor": {
+      "no": 46,
+      "ren2": 34.76
+     },
+     "boat": {
+      "no": 55,
+      "ren2": 27.27
+     },
+     "session": [
+      "2",
+      "6",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "下出卓矢",
+     "regNo": "4415",
+     "class": "A1",
+     "branch": "福井/石川",
+     "age": 40,
+     "weightKg": 54,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 5.72,
+      "ren2": 38.18
+     },
+     "touchi": {
+      "win": 4.84,
+      "ren2": 28.0
+     },
+     "motor": {
+      "no": 41,
+      "ren2": 30.25
+     },
+     "boat": {
+      "no": 24,
+      "ren2": 20.0
+     },
+     "session": [
+      "6",
+      "6",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "竹田和哉",
+     "regNo": "4776",
+     "class": "A1",
+     "branch": "香川/愛媛",
+     "age": 32,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 7.73,
+      "ren2": 61.61
+     },
+     "touchi": {
+      "win": 7.0,
+      "ren2": 50.0
+     },
+     "motor": {
+      "no": 45,
+      "ren2": 23.85
+     },
+     "boat": {
+      "no": 60,
+      "ren2": 40.0
+     },
+     "session": [
+      "2",
+      "2",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "白井英治",
+     "regNo": "3897",
+     "class": "A1",
+     "branch": "山口/山口",
+     "age": 50,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 7.68,
+      "ren2": 49.0
+     },
+     "touchi": {
+      "win": 8.25,
+      "ren2": 62.65
+     },
+     "motor": {
+      "no": 74,
+      "ren2": 43.57
+     },
+     "boat": {
+      "no": 38,
+      "ren2": 50.0
+     },
+     "session": [
+      "1",
+      "4",
+      "2"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "常滑",
+   "raceNo": 9,
+   "raceName": "予選",
+   "title": "ＢＴＳ栄開設１１周年マンスリーＢＯＡＴＲＡＣＥ杯（2日目）",
+   "deadline": "2026-12-05T14:12:00+09:00",
+   "deadlineLabel": "14:12",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "岡祐臣",
+     "regNo": "4261",
+     "class": "A2",
+     "branch": "三重/三重",
+     "age": 42,
+     "weightKg": 54,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 6.37,
+      "ren2": 46.6
+     },
+     "touchi": {
+      "win": 6.53,
+      "ren2": 52.78
+     },
+     "motor": {
+      "no": 22,
+      "ren2": 30.43
+     },
+     "boat": {
+      "no": 67,
+      "ren2": 35.51
+     },
+     "session": [
+      "5",
+      "4",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "鈴木唯央",
+     "regNo": "5313",
+     "class": "B1",
+     "branch": "群馬/群馬",
+     "age": 26,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 3.96,
+      "ren2": 16.22
+     },
+     "touchi": {
+      "win": 2.57,
+      "ren2": 5.71
+     },
+     "motor": {
+      "no": 53,
+      "ren2": 34.29
+     },
+     "boat": {
+      "no": 18,
+      "ren2": 35.24
+     },
+     "session": [
+      "4",
+      "1",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "川上聡介",
+     "regNo": "3848",
+     "class": "B1",
+     "branch": "愛知/愛知",
+     "age": 49,
+     "weightKg": 57,
+     "f": 1,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 4.49,
+      "ren2": 26.37
+     },
+     "touchi": {
+      "win": 5.38,
+      "ren2": 31.87
+     },
+     "motor": {
+      "no": 26,
+      "ren2": 35.9
+     },
+     "boat": {
+      "no": 13,
+      "ren2": 33.33
+     },
+     "session": [
+      "1",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "繁野谷圭介",
+     "regNo": "3915",
+     "class": "A2",
+     "branch": "大阪/大阪",
+     "age": 52,
+     "weightKg": 52,
+     "f": 1,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 6.34,
+      "ren2": 49.55
+     },
+     "touchi": {
+      "win": 5.81,
+      "ren2": 45.24
+     },
+     "motor": {
+      "no": 29,
+      "ren2": 31.58
+     },
+     "boat": {
+      "no": 49,
+      "ren2": 22.73
+     },
+     "session": [
+      "4",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "中里優子",
+     "regNo": "3579",
+     "class": "B1",
+     "branch": "埼玉/東京",
+     "age": 53,
+     "weightKg": 48,
+     "f": 0,
+     "l": 0,
+     "st": 0.2,
+     "zenkoku": {
+      "win": 5.14,
+      "ren2": 30.56
+     },
+     "touchi": {
+      "win": 4.1,
+      "ren2": 14.29
+     },
+     "motor": {
+      "no": 14,
+      "ren2": 40.63
+     },
+     "boat": {
+      "no": 52,
+      "ren2": 33.33
+     },
+     "session": [
+      "妨",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "常住蓮",
+     "regNo": "5142",
+     "class": "A1",
+     "branch": "佐賀/佐賀",
+     "age": 25,
+     "weightKg": 51,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 6.92,
+      "ren2": 48.91
+     },
+     "touchi": {
+      "win": 7.5,
+      "ren2": 55.88
+     },
+     "motor": {
+      "no": 30,
+      "ren2": 54.05
+     },
+     "boat": {
+      "no": 66,
+      "ren2": 34.41
+     },
+     "session": [
+      "3",
+      "1",
+      "3"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "福岡",
+   "raceNo": 8,
+   "raceName": "予選",
+   "title": "福岡Ｊ・アンクラス杯（2日目）",
+   "deadline": "2026-12-05T14:15:00+09:00",
+   "deadlineLabel": "14:15",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "久富政弘",
+     "regNo": "3508",
+     "class": "A2",
+     "branch": "佐賀/佐賀",
+     "age": 55,
+     "weightKg": 54,
+     "f": 0,
+     "l": 0,
+     "st": 0.2,
+     "zenkoku": {
+      "win": 4.77,
+      "ren2": 26.27
+     },
+     "touchi": {
+      "win": 4.22,
+      "ren2": 10.81
+     },
+     "motor": {
+      "no": 21,
+      "ren2": 35.45
+     },
+     "boat": {
+      "no": 101,
+      "ren2": 31.21
+     },
+     "session": [
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "菊池宏志",
+     "regNo": "4871",
+     "class": "B1",
+     "branch": "山口/山口",
+     "age": 34,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 3.92,
+      "ren2": 22.67
+     },
+     "touchi": {
+      "win": 4.36,
+      "ren2": 28.57
+     },
+     "motor": {
+      "no": 70,
+      "ren2": 38.42
+     },
+     "boat": {
+      "no": 134,
+      "ren2": 39.49
+     },
+     "session": [
+      "5",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "宮崎安奈",
+     "regNo": "5182",
+     "class": "B1",
+     "branch": "埼玉/埼玉",
+     "age": 28,
+     "weightKg": 47,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 4.41,
+      "ren2": 24.18
+     },
+     "touchi": {
+      "win": 0.0,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 22,
+      "ren2": 32.66
+     },
+     "boat": {
+      "no": 145,
+      "ren2": 45.45
+     },
+     "session": [
+      "5",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "寺島吉彦",
+     "regNo": "4723",
+     "class": "B1",
+     "branch": "東京/福島",
+     "age": 40,
+     "weightKg": 51,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.05,
+      "ren2": 32.2
+     },
+     "touchi": {
+      "win": 5.45,
+      "ren2": 36.36
+     },
+     "motor": {
+      "no": 20,
+      "ren2": 38.19
+     },
+     "boat": {
+      "no": 138,
+      "ren2": 43.31
+     },
+     "session": [
+      "6",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "杉山勝匡",
+     "regNo": "4552",
+     "class": "B1",
+     "branch": "佐賀/佐賀",
+     "age": 37,
+     "weightKg": 50,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 3.85,
+      "ren2": 21.35
+     },
+     "touchi": {
+      "win": 5.5,
+      "ren2": 43.75
+     },
+     "motor": {
+      "no": 69,
+      "ren2": 23.68
+     },
+     "boat": {
+      "no": 150,
+      "ren2": 32.9
+     },
+     "session": [
+      "6",
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "海野康志郎",
+     "regNo": "4324",
+     "class": "A1",
+     "branch": "山口/山口",
+     "age": 38,
+     "weightKg": 57,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 6.87,
+      "ren2": 49.56
+     },
+     "touchi": {
+      "win": 6.48,
+      "ren2": 48.28
+     },
+     "motor": {
+      "no": 14,
+      "ren2": 36.54
+     },
+     "boat": {
+      "no": 124,
+      "ren2": 31.51
+     },
+     "session": [
+      "4",
+      "1"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "唐津",
+   "raceNo": 12,
+   "raceName": "予選",
+   "title": "第１１回楽天銀行賞（3日目）",
+   "deadline": "2026-12-05T14:17:00+09:00",
+   "deadlineLabel": "14:17",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "淺田千亜希",
+     "regNo": "3645",
+     "class": "B2",
+     "branch": "徳島/徳島",
+     "age": 54,
+     "weightKg": 46,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 4.69,
+      "ren2": 37.5
+     },
+     "touchi": {
+      "win": 5.73,
+      "ren2": 40.0
+     },
+     "motor": {
+      "no": 61,
+      "ren2": 39.22
+     },
+     "boat": {
+      "no": 30,
+      "ren2": 30.12
+     },
+     "session": [
+      "1",
+      "2",
+      "1",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "生方靖亜",
+     "regNo": "5090",
+     "class": "B1",
+     "branch": "群馬/群馬",
+     "age": 26,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 5.59,
+      "ren2": 36.23
+     },
+     "touchi": {
+      "win": 4.67,
+      "ren2": 33.33
+     },
+     "motor": {
+      "no": 3,
+      "ren2": 19.05
+     },
+     "boat": {
+      "no": 27,
+      "ren2": 26.74
+     },
+     "session": [
+      "3",
+      "2",
+      "1",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "米丸乃絵",
+     "regNo": "5193",
+     "class": "A1",
+     "branch": "福岡/熊本",
+     "age": 25,
+     "weightKg": 47,
+     "f": 1,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 7.06,
+      "ren2": 58.33
+     },
+     "touchi": {
+      "win": 5.9,
+      "ren2": 36.67
+     },
+     "motor": {
+      "no": 14,
+      "ren2": 32.56
+     },
+     "boat": {
+      "no": 34,
+      "ren2": 35.8
+     },
+     "session": [
+      "2",
+      "6",
+      "3",
+      "1",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "小林愛実",
+     "regNo": "5165",
+     "class": "B1",
+     "branch": "岡山/岡山",
+     "age": 26,
+     "weightKg": 47,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.47,
+      "ren2": 31.82
+     },
+     "touchi": {
+      "win": 3.42,
+      "ren2": 12.5
+     },
+     "motor": {
+      "no": 53,
+      "ren2": 50.94
+     },
+     "boat": {
+      "no": 44,
+      "ren2": 34.91
+     },
+     "session": [
+      "3",
+      "3",
+      "2",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "蒲原健太",
+     "regNo": "4873",
+     "class": "B1",
+     "branch": "佐賀/佐賀",
+     "age": 33,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.2,
+     "zenkoku": {
+      "win": 4.73,
+      "ren2": 30.61
+     },
+     "touchi": {
+      "win": 5.53,
+      "ren2": 36.49
+     },
+     "motor": {
+      "no": 30,
+      "ren2": 34.09
+     },
+     "boat": {
+      "no": 55,
+      "ren2": 38.55
+     },
+     "session": [
+      "2",
+      "3",
+      "3",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "加藤高史",
+     "regNo": "3445",
+     "class": "B1",
+     "branch": "埼玉/東京",
+     "age": 57,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.18,
+     "zenkoku": {
+      "win": 5.24,
+      "ren2": 34.48
+     },
+     "touchi": {
+      "win": 4.63,
+      "ren2": 29.63
+     },
+     "motor": {
+      "no": 44,
+      "ren2": 39.02
+     },
+     "boat": {
+      "no": 33,
+      "ren2": 25.75
+     },
+     "session": [
+      "4",
+      "4",
+      "1",
+      "1"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "芦屋",
+   "raceNo": 12,
+   "raceName": "優勝戦",
+   "title": "ＢＴＳ金峰開設２２周年記念（最終日）",
+   "deadline": "2026-12-05T14:20:00+09:00",
+   "deadlineLabel": "14:20",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "宮田龍馬",
+     "regNo": "5016",
+     "class": "A1",
+     "branch": "兵庫/兵庫",
+     "age": 28,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 6.92,
+      "ren2": 49.04
+     },
+     "touchi": {
+      "win": 5.54,
+      "ren2": 28.57
+     },
+     "motor": {
+      "no": 33,
+      "ren2": 38.26
+     },
+     "boat": {
+      "no": 145,
+      "ren2": 27.56
+     },
+     "session": [
+      "1",
+      "3",
+      "2",
+      "1",
+      "5",
+      "1",
+      "4",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "西野翔太",
+     "regNo": "4302",
+     "class": "A1",
+     "branch": "広島/広島",
+     "age": 43,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 6.68,
+      "ren2": 53.85
+     },
+     "touchi": {
+      "win": 5.92,
+      "ren2": 42.62
+     },
+     "motor": {
+      "no": 18,
+      "ren2": 23.49
+     },
+     "boat": {
+      "no": 119,
+      "ren2": 28.47
+     },
+     "session": [
+      "5",
+      "1",
+      "1",
+      "1",
+      "3",
+      "2",
+      "2",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "鈴木孝明",
+     "regNo": "5066",
+     "class": "A1",
+     "branch": "埼玉/埼玉",
+     "age": 28,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 6.4,
+      "ren2": 46.28
+     },
+     "touchi": {
+      "win": 6.44,
+      "ren2": 55.56
+     },
+     "motor": {
+      "no": 51,
+      "ren2": 22.79
+     },
+     "boat": {
+      "no": 150,
+      "ren2": 25.0
+     },
+     "session": [
+      "2",
+      "6",
+      "1",
+      "4",
+      "1",
+      "2",
+      "3",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "吉田俊彦",
+     "regNo": "4055",
+     "class": "A2",
+     "branch": "兵庫/兵庫",
+     "age": 48,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 6.17,
+      "ren2": 50.0
+     },
+     "touchi": {
+      "win": 7.2,
+      "ren2": 70.0
+     },
+     "motor": {
+      "no": 17,
+      "ren2": 34.21
+     },
+     "boat": {
+      "no": 111,
+      "ren2": 18.8
+     },
+     "session": [
+      "5",
+      "1",
+      "1",
+      "1",
+      "3",
+      "1",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "長谷川暖",
+     "regNo": "5356",
+     "class": "B1",
+     "branch": "岡山/鳥取",
+     "age": 21,
+     "weightKg": 51,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 5.24,
+      "ren2": 31.33
+     },
+     "touchi": {
+      "win": 4.86,
+      "ren2": 35.71
+     },
+     "motor": {
+      "no": 37,
+      "ren2": 38.41
+     },
+     "boat": {
+      "no": 120,
+      "ren2": 30.53
+     },
+     "session": [
+      "5",
+      "2",
+      "1",
+      "2",
+      "1",
+      "1",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "稗田聖也",
+     "regNo": "4506",
+     "class": "A1",
+     "branch": "福岡/福岡",
+     "age": 38,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 5.97,
+      "ren2": 42.24
+     },
+     "touchi": {
+      "win": 6.58,
+      "ren2": 52.7
+     },
+     "motor": {
+      "no": 23,
+      "ren2": 40.71
+     },
+     "boat": {
+      "no": 169,
+      "ren2": 29.84
+     },
+     "session": [
+      "1",
+      "1",
+      "1",
+      "4",
+      "4",
+      "3",
+      "2",
+      "2"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "びわこ",
+   "raceNo": 9,
+   "raceName": "予選",
+   "title": "オールレディース ビーナスちゃんカップ（4日目）",
+   "deadline": "2026-12-05T14:26:00+09:00",
+   "deadlineLabel": "14:26",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "真子奈津実",
+     "regNo": "4525",
+     "class": "B1",
+     "branch": "福岡/福岡",
+     "age": 38,
+     "weightKg": 47,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 5.41,
+      "ren2": 30.26
+     },
+     "touchi": {
+      "win": 5.1,
+      "ren2": 30.0
+     },
+     "motor": {
+      "no": 39,
+      "ren2": 36.94
+     },
+     "boat": {
+      "no": 22,
+      "ren2": 37.75
+     },
+     "session": [
+      "6",
+      "4",
+      "3",
+      "6",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "山口真喜子",
+     "regNo": "5129",
+     "class": "A2",
+     "branch": "長崎/長崎",
+     "age": 29,
+     "weightKg": 47,
+     "f": 1,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.89,
+      "ren2": 42.48
+     },
+     "touchi": {
+      "win": 5.55,
+      "ren2": 38.71
+     },
+     "motor": {
+      "no": 57,
+      "ren2": 42.11
+     },
+     "boat": {
+      "no": 69,
+      "ren2": 41.45
+     },
+     "session": [
+      "2",
+      "4",
+      "2",
+      "1",
+      "1",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "佐藤ほのか",
+     "regNo": "5153",
+     "class": "B1",
+     "branch": "東京/東京",
+     "age": 30,
+     "weightKg": 47,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 3.82,
+      "ren2": 12.05
+     },
+     "touchi": {
+      "win": 4.43,
+      "ren2": 28.57
+     },
+     "motor": {
+      "no": 46,
+      "ren2": 32.28
+     },
+     "boat": {
+      "no": 71,
+      "ren2": 32.65
+     },
+     "session": [
+      "5",
+      "5",
+      "6",
+      "4",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "大石真央",
+     "regNo": "5079",
+     "class": "B1",
+     "branch": "静岡/静岡",
+     "age": 28,
+     "weightKg": 45,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.46,
+      "ren2": 35.71
+     },
+     "touchi": {
+      "win": 4.79,
+      "ren2": 27.59
+     },
+     "motor": {
+      "no": 40,
+      "ren2": 43.95
+     },
+     "boat": {
+      "no": 60,
+      "ren2": 38.06
+     },
+     "session": [
+      "2",
+      "1",
+      "1",
+      "2",
+      "5",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "若狭奈美子",
+     "regNo": "4373",
+     "class": "A1",
+     "branch": "岡山/岡山",
+     "age": 38,
+     "weightKg": 47,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 6.24,
+      "ren2": 41.67
+     },
+     "touchi": {
+      "win": 6.37,
+      "ren2": 42.11
+     },
+     "motor": {
+      "no": 14,
+      "ren2": 37.06
+     },
+     "boat": {
+      "no": 54,
+      "ren2": 35.4
+     },
+     "session": [
+      "5",
+      "2",
+      "5",
+      "3",
+      "4",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "津田裕絵",
+     "regNo": "4443",
+     "class": "B1",
+     "branch": "山口/山口",
+     "age": 40,
+     "weightKg": 50,
+     "f": 0,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 5.61,
+      "ren2": 35.56
+     },
+     "touchi": {
+      "win": 5.11,
+      "ren2": 21.05
+     },
+     "motor": {
+      "no": 43,
+      "ren2": 27.97
+     },
+     "boat": {
+      "no": 19,
+      "ren2": 35.26
+     },
+     "session": [
+      "3",
+      "3",
+      "4",
+      "3",
+      "2"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "江戸川",
+   "raceNo": 9,
+   "raceName": "予選",
+   "title": "にっぽん未来プロジェクト競走ｉｎ江戸川（初日）",
+   "deadline": "2026-12-05T14:30:00+09:00",
+   "deadlineLabel": "14:30",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "長谷川晴哉",
+     "regNo": "5216",
+     "class": "A1",
+     "branch": "群馬/群馬",
+     "age": 26,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 6.14,
+      "ren2": 43.27
+     },
+     "touchi": {
+      "win": 4.82,
+      "ren2": 29.41
+     },
+     "motor": {
+      "no": 43,
+      "ren2": 34.75
+     },
+     "boat": {
+      "no": 40,
+      "ren2": 36.44
+     },
+     "session": [
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "村田敦",
+     "regNo": "4211",
+     "class": "B1",
+     "branch": "東京/神奈川",
+     "age": 43,
+     "weightKg": 58,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 4.63,
+      "ren2": 27.36
+     },
+     "touchi": {
+      "win": 4.57,
+      "ren2": 25.0
+     },
+     "motor": {
+      "no": 46,
+      "ren2": 34.65
+     },
+     "boat": {
+      "no": 33,
+      "ren2": 29.91
+     },
+     "session": [
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "松尾昂明",
+     "regNo": "4424",
+     "class": "A2",
+     "branch": "福岡/福岡",
+     "age": 41,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.81,
+      "ren2": 40.0
+     },
+     "touchi": {
+      "win": 0.0,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 32,
+      "ren2": 40.48
+     },
+     "boat": {
+      "no": 66,
+      "ren2": 34.62
+     },
+     "session": [
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "樅山拓馬",
+     "regNo": "5232",
+     "class": "B1",
+     "branch": "愛知/愛知",
+     "age": 29,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.42,
+      "ren2": 34.78
+     },
+     "touchi": {
+      "win": 6.11,
+      "ren2": 42.11
+     },
+     "motor": {
+      "no": 19,
+      "ren2": 29.6
+     },
+     "boat": {
+      "no": 45,
+      "ren2": 24.8
+     },
+     "session": [
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "中村楓",
+     "regNo": "5383",
+     "class": "B1",
+     "branch": "三重/三重",
+     "age": 22,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 2.93,
+      "ren2": 6.67
+     },
+     "touchi": {
+      "win": 2.1,
+      "ren2": 4.76
+     },
+     "motor": {
+      "no": 60,
+      "ren2": 26.19
+     },
+     "boat": {
+      "no": 47,
+      "ren2": 30.0
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "佐竹恒彦",
+     "regNo": "3769",
+     "class": "A2",
+     "branch": "滋賀/滋賀",
+     "age": 53,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 4.73,
+      "ren2": 26.32
+     },
+     "touchi": {
+      "win": 5.4,
+      "ren2": 30.0
+     },
+     "motor": {
+      "no": 71,
+      "ren2": 48.39
+     },
+     "boat": {
+      "no": 11,
+      "ren2": 29.17
+     },
+     "session": [],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "宮島",
+   "raceNo": 10,
+   "raceName": "予選",
+   "title": "トータリゼータエンジニアリング杯ＢＴＳ呉開設記念（4日目）",
+   "deadline": "2026-12-05T14:36:00+09:00",
+   "deadlineLabel": "14:36",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "石倉洋行",
+     "regNo": "4614",
+     "class": "A1",
+     "branch": "福岡/福岡",
+     "age": 46,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 7.09,
+      "ren2": 57.28
+     },
+     "touchi": {
+      "win": 6.43,
+      "ren2": 47.83
+     },
+     "motor": {
+      "no": 77,
+      "ren2": 29.17
+     },
+     "boat": {
+      "no": 53,
+      "ren2": 33.33
+     },
+     "session": [
+      "5",
+      "6",
+      "3",
+      "4",
+      "1",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "川北浩貴",
+     "regNo": "3606",
+     "class": "B1",
+     "branch": "滋賀/滋賀",
+     "age": 54,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.41,
+      "ren2": 31.82
+     },
+     "touchi": {
+      "win": 4.07,
+      "ren2": 17.24
+     },
+     "motor": {
+      "no": 73,
+      "ren2": 4.55
+     },
+     "boat": {
+      "no": 74,
+      "ren2": 12.5
+     },
+     "session": [
+      "1",
+      "6",
+      "5",
+      "4",
+      "3",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "富永正人",
+     "regNo": "3699",
+     "class": "B1",
+     "branch": "埼玉/埼玉",
+     "age": 54,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 4.68,
+      "ren2": 28.24
+     },
+     "touchi": {
+      "win": 0.0,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 14,
+      "ren2": 35.14
+     },
+     "boat": {
+      "no": 32,
+      "ren2": 42.86
+     },
+     "session": [
+      "1",
+      "3",
+      "5",
+      "6",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "籾山佳岳",
+     "regNo": "4663",
+     "class": "B2",
+     "branch": "愛知/愛知",
+     "age": 44,
+     "weightKg": 51,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 6.2,
+      "ren2": 40.63
+     },
+     "touchi": {
+      "win": 5.1,
+      "ren2": 30.0
+     },
+     "motor": {
+      "no": 58,
+      "ren2": 40.74
+     },
+     "boat": {
+      "no": 18,
+      "ren2": 23.33
+     },
+     "session": [
+      "1",
+      "2",
+      "1",
+      "5",
+      "2",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "池田美優",
+     "regNo": "5442",
+     "class": "B2",
+     "branch": "広島/広島",
+     "age": 19,
+     "weightKg": 46,
+     "f": 0,
+     "l": 0,
+     "st": 0.2,
+     "zenkoku": {
+      "win": 1.84,
+      "ren2": 0.0
+     },
+     "touchi": {
+      "win": 1.44,
+      "ren2": 2.94
+     },
+     "motor": {
+      "no": 20,
+      "ren2": 14.29
+     },
+     "boat": {
+      "no": 36,
+      "ren2": 29.73
+     },
+     "session": [
+      "6",
+      "6",
+      "5",
+      "5",
+      "5",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "中辻博訓",
+     "regNo": "3833",
+     "class": "A2",
+     "branch": "福井/福井",
+     "age": 52,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 6.75,
+      "ren2": 50.56
+     },
+     "touchi": {
+      "win": 7.09,
+      "ren2": 60.0
+     },
+     "motor": {
+      "no": 30,
+      "ren2": 36.36
+     },
+     "boat": {
+      "no": 75,
+      "ren2": 42.86
+     },
+     "session": [
+      "4",
+      "2",
+      "3",
+      "3",
+      "2",
+      "2"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "徳山",
+   "raceNo": 9,
+   "raceName": "予選",
+   "title": "徳山クラウン争奪戦開設７３周年記念競走（3日目）",
+   "deadline": "2026-12-05T14:39:00+09:00",
+   "deadlineLabel": "14:39",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "大峯豊",
+     "regNo": "4237",
+     "class": "A1",
+     "branch": "山口/山口",
+     "age": 43,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 7.51,
+      "ren2": 53.04
+     },
+     "touchi": {
+      "win": 7.54,
+      "ren2": 59.52
+     },
+     "motor": {
+      "no": 64,
+      "ren2": 39.6
+     },
+     "boat": {
+      "no": 63,
+      "ren2": 55.56
+     },
+     "session": [
+      "1",
+      "4",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "津田陸翔",
+     "regNo": "5222",
+     "class": "A1",
+     "branch": "広島/広島",
+     "age": 25,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.89,
+      "ren2": 44.23
+     },
+     "touchi": {
+      "win": 5.11,
+      "ren2": 31.58
+     },
+     "motor": {
+      "no": 19,
+      "ren2": 45.89
+     },
+     "boat": {
+      "no": 19,
+      "ren2": 27.78
+     },
+     "session": [
+      "5",
+      "6",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "山田康二",
+     "regNo": "4500",
+     "class": "A1",
+     "branch": "佐賀/佐賀",
+     "age": 38,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 8.33,
+      "ren2": 65.35
+     },
+     "touchi": {
+      "win": 7.24,
+      "ren2": 32.0
+     },
+     "motor": {
+      "no": 66,
+      "ren2": 30.94
+     },
+     "boat": {
+      "no": 14,
+      "ren2": 33.33
+     },
+     "session": [
+      "3",
+      "1",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "石丸海渡",
+     "regNo": "4772",
+     "class": "A1",
+     "branch": "香川/愛媛",
+     "age": 33,
+     "weightKg": 55,
+     "f": 0,
+     "l": 0,
+     "st": 0.11,
+     "zenkoku": {
+      "win": 6.86,
+      "ren2": 53.33
+     },
+     "touchi": {
+      "win": 6.63,
+      "ren2": 62.5
+     },
+     "motor": {
+      "no": 21,
+      "ren2": 32.81
+     },
+     "boat": {
+      "no": 13,
+      "ren2": 40.0
+     },
+     "session": [
+      "5",
+      "6",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "春園功太",
+     "regNo": "4796",
+     "class": "A1",
+     "branch": "三重/三重",
+     "age": 35,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 6.4,
+      "ren2": 46.03
+     },
+     "touchi": {
+      "win": 6.15,
+      "ren2": 43.75
+     },
+     "motor": {
+      "no": 15,
+      "ren2": 37.59
+     },
+     "boat": {
+      "no": 50,
+      "ren2": 60.0
+     },
+     "session": [
+      "1",
+      "5",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "篠崎仁志",
+     "regNo": "4477",
+     "class": "A1",
+     "branch": "福岡/福岡",
+     "age": 39,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 7.33,
+      "ren2": 45.95
+     },
+     "touchi": {
+      "win": 7.89,
+      "ren2": 62.96
+     },
+     "motor": {
+      "no": 18,
+      "ren2": 33.33
+     },
+     "boat": {
+      "no": 58,
+      "ren2": 22.22
+     },
+     "session": [
+      "3",
+      "4",
+      "2"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "常滑",
+   "raceNo": 10,
+   "raceName": "予選",
+   "title": "ＢＴＳ栄開設１１周年マンスリーＢＯＡＴＲＡＣＥ杯（2日目）",
+   "deadline": "2026-12-05T14:42:00+09:00",
+   "deadlineLabel": "14:42",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "小野達哉",
+     "regNo": "4653",
+     "class": "A1",
+     "branch": "大阪/大阪",
+     "age": 40,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 6.78,
+      "ren2": 55.56
+     },
+     "touchi": {
+      "win": 5.41,
+      "ren2": 37.5
+     },
+     "motor": {
+      "no": 55,
+      "ren2": 39.47
+     },
+     "boat": {
+      "no": 28,
+      "ren2": 35.58
+     },
+     "session": [
+      "1",
+      "2",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "岸本雄貴",
+     "regNo": "4270",
+     "class": "B1",
+     "branch": "三重/三重",
+     "age": 44,
+     "weightKg": 55,
+     "f": 0,
+     "l": 0,
+     "st": 0.18,
+     "zenkoku": {
+      "win": 4.91,
+      "ren2": 33.71
+     },
+     "touchi": {
+      "win": 3.52,
+      "ren2": 16.13
+     },
+     "motor": {
+      "no": 32,
+      "ren2": 14.81
+     },
+     "boat": {
+      "no": 21,
+      "ren2": 36.17
+     },
+     "session": [
+      "2",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "柳瀬興志",
+     "regNo": "3661",
+     "class": "A2",
+     "branch": "山口/山口",
+     "age": 57,
+     "weightKg": 58,
+     "f": 0,
+     "l": 0,
+     "st": 0.18,
+     "zenkoku": {
+      "win": 5.0,
+      "ren2": 31.19
+     },
+     "touchi": {
+      "win": 4.5,
+      "ren2": 16.67
+     },
+     "motor": {
+      "no": 24,
+      "ren2": 45.0
+     },
+     "boat": {
+      "no": 32,
+      "ren2": 43.75
+     },
+     "session": [
+      "2",
+      "2",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "久保田凪紗",
+     "regNo": "5412",
+     "class": "B2",
+     "branch": "佐賀/福岡",
+     "age": 21,
+     "weightKg": 44,
+     "f": 0,
+     "l": 0,
+     "st": 0.2,
+     "zenkoku": {
+      "win": 2.24,
+      "ren2": 5.41
+     },
+     "touchi": {
+      "win": 0.0,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 2,
+      "ren2": 65.0
+     },
+     "boat": {
+      "no": 50,
+      "ren2": 31.43
+     },
+     "session": [
+      "3",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "宮下元胤",
+     "regNo": "4298",
+     "class": "A2",
+     "branch": "愛知/愛知",
+     "age": 44,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.74,
+      "ren2": 38.61
+     },
+     "touchi": {
+      "win": 5.85,
+      "ren2": 41.82
+     },
+     "motor": {
+      "no": 8,
+      "ren2": 41.67
+     },
+     "boat": {
+      "no": 65,
+      "ren2": 26.67
+     },
+     "session": [
+      "3",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "山崎昂介",
+     "regNo": "4315",
+     "class": "B1",
+     "branch": "長崎/長崎",
+     "age": 42,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.18,
+     "zenkoku": {
+      "win": 4.89,
+      "ren2": 22.22
+     },
+     "touchi": {
+      "win": 4.9,
+      "ren2": 30.0
+     },
+     "motor": {
+      "no": 47,
+      "ren2": 14.29
+     },
+     "boat": {
+      "no": 30,
+      "ren2": 48.45
+     },
+     "session": [
+      "6",
+      "1"
+     ],
+     "exhibition": null
     }
    ]
   },
