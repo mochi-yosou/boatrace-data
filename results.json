@@ -5457,6 +5457,42 @@
   },
   {
    "date": "2026-12-05",
+   "venue": "住之江",
+   "raceNo": 12,
+   "deadline": "2026-12-05T20:36:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "平田忠則",
+   "result": [
+    1,
+    4,
+    5
+   ],
+   "payout3t": 1320,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 470,
+     "rank": 3
+    },
+    "t2f": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 320,
+     "rank": 2
+    },
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-05",
    "venue": "丸亀",
    "raceNo": 12,
    "deadline": "2026-12-05T20:41:00+09:00",
@@ -5549,6 +5585,35 @@
      "payout": 330,
      "rank": 2
     }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "下関",
+   "raceNo": 8,
+   "deadline": "2026-12-05T20:59:00+09:00",
+   "honmeiWaku": 3,
+   "honmeiName": "青木蓮",
+   "result": [
+    1,
+    2,
+    4
+   ],
+   "payout3t": 4860,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 390,
+     "rank": 4
+    },
+    "t3": null,
+    "t3f": null
    }
   }
  ]
