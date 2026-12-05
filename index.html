@@ -189,7 +189,7 @@ display:inline-flex; align-items:center; white-space:nowrap;
 }
 .live-embed{
 position:relative; aspect-ratio:16/9; background:#000;
-border-radius:0 0 14px 14px; overflow:hidden;
+border-radius:12px; overflow:hidden; margin-bottom:10px;
 }
 .live-embed iframe{
 position:absolute; inset:0; width:100%; height:100%; border:0;
@@ -476,7 +476,7 @@ table.cmp{ font-size:11px;}
 <h2 class="sec">締切済み <span class="cnt" id="closedCnt"></span></h2>
 <div id="closedList"></div>
 </div>
-<div id="raceView" style="display:none"></div>
+<div id="raceView" style="display:none"><div id="liveSlot"></div><div id="raceContent"></div></div>
 
 <p class="foot">
 AIスコアは全国勝率・当地勝率・モーター/ボート2連率・平均ST・今節成績・展示タイム・枠番をもとに100点満点で算出した目安です。予想は参考情報であり、舟券の購入は自己責任でお願いします。<br />
@@ -2272,10 +2272,15 @@ var sorted = (state.data.races||[]).slice().sort(function(a,b){ return new Date(
 var idx = sorted.indexOf(race);
 var prev = idx>0? sorted[idx-1]: null;
 var next = (idx>=0 && idx<sorted.length-1)? sorted[idx+1]: null;
-rv.innerHTML = '<div class="rnav"><button type="button" class="btn-back" data-back="1">← 一覧に戻る</button><span class="rnav-links">'
+$("raceContent").innerHTML = '<div class="rnav"><button type="button" class="btn-back" data-back="1">← 一覧に戻る</button><span class="rnav-links">'
 + (prev? '<button type="button" class="btn-nav" data-goto="'+raceAnchor(prev)+'">← 前のレース</button>': '')
 + (next? '<button type="button" class="btn-nav" data-goto="'+raceAnchor(next)+'">次のレース →</button>': '')
 + '</span></div>' + resultBanner(race) + raceCard(race, W, isClosed);
+var slot = $("liveSlot");
+if(slot && state._liveVenue !== race.venue){
+state._liveVenue = race.venue;
+slot.innerHTML = VENUE_YT_ID[race.venue]? '<div class="live-embed"><iframe src="https://www.youtube-nocookie.com/embed/live_stream?channel='+VENUE_YT_ID[race.venue]+'&autoplay=1&mute=1&playsinline=1" title="'+esc(race.venue)+' YouTubeライブ" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>': '';
+}
 lv.style.display = "none";
 rv.style.display = "";
 if(state._routeAnchor !== anchor) window.scrollTo(0,0); else window.scrollTo(0, sy);
@@ -2284,7 +2289,10 @@ state._routeAnchor = anchor;
 var wasDetail = !!state._routeAnchor;
 lv.style.display = "";
 rv.style.display = "none";
-rv.innerHTML = "";
+$("raceContent").innerHTML = "";
+var slot2 = $("liveSlot");
+if(slot2) slot2.innerHTML = "";
+state._liveVenue = "";
 state._routeAnchor = "";
 if(wasDetail && state._listScrollY!=null) window.scrollTo(0, state._listScrollY);
 }
@@ -2365,10 +2373,6 @@ h += '<div class="race-head"><div class="row1">'
 + '<span class="mchip are-'+areCls(meta.are)+'">荒れ度 '+meta.are+'</span>'
 + '<button type="button" class="btn-share" data-share="'+id+'">シェア</button>'
 + '</div></div>';
-
-if(VENUE_YT_ID[race.venue]){
-h += '<div class="live-embed"><iframe src="https://www.youtube-nocookie.com/embed/live_stream?channel='+VENUE_YT_ID[race.venue]+'&autoplay=1&mute=1&playsinline=1" title="'+esc(race.venue)+' YouTubeライブ" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>';
-}
 
 h += '<div class="race-body">';
 /* AI予想ランキング */
