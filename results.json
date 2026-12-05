@@ -2150,6 +2150,205 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "江戸川",
+   "raceNo": 7,
+   "deadline": "2026-12-05T13:35:00+09:00",
+   "honmeiWaku": 3,
+   "honmeiName": "近藤颯斗",
+   "result": [
+    1,
+    2,
+    5
+   ],
+   "payout3t": 1720,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "徳山",
+   "raceNo": 7,
+   "deadline": "2026-12-05T13:36:00+09:00",
+   "honmeiWaku": 6,
+   "honmeiName": "石本裕武",
+   "result": [
+    1,
+    2,
+    3
+   ],
+   "payout3t": 1310,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "芦屋",
+   "raceNo": 11,
+   "deadline": "2026-12-05T13:40:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "松山将吾",
+   "result": [
+    1,
+    4,
+    3
+   ],
+   "payout3t": 3280,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "常滑",
+   "raceNo": 8,
+   "deadline": "2026-12-05T13:42:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "芦澤望",
+   "result": [
+    1,
+    3,
+    5
+   ],
+   "payout3t": 570,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      3
+     ],
+     "payout": 290,
+     "rank": 3
+    },
+    "t2f": {
+     "combo": [
+      1,
+      3
+     ],
+     "payout": 250,
+     "rank": 2
+    },
+    "t3": {
+     "combo": [
+      1,
+      3,
+      5
+     ],
+     "payout": 570,
+     "rank": 2
+    },
+    "t3f": {
+     "combo": [
+      1,
+      3,
+      5
+     ],
+     "payout": 300,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "福岡",
+   "raceNo": 7,
+   "deadline": "2026-12-05T13:47:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "木村仁紀",
+   "result": [
+    2,
+    1,
+    5
+   ],
+   "payout3t": 1840,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 330,
+     "rank": 5
+    },
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "宮島",
+   "raceNo": 9,
+   "deadline": "2026-12-05T13:53:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "前田篤哉",
+   "result": [
+    2,
+    1,
+    3
+   ],
+   "payout3t": 840,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      2,
+      1
+     ],
+     "payout": 560,
+     "rank": 5
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 160,
+     "rank": 3
+    },
+    "t3": {
+     "combo": [
+      2,
+      1,
+      3
+     ],
+     "payout": 840,
+     "rank": 5
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 160,
+     "rank": 2
+    }
+   }
   }
  ]
 }
