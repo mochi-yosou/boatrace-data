@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T18:11:55+09:00",
+ "updatedAt": "2026-12-05T18:13:13+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -269,7 +269,7 @@
     }
    ],
    "odds": {
-    "at": "18:10",
+    "at": "18:11",
     "t3": {
      "1-2-3": 4.4,
      "1-2-4": 7.4,
@@ -753,7 +753,7 @@
     }
    ],
    "odds": {
-    "at": "18:10",
+    "at": "18:11",
     "t3": {
      "1-2-3": 6.9,
      "1-2-4": 7.6,
@@ -957,7 +957,7 @@
    "deadline": "2026-12-05T18:28:00+09:00",
    "deadlineLabel": "18:28",
    "distance": "H1800m",
-   "weather": "気温16.0℃ 晴 風速0m 水温13.0℃ 波高1cm",
+   "weather": "気温15.0℃ 晴 風速0m 水温13.0℃ 波高1cm",
    "racers": [
     {
      "waku": 1,
@@ -1236,7 +1236,7 @@
     }
    ],
    "odds": {
-    "at": "18:10",
+    "at": "18:11",
     "t3": {
      "1-2-3": 17.9,
      "1-2-4": 21.0,
@@ -1975,7 +1975,7 @@
     }
    ],
    "odds": {
-    "at": "18:10",
+    "at": "18:11",
     "t3": {
      "1-2-3": 36.7,
      "1-2-4": 37.7,
@@ -2419,7 +2419,7 @@
     }
    ],
    "odds": {
-    "at": "18:10",
+    "at": "18:11",
     "t3": {
      "1-2-3": 13.1,
      "1-2-4": 4.2,
@@ -2932,7 +2932,15 @@
       "2",
       "1"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.5,
+      "shinnyu": null
+     }
     },
     {
      "waku": 2,
@@ -2970,7 +2978,15 @@
       "1",
       "1"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": -0.5,
+      "shinnyu": null
+     }
     },
     {
      "waku": 3,
@@ -3008,7 +3024,15 @@
       "3",
       "3"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 4,
@@ -3046,7 +3070,15 @@
       "1",
       "3"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": -0.5,
+      "shinnyu": null
+     }
     },
     {
      "waku": 5,
@@ -3084,7 +3116,15 @@
       "2",
       "5"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 6,
@@ -3122,7 +3162,15 @@
       "5",
       "2"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     }
    ]
   },
