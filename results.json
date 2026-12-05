@@ -4868,6 +4868,95 @@
      "rank": 2
     }
    }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "下関",
+   "raceNo": 4,
+   "deadline": "2026-12-05T19:03:00+09:00",
+   "honmeiWaku": 3,
+   "honmeiName": "森永淳",
+   "result": [
+    2,
+    3,
+    1
+   ],
+   "payout3t": 1880,
+   "hitHonmei": false,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      2,
+      3
+     ],
+     "payout": 620,
+     "rank": 2
+    },
+    "t2f": {
+     "combo": [
+      2,
+      3
+     ],
+     "payout": 260,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      2,
+      3,
+      1
+     ],
+     "payout": 1880,
+     "rank": 5
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 300,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "丸亀",
+   "raceNo": 9,
+   "deadline": "2026-12-05T19:11:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "浅見昌克",
+   "result": [
+    2,
+    4,
+    1
+   ],
+   "payout3t": 2860,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      2,
+      4
+     ],
+     "payout": 1040,
+     "rank": 5
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      4
+     ],
+     "payout": 430,
+     "rank": 2
+    }
+   }
   }
  ]
 }
