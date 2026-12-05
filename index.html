@@ -2053,11 +2053,10 @@ var all = state.results || [];
 var t = todayStr();
 var todays = all.filter(function(r){ return r.date === t; });
 function rate(hits, total){ return total? Math.round(hits/total*100): 0; }
-var hN = todays.filter(function(r){ return r.hitHonmei; }).length;
-var tN = todays.filter(function(r){ return r.hit3t; }).length;
-var aH = all.filter(function(r){ return r.hitHonmei; }).length;
-var aT = all.filter(function(r){ return r.hit3t; }).length;
-var h = '<div class="hit-stats">本日：結果確定 <b>'+todays.length+'</b>レース ／ ◎1着 <b>'+hN+'</b>（'+rate(hN, todays.length)+'%） ／ 3連単本命 <b>'+tN+'</b>（'+rate(tN, todays.length)+'%）<br />通算：'+all.length+'レース ／ ◎1着率 '+rate(aH, all.length)+'% ／ 3連単本命 '+rate(aT, all.length)+'%</div>';
+function cntType(list, key){ return list.filter(function(r){ return r.hits && r.hits[key]; }).length; }
+var h = '<div class="hit-stats">本日：結果確定 <b>'+todays.length+'</b>レース<br />'
++ '2連単 <b>'+cntType(todays,"t2")+'</b>（'+rate(cntType(todays,"t2"), todays.length)+'%） ／ 2連複 <b>'+cntType(todays,"t2f")+'</b>（'+rate(cntType(todays,"t2f"), todays.length)+'%） ／ 3連単 <b>'+cntType(todays,"t3")+'</b>（'+rate(cntType(todays,"t3"), todays.length)+'%） ／ 3連複 <b>'+cntType(todays,"t3f")+'</b>（'+rate(cntType(todays,"t3f"), todays.length)+'%）<br />'
++ '通算：'+all.length+'レース ／ 2連単 '+rate(cntType(all,"t2"), all.length)+'% ／ 2連複 '+rate(cntType(all,"t2f"), all.length)+'% ／ 3連単 '+rate(cntType(all,"t3"), all.length)+'% ／ 3連複 '+rate(cntType(all,"t3f"), all.length)+'%</div>';
 function comboChips(combo){
 return '<span class="pay-combo">'+(combo||[]).map(function(w){ return '<span class="waku w'+w+'">'+w+'</span>'; }).join("")+'</span>';
 }
