@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T17:53:58+09:00",
+ "updatedAt": "2026-12-05T17:54:57+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -101,7 +101,7 @@
       "chokusenTime": null,
       "tenjiSt": 0.15,
       "tilt": 0.0,
-      "shinnyu": 2
+      "shinnyu": 3
      }
     },
     {
@@ -147,7 +147,7 @@
       "chokusenTime": null,
       "tenjiSt": 0.16,
       "tilt": -0.5,
-      "shinnyu": 3
+      "shinnyu": 4
      }
     },
     {
@@ -193,7 +193,7 @@
       "chokusenTime": null,
       "tenjiSt": 0.07,
       "tilt": -0.5,
-      "shinnyu": 4
+      "shinnyu": 2
      }
     },
     {
