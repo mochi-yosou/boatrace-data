@@ -2078,9 +2078,11 @@ var t = todayStr();
 var todays = all.filter(function(r){ return r.date === t; });
 function rate(hits, total){ return total? Math.round(hits/total*100): 0; }
 function cntType(list, key){ return list.filter(function(r){ return r.hits && r.hits[key]; }).length; }
+function paySum(list, key){ return list.reduce(function(s, r){ var hit = r.hits && r.hits[key]; return s + (hit && hit.payout? hit.payout: 0); }, 0); }
+function recRate(list, key){ return list.length? Math.round(paySum(list, key)/(list.length*600)*100): 0; }
 var h = '<div class="hit-stats">本日：結果確定 <b>'+todays.length+'</b>レース<br />'
-+ '2連単 <b>'+cntType(todays,"t2")+'</b>（'+rate(cntType(todays,"t2"), todays.length)+'%） ／ 2連複 <b>'+cntType(todays,"t2f")+'</b>（'+rate(cntType(todays,"t2f"), todays.length)+'%） ／ 3連単 <b>'+cntType(todays,"t3")+'</b>（'+rate(cntType(todays,"t3"), todays.length)+'%） ／ 3連複 <b>'+cntType(todays,"t3f")+'</b>（'+rate(cntType(todays,"t3f"), todays.length)+'%）<br />'
-+ '通算：'+all.length+'レース ／ 2連単 '+rate(cntType(all,"t2"), all.length)+'% ／ 2連複 '+rate(cntType(all,"t2f"), all.length)+'% ／ 3連単 '+rate(cntType(all,"t3"), all.length)+'% ／ 3連複 '+rate(cntType(all,"t3f"), all.length)+'%</div>';
++ '2連単 <b>'+cntType(todays,"t2")+'</b>（'+rate(cntType(todays,"t2"), todays.length)+'%・回収率'+recRate(todays,"t2")+'%） ／ 2連複 <b>'+cntType(todays,"t2f")+'</b>（'+rate(cntType(todays,"t2f"), todays.length)+'%・回収率'+recRate(todays,"t2f")+'%） ／ 3連単 <b>'+cntType(todays,"t3")+'</b>（'+rate(cntType(todays,"t3"), todays.length)+'%・回収率'+recRate(todays,"t3")+'%） ／ 3連複 <b>'+cntType(todays,"t3f")+'</b>（'+rate(cntType(todays,"t3f"), todays.length)+'%・回収率'+recRate(todays,"t3f")+'%）<br />'
++ '通算：'+all.length+'レース ／ 2連単 '+rate(cntType(all,"t2"), all.length)+'%・回収率'+recRate(all,"t2")+'% ／ 2連複 '+rate(cntType(all,"t2f"), all.length)+'%・回収率'+recRate(all,"t2f")+'% ／ 3連単 '+rate(cntType(all,"t3"), all.length)+'%・回収率'+recRate(all,"t3")+'% ／ 3連複 '+rate(cntType(all,"t3f"), all.length)+'%・回収率'+recRate(all,"t3f")+'%</div>';
 function comboChips(combo){
 return '<span class="pay-combo">'+(combo||[]).map(function(w){ return '<span class="waku w'+w+'">'+w+'</span>'; }).join("")+'</span>';
 }
@@ -2115,7 +2117,8 @@ days.sort().reverse();
 days = days.slice(0, 7);
 days.forEach(function(ds){
 var rows = hits.filter(function(x){ return x.r.date === ds; });
-h += '<div class="hit-day"><span class="d">'+fmtDate(ds)+'</span><span class="n">的中 '+rows.length+'件</span></div>'
+var dayAll = all.filter(function(r){ return r.date === ds; });
+h += '<div class="hit-day"><span class="d">'+fmtDate(ds)+'</span><span class="n">的中 '+rows.length+'件 ・ 回収率 '+recRate(dayAll, tab)+'%</span></div>'
 + rows.map(function(x){ return payRow(x.r, x.hit, 0); }).join("");
 });
 } else {
