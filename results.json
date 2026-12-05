@@ -2557,6 +2557,50 @@
   },
   {
    "date": "2026-12-05",
+   "venue": "福岡",
+   "raceNo": 8,
+   "deadline": "2026-12-05T14:15:00+09:00",
+   "honmeiWaku": 6,
+   "honmeiName": "海野康志郎",
+   "result": [
+    1,
+    2,
+    5
+   ],
+   "payout3t": 14670,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "唐津",
+   "raceNo": 12,
+   "deadline": "2026-12-05T14:17:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "淺田千亜希",
+   "result": [
+    5,
+    2,
+    4
+   ],
+   "payout3t": 59170,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-05",
    "venue": "芦屋",
    "raceNo": 12,
    "deadline": "2026-12-05T14:20:00+09:00",
