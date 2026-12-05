@@ -315,7 +315,8 @@ class Fetcher:
                 time.sleep(2)
         return None
 
-def fetch_race(fetcher, jcd, rno, hd, with_odds=True):
+def fetch_race(fetcher, jcd, rno, hd, level=2):
+    # level: 2=出走表+直前+オッズ / 1=出走表+直前 / 0=出走表のみ
     rl = fetcher.get(f"{BASE}/racelist?rno={rno}&jcd={jcd}&hd={hd}")
     if not rl:
         return None
@@ -323,15 +324,15 @@ def fetch_race(fetcher, jcd, rno, hd, with_odds=True):
     if len(racelist["racers"]) < 6:
         return None
     before, odds = None, {}
-    if with_odds:
+    if level >= 1:
         bi = fetcher.get(f"{BASE}/beforeinfo?rno={rno}&jcd={jcd}&hd={hd}")
         if bi:
             before = parse_beforeinfo(bi)
+    if level >= 2:
         for kind, page in (("3t", "odds3t"), ("3f", "odds3f"), ("2tf", "odds2tf")):
             oh = fetcher.get(f"{BASE}/{page}?rno={rno}&jcd={jcd}&hd={hd}")
             if oh:
                 odds.update(parse_odds(oh, kind))
-            time.sleep(0.4)
     return {"racelist": racelist, "before": before, "odds": odds}
 
 # ---------------- modes ----------------
@@ -362,26 +363,38 @@ def mode_cycle(repo):
     print(f"venues={len(venues)}", file=sys.stderr)
     md_blocks = []
     odds_at = now.strftime("%H:%M")
+    # Phase A: raceindex（締切一覧）を必要な場だけ並行取得する
+    # 既知の未来レースが無くカバーに穴がある場と、次のレースが近い場だけ
+    need_ri = []
     for jcd, v in venues.items():
-        # raceindex（締切一覧）は必要な場だけ取る:
-        # 既知の未来レースが無くカバーに穴がある場と、次の次が近づいている場だけ
         future_known = [r for (vn, _), r in known.items()
                         if vn == v["name"] and datetime.fromisoformat(r["deadline"]) > now]
         if future_known:
             earliest = min(datetime.fromisoformat(r["deadline"]) for r in future_known)
             if (earliest - now).total_seconds() > 50 * 60:
                 continue  # 余裕がある場はこのサイクルでは触らない
-        try:
-            ri = fetcher.get(f"{BASE}/raceindex?jcd={jcd}&hd={hd}")
-            if not ri:
-                continue
-            deadlines = parse_raceindex_deadlines(ri)
-        except Exception as e:
-            print(f"raceindex failed {v['name']}: {e}", file=sys.stderr)
-            continue
-        if not deadlines:
-            continue
-        targets = []
+        need_ri.append((jcd, v))
+
+    def _get_ri(jv):
+        jcd, v = jv
+        f = Fetcher()
+        ri = f.get(f"{BASE}/raceindex?jcd={jcd}&hd={hd}")
+        if not ri:
+            return jcd, v, None
+        return jcd, v, parse_raceindex_deadlines(ri)
+
+    from concurrent.futures import ThreadPoolExecutor
+    ri_results = []
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for jcd, v, deadlines in ex.map(_get_ri, need_ri):
+            if deadlines:
+                ri_results.append((jcd, v, deadlines))
+            else:
+                print(f"raceindex empty/failed {v['name']}", file=sys.stderr)
+    # Phase B: 対象レースを決める（締切30分以内=フル、45分以内=直前まで、それより先は未掲載の次レース1件だけ出走表）
+    tasks = []
+    for jcd, v, deadlines in ri_results:
+        venue_targets = []
         for rno, dl in enumerate(deadlines, start=1):
             hh, mm = dl.split(":")
             dl_dt = now.replace(hour=int(hh), minute=int(mm), second=0, microsecond=0)
@@ -389,22 +402,34 @@ def mode_cycle(repo):
             if mins <= 0:
                 continue
             key = (v["name"], rno)
-            if mins <= 45:
-                targets.append((rno, True))   # 直前+オッズまで
+            if mins <= 30:
+                venue_targets.append((rno, 2))
+            elif mins <= 45:
+                venue_targets.append((rno, 1))
             elif key not in known:
-                targets.append((rno, False))  # カバー用: 出走表のみ
+                venue_targets.append((rno, 0))  # カバー用: 出走表のみ
                 break  # 次レース1つで十分（それ以降は次サイクル以降）
-        for rno, full in targets:
-            try:
-                got = fetch_race(fetcher, jcd, rno, hd, with_odds=full)
-            except Exception as e:
-                print(f"fetch error {v['name']} {rno}R: {e}", file=sys.stderr)
-                continue
-            if not got:
-                print(f"fetch failed {v['name']} {rno}R", file=sys.stderr)
-                continue
-            md_blocks.append(race_to_md(v["name"], rno, v["title"], got["racelist"], got["before"], got["odds"], odds_at))
-            time.sleep(0.4)
+        for rno, level in venue_targets[:3]:
+            tasks.append((jcd, v, rno, level))
+
+    def _get_race(t):
+        jcd, v, rno, level = t
+        f = Fetcher()
+        try:
+            got = fetch_race(f, jcd, rno, hd, level=level)
+        except Exception as e:
+            print(f"fetch error {v['name']} {rno}R: {e}", file=sys.stderr)
+            return None
+        if not got:
+            print(f"fetch failed {v['name']} {rno}R", file=sys.stderr)
+            return None
+        return race_to_md(v["name"], rno, v["title"], got["racelist"], got["before"], got["odds"], odds_at)
+
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for block in ex.map(_get_race, tasks):
+            if block:
+                md_blocks.append(block)
+    print(f"targets={len(tasks)} blocks={len(md_blocks)}", file=sys.stderr)
     if not md_blocks:
         print("no updates", file=sys.stderr)
         return 0
