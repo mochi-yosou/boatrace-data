@@ -1988,6 +1988,94 @@
      "rank": 3
     }
    }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "宮島",
+   "raceNo": 8,
+   "deadline": "2026-12-05T13:23:00+09:00",
+   "honmeiWaku": 4,
+   "honmeiName": "関野文",
+   "result": [
+    1,
+    4,
+    6
+   ],
+   "payout3t": 2330,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 570,
+     "rank": 3
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      4,
+      6
+     ],
+     "payout": 790,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "びわこ",
+   "raceNo": 7,
+   "deadline": "2026-12-05T13:25:00+09:00",
+   "honmeiWaku": 6,
+   "honmeiName": "塩崎桐加",
+   "result": [
+    1,
+    5,
+    6
+   ],
+   "payout3t": 11280,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      1,
+      5
+     ],
+     "payout": 3070,
+     "rank": 6
+    },
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "唐津",
+   "raceNo": 11,
+   "deadline": "2026-12-05T13:33:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "大平誉史明",
+   "result": [
+    1,
+    6,
+    4
+   ],
+   "payout3t": 24030,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
