@@ -1,0 +1,25 @@
+name: fetch-samples
+on:
+  workflow_dispatch:
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch sample HTML pages
+        run: |
+          mkdir -p samples
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          fetch() { curl -s -A "$UA" -o "samples/$1" -w "%{http_code} $1\n" "$2"; sleep 2; }
+          fetch index.html      "https://www.boatrace.jp/owpc/pc/race/index?hd=20261205"
+          fetch raceindex02.html "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=02&hd=20261205"
+          fetch racelist02_8.html "https://www.boatrace.jp/owpc/pc/race/racelist?rno=8&jcd=02&hd=20261205"
+          fetch beforeinfo02_8.html "https://www.boatrace.jp/owpc/pc/race/beforeinfo?rno=8&jcd=02&hd=20261205"
+          fetch odds3t02_8.html "https://www.boatrace.jp/owpc/pc/race/odds3t?rno=8&jcd=02&hd=20261205"
+          fetch odds3f02_8.html "https://www.boatrace.jp/owpc/pc/race/odds3f?rno=8&jcd=02&hd=20261205"
+          fetch odds2tf02_8.html "https://www.boatrace.jp/owpc/pc/race/odds2tf?rno=8&jcd=02&hd=20261205"
+          fetch raceresult02_7.html "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=02&hd=20261205"
+          ls -la samples/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: boatrace-samples
+          path: samples/
