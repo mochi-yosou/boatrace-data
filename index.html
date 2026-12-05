@@ -187,6 +187,13 @@ border:1px solid rgba(255,255,255,.4); border-radius:8px;
 font-size:13px; font-weight:700; padding:5px 12px; min-height:34px;
 display:inline-flex; align-items:center; white-space:nowrap;
 }
+.live-embed{
+position:relative; aspect-ratio:16/9; background:#000;
+border-radius:0 0 14px 14px; overflow:hidden;
+}
+.live-embed iframe{
+position:absolute; inset:0; width:100%; height:100%; border:0;
+}
 
 /* ライブ場グリッド＋下部タブバー */
 body{ padding-bottom:86px; }
@@ -2092,6 +2099,33 @@ var VENUE_LIVE = {
 "大村": "https://www.youtube.com/@boat-race-omura/live"
 };
 
+var VENUE_YT_ID = {
+"桐生": "UCT2pRt_me0tOA8B2sakEv7Q",
+"戸田": "UCoLCf3aVRMSukwetHfn1p1A",
+"江戸川": "UCpNAwETM_vPV2Skumzc_KMA",
+"平和島": "UCjwK26-PM7YXeDvgcu257zQ",
+"多摩川": "UCg9mlxiEev-8xIg0rDAwlKA",
+"浜名湖": "UC216-Ja4Zf0bZliGZKlK1EA",
+"蒲郡": "UCb0W4K_Uc-GEmVqgYR3BvFA",
+"常滑": "UCu9lPbAk1MosTGm2yQ4BapQ",
+"津": "UCP1tQTBYLTYoO93Gzv3ZHZQ",
+"三国": "UCfnpwIhvSow4JcSgO9LUa3A",
+"びわこ": "UCLbcsJqsT5Qa1axpYcOBpmg",
+"住之江": "UCuSzm0dhhnF-c7ddHvtk3AQ",
+"尼崎": "UC-vpH4QQKPwsqsbESOfNgZQ",
+"鳴門": "UCd8rJfg7p8qsASOEIIwAinQ",
+"丸亀": "UC2CWDMG18mpBGXkI9KHdACQ",
+"児島": "UC6IrOXVuw6xXLl1qJqYUrsg",
+"宮島": "UCxvYC6PPCsy2_p0tGuvIv5w",
+"徳山": "UCqyq1Dav7D5ztEl_ierxsjw",
+"下関": "UCl-7IwVjJHzWUhqxz7hwY1w",
+"若松": "UCll--OtE3eJpzb4uwX8MX9A",
+"芦屋": "UCeyQwUd3H1p-e4R50yJ6K7Q",
+"福岡": "UCgyb8el3rLkg8i0bEMboQhA",
+"唐津": "UCO6ycDxAk-5OHAiKc71gNSQ",
+"大村": "UCPLb9R1EIqxNBy8Qzcrz8Wg"
+};
+
 var VENUE_ORDER = ["桐生","戸田","江戸川","平和島","多摩川","浜名湖","蒲郡","常滑","津","三国","びわこ","住之江","尼崎","鳴門","丸亀","児島","宮島","徳山","下関","若松","芦屋","福岡","唐津","大村"];
 
 function renderLiveGrid(openRaces){
@@ -2331,6 +2365,10 @@ h += '<div class="race-head"><div class="row1">'
 + '<span class="mchip are-'+areCls(meta.are)+'">荒れ度 '+meta.are+'</span>'
 + '<button type="button" class="btn-share" data-share="'+id+'">シェア</button>'
 + '</div></div>';
+
+if(VENUE_YT_ID[race.venue]){
+h += '<div class="live-embed"><iframe src="https://www.youtube-nocookie.com/embed/live_stream?channel='+VENUE_YT_ID[race.venue]+'&autoplay=1&mute=1&playsinline=1" title="'+esc(race.venue)+' YouTubeライブ" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>';
+}
 
 h += '<div class="race-body">';
 /* AI予想ランキング */
