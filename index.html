@@ -302,7 +302,13 @@ border-radius:10px; border:1px solid transparent;
 .kaime.k-lbl{ font-size:13px; font-weight:900; color:var(--ink); margin-bottom:6px;}
 .kaime.k-lbl span{ color:var(--ink3); font-weight:500; font-size:12px; margin-left:5px;}
 .k-list{ display:flex; flex-wrap:wrap; gap:6px; font-variant-numeric:tabular-nums;}
-.k-item{ background:#16283f; border:1px solid var(--line2); border-radius:7px; padding:4px 9px; font-weight:700; font-size:14px;}
+.k-item{ background:#16283f; border:1px solid var(--line2); border-radius:7px; padding:4px 7px; font-weight:700; font-size:14px; display:inline-flex; align-items:center; }
+.k-item .waku{ width:21px; height:21px; font-size:12.5px; border-radius:5px; }
+.ksep{ color:var(--ink3); font-weight:700; margin:0 2px; font-size:12px; }
+.vcombo .waku{ width:19px; height:19px; font-size:11.5px; border-radius:4px; }
+.vcombo .ksep{ margin:0 1px; }
+.rb-combo{ display:inline-flex; align-items:center; }
+.rb-combo .waku{ width:22px; height:22px; font-size:12.5px; }
 
 /* tables */
 .tbl-wrap{ margin-top:14px;}
@@ -1614,6 +1620,9 @@ openKey: "" // 締切前/済みの振り分けキー（変化検知用）
 /* ---------- ユーティリティ ---------- */
 function $(id){ return document.getElementById(id);}
 function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function wakuComboStr(s){
+return String(s).split("-").filter(function(x){ return x!==""; }).map(function(w){ return '<span class="waku w'+w+'">'+w+'</span>'; }).join('<span class="ksep">-</span>');
+}
 function clamp(v,a,b){ return Math.max(a, Math.min(b, v));}
 function pad2(n){ return (n<10?"0":"")+n;}
 function fmtClock(d){ return pad2(d.getHours())+":"+pad2(d.getMinutes())+":"+pad2(d.getSeconds());}
@@ -2116,7 +2125,7 @@ if(!badges){
 var pos = r.result? r.result.indexOf(r.honmeiWaku): -1;
 badges = '<span class="rb-none">◎は'+(pos>=0? (pos+1)+'着': '着外')+'</span>';
 }
-return '<div class="result-banner"><span class="rb-lbl">結果</span><span class="rb-combo">'+(r.result||[]).join("-")+'</span>'+badges+(r.payout3t? '<span class="rb-pay">3連単払戻 ¥'+Number(r.payout3t).toLocaleString()+'</span>': '')+'</div>';
+return '<div class="result-banner"><span class="rb-lbl">結果</span><span class="rb-combo">'+((r.result&&r.result.length)? wakuComboStr(r.result.join("-")): "")+'</span>'+badges+(r.payout3t? '<span class="rb-pay">3連単払戻 ¥'+Number(r.payout3t).toLocaleString()+'</span>': '')+'</div>';
 }
 
 /* ---------- 画面遷移（一覧⇔レース詳細） ---------- */
@@ -2180,7 +2189,7 @@ function vtable(title, arr){
 if(!arr.length) return "";
 var h = '<div class="v-lbl">'+title+'</div><table class="vtbl"><thead><tr><th>組</th><th>AI確率</th><th>オッズ</th><th>バリュー指数</th></tr></thead><tbody>';
 arr.forEach(function(r){
-h += '<tr'+(r.idx>=100?' class="vhot"':'')+'><td class="vcombo">'+esc(r.k)+'</td><td>'+r.prob.toFixed(2)+'%</td><td>'+r.odds.toFixed(1)+'</td><td class="vidx">'+r.idx.toFixed(0)+'pt'+(r.idx>=100?' <span class="vtag">旨味</span>':'')+'</td></tr>';
+h += '<tr'+(r.idx>=100?' class="vhot"':'')+'><td class="vcombo">'+wakuComboStr(r.k)+'</td><td>'+r.prob.toFixed(2)+'%</td><td>'+r.odds.toFixed(1)+'</td><td class="vidx">'+r.idx.toFixed(0)+'pt'+(r.idx>=100?' <span class="vtag">旨味</span>':'')+'</td></tr>';
 });
 return h + '</tbody></table>';
 }
@@ -2253,11 +2262,11 @@ h += '<div class="ktabs" role="tablist" aria-label="予想タイプ">'
 if(kt==="balance"){
 var bal = kaimeCombos(scored, [0,1,2], [0,1,2], [0,1,2,3]);
 h += '<div class="kaime"><div class="k-lbl">3連単・バランス<span>1着◎○▲／2着◎○▲／3着◎○▲△（'+bal.length+'点）</span></div><div class="k-list">'
-+ bal.map(function(k){ return '<span class="k-item">'+k+'</span>';}).join("") + '</div></div>';
++ bal.map(function(k){ return '<span class="k-item">'+wakuComboStr(k)+'</span>';}).join("") + '</div></div>';
 } else if(kt==="ana"){
 var ana = kaimeCombos(scored, [2,3], [0], [0,1,2,3]);
 h += '<div class="kaime"><div class="k-lbl">3連単・穴<span>1着▲△／2着◎／3着◎○▲△（'+ana.length+'点）</span></div><div class="k-list">'
-+ ana.map(function(k){ return '<span class="k-item">'+k+'</span>';}).join("") + '</div></div>';
++ ana.map(function(k){ return '<span class="k-item">'+wakuComboStr(k)+'</span>';}).join("") + '</div></div>';
 h += '<p class="kaime-note">'
 + (meta.are==="高"
 ? 'このレースは<b>荒れ度：高</b>です。◎を2着に固定し、▲△の1着で高配当を狙う買い方です。'
@@ -2265,9 +2274,9 @@ h += '<p class="kaime-note">'
 + '</p>';
 } else {
 h += '<div class="kaime"><div class="k-lbl">3連単・本命6点<span>◎→○▲△→○▲△</span></div><div class="k-list">'
-+ km.honmei.map(function(k){ return '<span class="k-item">'+k+'</span>';}).join("") + '</div></div>';
++ km.honmei.map(function(k){ return '<span class="k-item">'+wakuComboStr(k)+'</span>';}).join("") + '</div></div>';
 h += '<div class="kaime"><div class="k-lbl">3連単・フォーメーション<span>1着◎○／2着◎○▲／3着◎○▲△（'+km.form.length+'点）</span></div><div class="k-list">'
-+ km.form.map(function(k){ return '<span class="k-item">'+k+'</span>';}).join("") + '</div></div>';
++ km.form.map(function(k){ return '<span class="k-item">'+wakuComboStr(k)+'</span>';}).join("") + '</div></div>';
 }
 
 /* バリュー指数（オッズがあるレースのみ） */
