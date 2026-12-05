@@ -5062,6 +5062,50 @@
   },
   {
    "date": "2026-12-05",
+   "venue": "住之江",
+   "raceNo": 10,
+   "deadline": "2026-12-05T19:36:00+09:00",
+   "honmeiWaku": 3,
+   "honmeiName": "片橋幸貴",
+   "result": [
+    1,
+    3,
+    5
+   ],
+   "payout3t": 770,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      3
+     ],
+     "payout": 250,
+     "rank": 5
+    },
+    "t2f": {
+     "combo": [
+      1,
+      3
+     ],
+     "payout": 170,
+     "rank": 2
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      3,
+      5
+     ],
+     "payout": 350,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
    "venue": "丸亀",
    "raceNo": 10,
    "deadline": "2026-12-05T19:42:00+09:00",
