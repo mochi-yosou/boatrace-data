@@ -5726,6 +5726,35 @@
      "rank": 2
     }
    }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "下関",
+   "raceNo": 12,
+   "deadline": "2026-12-05T22:45:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "北山康介",
+   "result": [
+    1,
+    3,
+    5
+   ],
+   "payout3t": 2560,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      1,
+      3
+     ],
+     "payout": 390,
+     "rank": 5
+    },
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
