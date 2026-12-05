@@ -23,6 +23,20 @@ EXH_RE = re.compile(
 def num(s):
     return None if s in ("―", "—") else float(s)
 
+def dedupe_racers(racers):
+    """枠番号の重複除去（2026-12-05 下関3Rで12名化が再発した対策）。
+    同一枠が2行以上あった場合、先頭行（＝正しい出走表の行）を残す。
+    安定ソート済みを前提とするため、元データで正しい6名が先に並んでいれば
+    正しい方が残る。枠は1〜6のみ有効。"""
+    seen = set()
+    out = []
+    for x in racers:
+        if x.get("waku") not in (1, 2, 3, 4, 5, 6) or x["waku"] in seen:
+            continue
+        seen.add(x["waku"])
+        out.append(x)
+    return out
+
 def main():
     src, out, fetched_at = sys.argv[1], sys.argv[2], sys.argv[3]
     fetched_dt = datetime.fromisoformat(fetched_at)
@@ -92,6 +106,7 @@ def main():
     for r in races:
         del r["_deadline"]
         r["racers"].sort(key=lambda x: x["waku"])
+        r["racers"] = dedupe_racers(r["racers"])
     races.sort(key=lambda x: x["deadline"])
     # 既存 data.json とマージする：今回取得したレースは新しい内容で置き換え、
     # 取得範囲外で締切がまだ来ていないレースは既存の内容を保持する。
@@ -131,6 +146,7 @@ def main():
         except Exception:
             continue
         if dl > now:
+            r["racers"] = dedupe_racers(r["racers"])
             races.append(r)
     races.sort(key=lambda x: x["deadline"])
     data = {"updatedAt": fetched_dt.isoformat(), "source": "ボートフロンティア／公式直前情報（公式発表数値）", "races": races}
