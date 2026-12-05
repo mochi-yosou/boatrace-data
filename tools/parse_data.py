@@ -110,10 +110,18 @@ def main():
             pass
     prev_by_key = {(r["venue"], r["raceNo"]): r for r in prev_races}
     for r in races:
+        prev_r = prev_by_key.get((r["venue"], r["raceNo"]))
+        prev_odds = (prev_r or {}).get("odds") or {}
         if "odds" not in r:
-            prev_r = prev_by_key.get((r["venue"], r["raceNo"]))
-            if prev_r and prev_r.get("odds"):
-                r["odds"] = prev_r["odds"]
+            if prev_odds:
+                r["odds"] = prev_odds
+        else:
+            # 券種別に引き継ぐ: 新mdに無い券種は前回値を残す（1券種だけ取得失敗しても他券種を失わない）
+            merged = dict(prev_odds)
+            merged.update(r["odds"])
+            if "at" not in r["odds"] and "at" in prev_odds:
+                merged["at"] = prev_odds["at"]
+            r["odds"] = merged
     new_keys = {(r["venue"], r["raceNo"]) for r in races}
     for r in prev_races:
         if (r["venue"], r["raceNo"]) in new_keys:

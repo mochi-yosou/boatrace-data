@@ -150,7 +150,9 @@ def parse_racelist(html):
     return {"raceName": race_name, "distance": distance, "deadlines": deadlines, "racers": racers}
 
 def parse_beforeinfo(html):
-    """直前情報: {weather, exh: {waku: {tenji, tilt, course, st}}}"""
+    """直前情報: {weather, exh: {waku: {tenji, tilt, course, st}}}
+    注意: course（進入）はスタート展示での進入コースで、複数艇が同じコースになることがある
+    （公式ページ自体が 3,3,3 のように重複表示する）。重複＝誤読ではない（2026-12-05検証済み）。"""
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(html, "html.parser")
     text = clean(soup.get_text(" "))
