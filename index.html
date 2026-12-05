@@ -199,6 +199,19 @@ h2.sec, #filter{ scroll-margin-top:8px; }
 .vt-ladies{ font-size:10px; color:#ff8fb3; font-weight:700; }
 .vt-next{ margin-top:auto; width:100%; background:rgba(255,255,255,.08); font-size:13px; font-weight:900; padding:5px 0 6px; color:#7db8ff; font-variant-numeric:tabular-nums; }
 .vt-next.soon{ color:#ff6b6b; }
+.soon-list{ background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+.soon-row{ display:flex; align-items:center; gap:12px; width:100%; background:none; border:none; border-bottom:1px solid var(--line); padding:10px 12px; cursor:pointer; text-align:left; color:var(--ink); font:inherit; }
+.soon-row:last-child{ border-bottom:none; }
+.soon-time{ flex:none; width:78px; border-radius:9px; padding:6px 0 5px; text-align:center; display:flex; flex-direction:column; gap:1px; }
+.soon-time.cool{ background:rgba(88,166,255,.14); color:#7db8ff; }
+.soon-time.hot{ background:rgba(255,90,90,.16); color:#ff8f8f; }
+.soon-time .st-t{ font-size:17px; font-weight:900; font-variant-numeric:tabular-nums; line-height:1.15; }
+.soon-time .st-r{ font-size:11.5px; font-weight:700; font-variant-numeric:tabular-nums; }
+.soon-main{ flex:1; min-width:0; display:flex; flex-direction:column; gap:2px; }
+.soon-vr{ font-size:16.5px; font-weight:900; }
+.soon-vr .sr-name{ font-size:12px; color:var(--ink3); font-weight:700; margin-left:6px; }
+.soon-sub{ font-size:12.5px; color:var(--ink2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.soon-chev{ flex:none; color:var(--ink3); font-size:20px; }
 .vt-live{ position:absolute; top:5px; right:7px; color:#ff5252; text-decoration:none; font-size:11px; z-index:2; }
 .vt-dn{ position:absolute; top:5px; left:7px; font-size:10.5px; }
 .live-tile{
@@ -1649,6 +1662,12 @@ var h = Math.floor(sec/3600), m = Math.floor((sec%3600)/60), s = sec%60;
 if(h>0) return "残り"+h+":"+pad2(m)+":"+pad2(s);
 return "残り"+m+":"+pad2(s);
 }
+function fmtRemainMin(ms){
+if(ms<=0) return "締切";
+var m = Math.ceil(ms/60000);
+if(m<60) return "あと"+m+"分";
+return "あと"+Math.floor(m/60)+"時間"+(m%60? (m%60)+"分": "");
+}
 var toastTimer = null;
 function toast(msg){
 var t = $("toast"); t.textContent = msg; t.classList.add("show");
@@ -1939,20 +1958,20 @@ $("closedCnt").textContent = closedF.length+"レース";
 if(!openF.length){
 $("openList").innerHTML = '<div class="empty">いま買えるレースはありません（全レース締切済み、または対象場のレースがありません）。</div>';
 } else {
-$("openList").innerHTML = openF.map(function(r){
+$("openList").innerHTML = '<div class="soon-list">' + openF.map(function(r){
 var scored = computeRace(r, W);
 var top = scored[0], km = kaimeList(scored);
 var meta = raceMeta(scored, r);
 var remain = new Date(r.deadline).getTime() - now;
-return '<button type="button" class="sum-row" data-goto="'+raceAnchor(r)+'">'
-+ '<span class="sr-line1"><span class="sr-time">'+esc(r.deadlineLabel||"")+'</span>'
-+ '<span class="count-chip'+(remain<5*60*1000?" soon":"")+'" data-countdown="'+esc(r.deadline)+'">'+fmtRemain(remain)+'</span>'
-+ '<span class="sr-venue">'+esc(r.venue)+' '+r.raceNo+'R</span>'
-+ '<span class="sr-name">'+esc(r.raceName||"")+'</span>'
-+ '<span class="sr-honmei"><span class="mark m1">◎</span> '+top.racer.waku+' '+esc(top.racer.name)+'</span></span>'
-+ (r.title? '<span class="sr-title">'+esc(r.title)+'</span>': '')
+return '<button type="button" class="soon-row" data-goto="'+raceAnchor(r)+'">'
++ '<span class="soon-time '+(remain<15*60*1000?"hot":"cool")+'"><span class="st-t">'+esc(r.deadlineLabel||"")+'</span>'
++ '<span class="st-r" data-countdown="'+esc(r.deadline)+'" data-cdfmt="min">'+fmtRemainMin(remain)+'</span></span>'
++ '<span class="soon-main"><span class="soon-vr">'+esc(r.venue)+' '+r.raceNo+'R'
++ (r.raceName? '<span class="sr-name">'+esc(r.raceName)+'</span>': '')+'</span>'
++ '<span class="soon-sub"><span class="mark m1">◎</span>'+top.racer.waku+' '+esc(top.racer.name)+(r.title? ' ・ '+esc(r.title): '')+'</span></span>'
++ '<span class="soon-chev">›</span>'
 + '</button>';
-}).join("");
+}).join("") + '</div>';
 }
 
 /* 詳細はレース単体ビュー（applyRoute）で表示する */
@@ -2607,8 +2626,14 @@ $("clock").textContent = fmtClock(now);
 var nodes = document.querySelectorAll("[data-countdown]");
 for(var i=0;i<nodes.length;i++){
 var dl = new Date(nodes[i].getAttribute("data-countdown")).getTime();
+if(nodes[i].getAttribute("data-cdfmt")==="min"){
+nodes[i].textContent = fmtRemainMin(dl - now.getTime());
+var wrap = nodes[i].closest? nodes[i].closest(".soon-time"): null;
+if(wrap){ var hot = (dl - now.getTime()) < 15*60*1000 && (dl - now.getTime()) > 0; wrap.classList.toggle("hot", hot); wrap.classList.toggle("cool", !hot); }
+} else {
 nodes[i].textContent = fmtRemain(dl - now.getTime());
 if(dl - now.getTime() < 5*60*1000) nodes[i].classList.add("soon");
+}
 }
 /* 締切の前/済みが変わったら描き直し */
 if(state.data){
