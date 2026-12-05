@@ -46,6 +46,25 @@ def main():
         if line.startswith("気象:"):
             cur["weather"] = line[len("気象:"):].strip()
             continue
+        if line.startswith("オッズ取得:"):
+            cur.setdefault("odds", {})["at"] = line[len("オッズ取得:"):].strip()
+            continue
+        if line.startswith("オッズ3連単:") or line.startswith("オッズ2連単:"):
+            key = "t3" if line.startswith("オッズ3連単:") else "t2"
+            body = line.split(":", 1)[1] if ":" in line else line.split("：", 1)[1]
+            odds = {}
+            for part in body.split(","):
+                part = part.strip()
+                if not part or "=" not in part:
+                    continue
+                combo, val = part.split("=", 1)
+                try:
+                    odds[combo.strip()] = float(val.strip())
+                except ValueError:
+                    pass
+            if odds:
+                cur.setdefault("odds", {})[key] = odds
+            continue
         m = RACER_RE.match(line)
         if m:
             (waku, name, reg, klass, branch, age, weight, f, l, st,
@@ -89,6 +108,12 @@ def main():
                     prev_meta[k] = prev[k]
         except Exception:
             pass
+    prev_by_key = {(r["venue"], r["raceNo"]): r for r in prev_races}
+    for r in races:
+        if "odds" not in r:
+            prev_r = prev_by_key.get((r["venue"], r["raceNo"]))
+            if prev_r and prev_r.get("odds"):
+                r["odds"] = prev_r["odds"]
     new_keys = {(r["venue"], r["raceNo"]) for r in races}
     for r in prev_races:
         if (r["venue"], r["raceNo"]) in new_keys:

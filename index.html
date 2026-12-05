@@ -214,6 +214,26 @@ padding:8px 0 7px; font-size:11px; font-weight:700;
 }
 .tabbar .tab .ti{ font-size:19px; line-height:1.1; }
 .tabbar .tab .ti.red{ color:#ff5252; }
+.sum-row{
+display:block; width:100%; text-align:left; cursor:pointer;
+background:#152a44; border:1px solid rgba(255,255,255,.13); border-radius:10px;
+color:#eaf2fb; padding:10px 12px; margin-bottom:8px;
+}
+.sr-line1{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.sr-time{ font-size:16px; font-weight:900; font-variant-numeric:tabular-nums; }
+.sr-venue{ font-size:15px; font-weight:900; }
+.sr-name{ font-size:12.5px; color:#bcd2ea; }
+.sr-honmei{ margin-left:auto; font-size:13px; font-weight:700; }
+.sr-title{ display:block; margin-top:4px; font-size:12px; color:#9fc0e4; }
+.v-lbl{ font-size:13px; font-weight:900; color:var(--ink); margin:12px 0 6px; }
+.vtbl{ width:100%; border-collapse:collapse; font-size:13px; }
+.vtbl th{ background:#152a44; color:#cfe0f2; padding:6px 8px; text-align:right; font-size:12px; }
+.vtbl th:first-child{ text-align:left; }
+.vtbl td{ padding:6px 8px; text-align:right; border-bottom:1px solid rgba(0,0,0,.07); font-variant-numeric:tabular-nums; }
+.vtbl td.vcombo{ text-align:left; font-weight:900; letter-spacing:.5px; }
+.vtbl tr.vhot td{ background:rgba(200,30,30,.10); }
+.vtbl td.vidx{ font-weight:900; }
+.vtag{ background:#c81e1e; color:#fff; border-radius:999px; font-size:10.5px; padding:2px 7px; margin-left:4px; }
 .race-body{ padding:14px;}
 h3.blk{ font-size:15.5px; font-weight:900; margin:4px 0 10px; color:var(--ink);}
 h3.blk.sub{ font-size:12px; color:var(--ink3); font-weight:500; margin-left:6px;}
@@ -1865,14 +1885,13 @@ var scored = computeRace(r, W);
 var top = scored[0], km = kaimeList(scored);
 var meta = raceMeta(scored, r);
 var remain = new Date(r.deadline).getTime() - now;
-return '<button type="button" class="sum-card" data-goto="'+raceAnchor(r)+'">'
-+ '<span class="sum-top"><span class="sum-venue">'+esc(r.venue)+'</span>'
-+ '<span class="sum-rno">'+r.raceNo+'R</span>'
-+ '<span class="sum-name">'+esc(r.raceName||"")+'</span>'
-+ '<span class="count-chip'+(remain<5*60*1000?" soon":"")+'" data-countdown="'+esc(r.deadline)+'">'+fmtRemain(remain)+'</span></span>'
-+ '<span class="sum-honmei"><span><span class="mark m1">◎</span> <span class="waku w'+top.racer.waku+'">'+top.racer.waku+'</span> '+esc(top.racer.name)+'（'+top.score.toFixed(1)+'点）</span>'
-+ '<span class="sum-kaime">3連単 本命：'+km.honmei.join(" ／ ")+'</span></span>'
-+ '<span class="sum-meta">自信度 <span class="stars">'+starsStr(meta.stars)+'</span>（2位との差 '+meta.diff.toFixed(1)+'点）・荒れ度 <span class="are-'+areCls(meta.are)+'">'+meta.are+'</span></span>'
+return '<button type="button" class="sum-row" data-goto="'+raceAnchor(r)+'">'
++ '<span class="sr-line1"><span class="sr-time">'+esc(r.deadlineLabel||"")+'</span>'
++ '<span class="count-chip'+(remain<5*60*1000?" soon":"")+'" data-countdown="'+esc(r.deadline)+'">'+fmtRemain(remain)+'</span>'
++ '<span class="sr-venue">'+esc(r.venue)+' '+r.raceNo+'R</span>'
++ '<span class="sr-name">'+esc(r.raceName||"")+'</span>'
++ '<span class="sr-honmei"><span class="mark m1">◎</span> '+top.racer.waku+' '+esc(top.racer.name)+'</span></span>'
++ (r.title? '<span class="sr-title">'+esc(r.title)+'</span>': '')
 + '</button>';
 }).join("");
 }
@@ -1964,6 +1983,39 @@ if(el) el.scrollIntoView({behavior:"smooth", block:"start"});
 });
 });
 
+function valueIndexHtml(race, scored){
+var odds = race.odds;
+if(!odds || (!odds.t3 && !odds.t2)) return "";
+var p = {};
+scored.forEach(function(s){ p[s.racer.waku] = (s.prob||0)/100; });
+function p2(a,b){ var pa=p[a], pb=p[b]; if(!pa || !pb || pa>=1) return 0; return pa*pb/(1-pa); }
+function p3(a,b,c){ var pa=p[a], pb=p[b], pc=p[c]; if(!pa || !pb || !pc || pa>=1 || pa+pb>=1) return 0; return pa*(pb/(1-pa))*(pc/(1-pa-pb)); }
+function rows(map, probFn, limit){
+var arr = [];
+Object.keys(map||{}).forEach(function(k){
+var o = map[k]; if(!o || o<=0) return;
+var parts = k.split("-").map(function(x){ return parseInt(x,10); });
+var pr = probFn.apply(null, parts);
+if(!pr || pr<=0) return;
+arr.push({k:k, prob:pr*100, odds:o, idx:pr*100*o});
+});
+arr.sort(function(x,y){ return y.idx-x.idx; });
+return arr.slice(0, limit);
+}
+function vtable(title, arr){
+if(!arr.length) return "";
+var h = '<div class="v-lbl">'+title+'</div><table class="vtbl"><thead><tr><th>組</th><th>AI確率</th><th>オッズ</th><th>バリュー指数</th></tr></thead><tbody>';
+arr.forEach(function(r){
+h += '<tr'+(r.idx>=100?' class="vhot"':'')+'><td class="vcombo">'+esc(r.k)+'</td><td>'+r.prob.toFixed(2)+'%</td><td>'+r.odds.toFixed(1)+'</td><td class="vidx">'+r.idx.toFixed(0)+'pt'+(r.idx>=100?' <span class="vtag">旨味</span>':'')+'</td></tr>';
+});
+return h + '</tbody></table>';
+}
+var h = '<h3 class="blk">バリュー指数<span class="sub">AI確率×オッズ／100pt超が旨味の目安'+(odds.at? '／オッズ '+esc(odds.at)+' 時点': '')+'</span></h3>';
+h += vtable('2連単（指数順・上位15）', rows(odds.t2, p2, 15));
+h += vtable('3連単（指数順・上位20）', rows(odds.t3, p3, 20));
+return h;
+}
+
 function raceCard(race, W, isClosed){
 var scored = computeRace(race, W);
 var meta = raceMeta(scored, race);
@@ -2043,6 +2095,9 @@ h += '<div class="kaime"><div class="k-lbl">3連単・本命6点<span>◎→○�
 h += '<div class="kaime"><div class="k-lbl">3連単・フォーメーション<span>1着◎○／2着◎○▲／3着◎○▲△（'+km.form.length+'点）</span></div><div class="k-list">'
 + km.form.map(function(k){ return '<span class="k-item">'+k+'</span>';}).join("") + '</div></div>';
 }
+
+/* バリュー指数（オッズがあるレースのみ） */
+h += valueIndexHtml(race, scored);
 
 /* 出走表 */
 h += '<div class="tbl-wrap"><h3 class="blk">出走表・比較<span class="sub">各列の最良値は赤太字／選手行タップで詳細</span></h3>';
