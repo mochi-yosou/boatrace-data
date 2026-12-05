@@ -5674,6 +5674,58 @@
      "rank": 3
     }
    }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "下関",
+   "raceNo": 11,
+   "deadline": "2026-12-05T22:20:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "飛田江己",
+   "result": [
+    2,
+    3,
+    1
+   ],
+   "payout3t": 2940,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      2,
+      3
+     ],
+     "payout": 1370,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      2,
+      3
+     ],
+     "payout": 830,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      2,
+      3,
+      1
+     ],
+     "payout": 2940,
+     "rank": 4
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 310,
+     "rank": 2
+    }
+   }
   }
  ]
 }
