@@ -5352,6 +5352,72 @@
      "rank": 1
     }
    }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "下関",
+   "raceNo": 7,
+   "deadline": "2026-12-05T20:25:00+09:00",
+   "honmeiWaku": 5,
+   "honmeiName": "北山康介",
+   "result": [
+    3,
+    5,
+    4
+   ],
+   "payout3t": 3270,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      3,
+      5
+     ],
+     "payout": 1820,
+     "rank": 6
+    },
+    "t2f": {
+     "combo": [
+      3,
+      5
+     ],
+     "payout": 620,
+     "rank": 3
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      3,
+      4,
+      5
+     ],
+     "payout": 1510,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "若松",
+   "raceNo": 12,
+   "deadline": "2026-12-05T20:31:00+09:00",
+   "honmeiWaku": 3,
+   "honmeiName": "藤井公人",
+   "result": [
+    1,
+    5,
+    4
+   ],
+   "payout3t": 2270,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
