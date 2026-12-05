@@ -351,6 +351,11 @@ table.ex.best{ color:var(--red-ink); font-weight:900;}
 .ftag{ font-size:11px; font-weight:700; color:#bfe0ff; background:#173a5e; border:1px solid var(--line2); border-radius:999px; padding:2px 8px; white-space:nowrap;}
 /* alert badges */
 .abadges{ display:flex; flex-wrap:wrap; gap:4px; margin-top:4px;}
+.alert-box{ margin-top:10px; }
+.alert-lbl{ font-size:12.5px; font-weight:900; color:var(--ink2); margin-bottom:6px; }
+.alert-list{ display:flex; flex-wrap:wrap; gap:6px 10px; }
+.alert-chip{ display:inline-flex; align-items:center; gap:5px; }
+.alert-chip .waku{ width:20px; height:20px; font-size:12px; border-radius:5px; }
 .abadge{ font-size:11px; font-weight:900; border-radius:6px; padding:2px 7px; border:1px solid; white-space:nowrap;}
 .abadge.makuri{ color:#ffb3b3; background:rgba(255,90,90,.16); border-color:rgba(255,90,90,.55);}
 .abadge.mae{ color:#ffd9a0; background:rgba(255,179,64,.14); border-color:rgba(255,179,64,.55);}
@@ -2409,11 +2414,16 @@ h += '<tr><td class="lbl">進入コース</td>'+ordered.map(function(r){
 var v = r.exhibition? r.exhibition.shinnyu: null;
 return '<td>'+(typeof v==="number"? v: "―")+'</td>';
 }).join("")+'</tr>';
-h += '<tr><td class="lbl">直前アラート</td>'+ordered.map(function(r){
-var b = alertBadges(r, exB);
-return '<td>'+(b.length? badgesHtml(b): "―")+'</td>';
-}).join("")+'</tr>';
 h += '</tbody></table>';
+var alertItems = [];
+ordered.forEach(function(r){
+alertBadges(r, exB).forEach(function(b){ alertItems.push({ waku: r.waku, b: b }); });
+});
+if(alertItems.length){
+h += '<div class="alert-box"><div class="alert-lbl">直前アラート</div><div class="alert-list">'
++ alertItems.map(function(a){ return '<span class="alert-chip"><span class="waku w'+a.waku+'">'+a.waku+'</span><span class="abadge '+a.b.cls+'">'+a.b.label+'</span></span>'; }).join("")
++ '</div></div>';
+}
 }
 if(race.weather){
 h += '<div class="wx"><b>水面気象：</b>'+esc(race.weather)+'</div>';
