@@ -1936,8 +1936,7 @@ scored.forEach(function(s){ byW[s.racer.waku] = (s.prob||0)/100; });
 var w = scored.map(function(s){ return s.racer.waku; });
 function P2(a,b){ return byW[a]*byW[b]/(1-byW[a]); }
 function P3(a,b,c){ return byW[a]*(byW[b]/(1-byW[a]))*(byW[c]/(1-byW[a]-byW[b])); }
-var hon = w[0], sec = w.slice(1,4), t3 = [];
-sec.forEach(function(b){ sec.forEach(function(c){ if(b!==c) t3.push([hon,b,c]); }); });
+var t3 = [[w[0],w[1],w[2]],[w[0],w[1],w[3]],[w[0],w[2],w[1]],[w[1],w[0],w[2]],[w[1],w[0],w[3]],[w[1],w[2],w[0]]];
 t3.sort(function(x,y){ return P3(y[0],y[1],y[2])-P3(x[0],x[1],x[2]); });
 var t2 = [];
 w.forEach(function(a){ w.forEach(function(b){ if(a!==b) t2.push([a,b]); }); });
@@ -2379,7 +2378,7 @@ h += '<p class="kaime-note">'
 : '荒れ度が高いレース向けの買い方です（このレースの荒れ度：'+meta.are+'）。◎を2着に固定し、▲△の1着で高配当を狙います。')
 + '</p>';
 } else {
-h += '<div class="kaime"><div class="k-lbl">3連単・本命6点<span>◎→○▲△→○▲△</span></div><div class="k-list">'
+h += '<div class="kaime"><div class="k-lbl">3連単・本命6点<span>◎と○の2頭軸（各3点）</span></div><div class="k-list">'
 + km.honmei.map(function(k){ return '<span class="k-item">'+wakuComboStr(k)+'</span>';}).join("") + '</div></div>';
 h += '<div class="kaime"><div class="k-lbl">3連単・フォーメーション<span>1着◎○／2着◎○▲／3着◎○▲△（'+km.form.length+'点）</span></div><div class="k-list">'
 + km.form.map(function(k){ return '<span class="k-item">'+wakuComboStr(k)+'</span>';}).join("") + '</div></div>';
@@ -2393,7 +2392,7 @@ return '<div class="kaime"><div class="k-lbl">'+lbl+'<span>'+sub+'</span></div><
 + list.map(function(k){ return '<span class="k-item">'+wakuComboStr(k)+'</span>'; }).join("") + '</div></div>';
 }
 h += '<h3 class="blk">的中判定の買い目<span class="sub">「的中結果」はこの買い目で判定しています（3連複のみ3点、他は6点）</span></h3>'
-+ kBlock('3連単・本命6点', '◎→○▲△→○▲△', jsets.t3)
++ kBlock('3連単・本命6点', '◎と○の2頭軸（各3点）', jsets.t3)
 + kBlock('3連複・3点', '確率上位3点', jsets.t3f)
 + kBlock('2連単・6点', '確率上位6点', jsets.t2)
 + kBlock('2連複・6点', '確率上位6点', jsets.t2f);
