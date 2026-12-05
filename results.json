@@ -1,1 +1,244 @@
-{"results": []}
+{
+  "results": [
+    {
+      "date": "2026-12-05",
+      "venue": "唐津",
+      "raceNo": 1,
+      "deadline": "2026-12-05T08:35:00+09:00",
+      "honmeiWaku": 1,
+      "honmeiName": "石田章央",
+      "result": [
+        5,
+        6,
+        1
+      ],
+      "payout3t": 5620,
+      "hitHonmei": false,
+      "hit3t": false
+    },
+    {
+      "date": "2026-12-05",
+      "venue": "芦屋",
+      "raceNo": 1,
+      "deadline": "2026-12-05T08:47:00+09:00",
+      "honmeiWaku": 1,
+      "honmeiName": "若林樹蘭",
+      "result": [
+        1,
+        2,
+        3
+      ],
+      "payout3t": 2650,
+      "hitHonmei": true,
+      "hit3t": false
+    },
+    {
+      "date": "2026-12-05",
+      "venue": "唐津",
+      "raceNo": 2,
+      "deadline": "2026-12-05T09:01:00+09:00",
+      "honmeiWaku": 2,
+      "honmeiName": "三宅健太",
+      "result": [
+        2,
+        4,
+        3
+      ],
+      "payout3t": 14270,
+      "hitHonmei": true,
+      "hit3t": false
+    },
+    {
+      "date": "2026-12-05",
+      "venue": "芦屋",
+      "raceNo": 2,
+      "deadline": "2026-12-05T09:13:00+09:00",
+      "honmeiWaku": 1,
+      "honmeiName": "津久井拓也",
+      "result": [
+        4,
+        5,
+        1
+      ],
+      "payout3t": 4000,
+      "hitHonmei": false,
+      "hit3t": false
+    },
+    {
+      "date": "2026-12-05",
+      "venue": "唐津",
+      "raceNo": 3,
+      "deadline": "2026-12-05T09:29:00+09:00",
+      "honmeiWaku": 1,
+      "honmeiName": "四宮与寛",
+      "result": [
+        2,
+        1,
+        5
+      ],
+      "payout3t": 2460,
+      "hitHonmei": false,
+      "hit3t": false
+    },
+    {
+      "date": "2026-12-05",
+      "venue": "芦屋",
+      "raceNo": 3,
+      "deadline": "2026-12-05T09:39:00+09:00",
+      "honmeiWaku": 6,
+      "honmeiName": "香月 大輝",
+      "result": [
+        1,
+        2,
+        6
+      ],
+      "payout3t": 1800,
+      "hitHonmei": false,
+      "hit3t": false
+    },
+    {
+      "date": "2026-12-05",
+      "venue": "唐津",
+      "raceNo": 4,
+      "deadline": "2026-12-05T09:55:00+09:00",
+      "honmeiWaku": 2,
+      "honmeiName": "小林 愛実",
+      "result": [
+        5,
+        6,
+        2
+      ],
+      "payout3t": 14610,
+      "hitHonmei": false,
+      "hit3t": false
+    },
+    {
+      "date": "2026-12-05",
+      "venue": "芦屋",
+      "raceNo": 4,
+      "deadline": "2026-12-05T10:05:00+09:00",
+      "honmeiWaku": 1,
+      "honmeiName": "松山 将吾",
+      "result": [
+        1,
+        6,
+        5
+      ],
+      "payout3t": 2130,
+      "hitHonmei": true,
+      "hit3t": false
+    },
+    {
+      "date": "2026-12-05",
+      "venue": "宮島",
+      "raceNo": 1,
+      "deadline": "2026-12-05T10:16:00+09:00",
+      "honmeiWaku": 1,
+      "honmeiName": "鈴谷 一平",
+      "result": [
+        1,
+        2,
+        3
+      ],
+      "payout3t": 720,
+      "hitHonmei": true,
+      "hit3t": true
+    },
+    {
+      "date": "2026-12-05",
+      "venue": "常滑",
+      "raceNo": 1,
+      "deadline": "2026-12-05T10:18:00+09:00",
+      "honmeiWaku": 1,
+      "honmeiName": "岩永 雅人",
+      "result": [
+        4,
+        5,
+        1
+      ],
+      "payout3t": 2100,
+      "hitHonmei": false,
+      "hit3t": false
+    },
+    {
+      "date": "2026-12-05",
+      "venue": "唐津",
+      "raceNo": 5,
+      "deadline": "2026-12-05T10:23:00+09:00",
+      "honmeiWaku": 6,
+      "honmeiName": "吉川 喜継",
+      "result": [
+        6,
+        3,
+        1
+      ],
+      "payout3t": 6730,
+      "hitHonmei": true,
+      "hit3t": true
+    },
+    {
+      "date": "2026-12-05",
+      "venue": "びわこ",
+      "raceNo": 1,
+      "deadline": "2026-12-05T10:28:00+09:00",
+      "honmeiWaku": 4,
+      "honmeiName": "真子奈津実",
+      "result": [
+        3,
+        4,
+        2
+      ],
+      "payout3t": 2830,
+      "hitHonmei": false,
+      "hit3t": false
+    },
+    {
+      "date": "2026-12-05",
+      "venue": "徳山",
+      "raceNo": 1,
+      "deadline": "2026-12-05T10:37:00+09:00",
+      "honmeiWaku": 5,
+      "honmeiName": "篠崎元志",
+      "result": [
+        1,
+        5,
+        2
+      ],
+      "payout3t": 3810,
+      "hitHonmei": false,
+      "hit3t": false
+    },
+    {
+      "date": "2026-12-05",
+      "venue": "福岡",
+      "raceNo": 1,
+      "deadline": "2026-12-05T10:43:00+09:00",
+      "honmeiWaku": 1,
+      "honmeiName": "栗城匠",
+      "result": [
+        1,
+        3,
+        2
+      ],
+      "payout3t": 600,
+      "hitHonmei": true,
+      "hit3t": false
+    },
+    {
+      "date": "2026-12-05",
+      "venue": "戸田",
+      "raceNo": 1,
+      "deadline": "2026-12-05T10:45:00+09:00",
+      "honmeiWaku": 1,
+      "honmeiName": "大豆生田蒼",
+      "result": [
+        1,
+        3,
+        4
+      ],
+      "payout3t": 920,
+      "hitHonmei": true,
+      "hit3t": true
+    }
+  ]
+}
