@@ -151,8 +151,13 @@ def parse_racelist(html):
 
 def parse_beforeinfo(html):
     """直前情報: {weather, exh: {waku: {tenji, tilt, course, st}}}
-    注意: course（進入）はスタート展示での進入コースで、複数艇が同じコースになることがある
-    （公式ページ自体が 3,3,3 のように重複表示する）。重複＝誤読ではない（2026-12-05検証済み）。"""
+    構造（2026-12-05に実HTMLで確定）:
+    - 展示タイム・チルト: メイン表の各艇tbody行0のセル[4]/[5]（＝展示航走の値、正しい）
+    - 展示ST・進入コース: 「スタート展示」表から読む。行の並び順＝コース1〜6。
+      各行の table1_boatImage1Number（class is-typeN）が枠番、table1_boatImage1Time がST。
+    - 注意: メイン表の「進入」「ST」行は「前走成績」列の前走値（前走の進入コース・ST）であり、
+      展示値ではない。以前はここを展示ST/進入として読んでいた誤り（2026-12-05修正）。
+      前走の進入は重複しうる（公式ページ自体が 3,3,3 と表示する）が、それは前走の話。"""
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(html, "html.parser")
     text = clean(soup.get_text(" "))
@@ -167,6 +172,7 @@ def parse_beforeinfo(html):
         weather = f"気温{tm.group(1)}℃ {cond} 風速{wm.group(1)}m 水温{sm.group(1)}℃ 波高{hm.group(1)}cm".replace("  ", " ")
     exh = {}
     tbs = soup.find_all("tbody")
+    # 1) メイン表: 展示タイム・チルトのみ読む（行1/行2は前走成績なので使わない）
     for tb in tbs[1:]:
         rows = tb.find_all("tr")
         if len(rows) < 3:
@@ -179,16 +185,27 @@ def parse_beforeinfo(html):
             continue
         tenji = clean(cells[4].get_text())
         tilt = clean(cells[5].get_text())
-        course, st = "", ""
-        r1 = rows[1].find_all(["td", "th"])
-        if len(r1) >= 2:
-            course = fw(clean(r1[1].get_text()))
-        r2 = rows[2].find_all(["td", "th"])
-        if len(r2) >= 3:
-            st = clean(r2[2].get_text())
-        if st.startswith("."):
-            st = "0" + st
-        exh[int(waku_t)] = {"tenji": tenji, "tilt": tilt, "course": course, "st": st}
+        exh[int(waku_t)] = {"tenji": tenji, "tilt": tilt, "course": "", "st": ""}
+    # 2) スタート展示表: 行の並び順＝コース1〜6。各行のNumberが枠番、Timeが展示ST
+    for tb in tbs:
+        parent = tb.find_parent("table")
+        if parent is None or "スタート展示" not in parent.get_text():
+            continue
+        for i, row in enumerate(tb.find_all("tr")):
+            num = row.find("span", class_=re.compile(r"table1_boatImage1Number"))
+            tim = row.find("span", class_=re.compile(r"table1_boatImage1Time"))
+            if not num or not tim:
+                continue
+            m = re.search(r"is-type([1-6])", " ".join(num.get("class", [])))
+            if not m:
+                continue
+            waku = int(m.group(1))
+            st = clean(tim.get_text())
+            if st.startswith("."):
+                st = "0" + st
+            e = exh.setdefault(waku, {"tenji": "", "tilt": "", "course": "", "st": ""})
+            e["course"] = str(i + 1)
+            e["st"] = st
     return {"weather": weather, "exh": exh}
 
 def _expand_grid(table):
