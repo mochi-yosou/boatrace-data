@@ -54,6 +54,40 @@ def parse_index(html):
         venues[jcd] = {"jcd": jcd, "name": JCD_NAME.get(jcd, jcd), "title": title}
     return venues
 
+def parse_deadlines(html):
+    """ページ内の「締切予定時刻」行から12レース分の締切 HH:MM を取り出す（出走表・レース一覧の両対応）"""
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(html, "html.parser")
+    for tr in soup.find_all("tr"):
+        cells = tr.find_all(["td", "th"])
+        if not cells:
+            continue
+        if "締切予定時刻" not in clean(cells[0].get_text()):
+            continue
+        out = []
+        for c in cells[1:]:
+            t = clean(c.get_text())
+            if re.match(r"^\d{1,2}:\d{2}$", t):
+                out.append(t)
+        if out:
+            return out
+    return []
+
+def parse_raceindex_deadlines(html):
+    """レース一覧ページの各行（NR | HH:MM | …）から締切を取り出す"""
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(html, "html.parser")
+    out = {}
+    for tr in soup.find_all("tr"):
+        cells = tr.find_all(["td", "th"])
+        if len(cells) < 2:
+            continue
+        m = re.match(r"^(\d{1,2})R$", clean(cells[0].get_text()))
+        t = clean(cells[1].get_text())
+        if m and re.match(r"^\d{1,2}:\d{2}$", t):
+            out[int(m.group(1))] = t
+    return [out[k] for k in sorted(out)]
+
 def _session_values(tbody):
     rows = tbody.find_all("tr")
     if len(rows) < 4:
@@ -78,13 +112,7 @@ def parse_racelist(html):
             race_name, distance = m.group(1), f"H{m.group(2)}m"
             break
     tbs = soup.find_all("tbody")
-    deadlines = []
-    if tbs:
-        cells = tbs[0].find_all(["td", "th"])
-        for c in cells[1:13]:
-            t = clean(c.get_text())
-            if re.match(r"^\d{1,2}:\d{2}$", t):
-                deadlines.append(t)
+    deadlines = parse_deadlines(html)
     racers = []
     for tb in tbs[1:7]:
         rows = tb.find_all("tr")
@@ -93,7 +121,10 @@ def parse_racelist(html):
         cells = rows[0].find_all(["td", "th"])
         if len(cells) < 8:
             continue
-        waku = int(fw(clean(cells[0].get_text())))
+        waku_txt = fw(clean(cells[0].get_text()))
+        if not re.match(r"^[1-6]$", waku_txt):
+            continue
+        waku = int(waku_txt)
         info = clean(cells[2].get_text())
         m = re.match(r"(\d{4})\s*/\s*([AB]\d)\s+(.+?)\s+(\S+)/(\S+)\s+(\d+)歳/([\d.]+)kg", info)
         if not m:
@@ -340,12 +371,14 @@ def mode_cycle(repo):
             earliest = min(datetime.fromisoformat(r["deadline"]) for r in future_known)
             if (earliest - now).total_seconds() > 50 * 60:
                 continue  # 余裕がある場はこのサイクルでは触らない
-        ri = fetcher.get(f"{BASE}/raceindex?jcd={jcd}&hd={hd}")
-        if not ri:
+        try:
+            ri = fetcher.get(f"{BASE}/raceindex?jcd={jcd}&hd={hd}")
+            if not ri:
+                continue
+            deadlines = parse_raceindex_deadlines(ri)
+        except Exception as e:
+            print(f"raceindex failed {v['name']}: {e}", file=sys.stderr)
             continue
-        # raceindex ページの締切一覧は racelist と同じ表形式
-        tmp = parse_racelist(ri)
-        deadlines = tmp["deadlines"]
         if not deadlines:
             continue
         targets = []
@@ -362,7 +395,11 @@ def mode_cycle(repo):
                 targets.append((rno, False))  # カバー用: 出走表のみ
                 break  # 次レース1つで十分（それ以降は次サイクル以降）
         for rno, full in targets:
-            got = fetch_race(fetcher, jcd, rno, hd, with_odds=full)
+            try:
+                got = fetch_race(fetcher, jcd, rno, hd, with_odds=full)
+            except Exception as e:
+                print(f"fetch error {v['name']} {rno}R: {e}", file=sys.stderr)
+                continue
             if not got:
                 print(f"fetch failed {v['name']} {rno}R", file=sys.stderr)
                 continue
