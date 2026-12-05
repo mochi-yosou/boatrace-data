@@ -1,0 +1,21 @@
+name: fetch-test
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probe boatrace.jp endpoints
+        run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          for path in \
+            "owpc/pc/race/odds3t?rno=1&jcd=02&hd=20261205" \
+            "owpc/pc/race/odds2tf?rno=1&jcd=02&hd=20261205" \
+            "owpc/pc/race/odds3f?rno=1&jcd=02&hd=20261205" \
+            "owpc/pc/race/racelist?rno=1&jcd=02&hd=20261205" \
+            "owpc/pc/race/beforeinfo?rno=1&jcd=02&hd=20261205" \
+            "owpc/pc/race/raceresult?rno=1&jcd=02&hd=20261205" ; do
+            code=$(curl -s -o /tmp/out.html -w "%{http_code}" -A "$UA" "https://www.boatrace.jp/$path")
+            size=$(wc -c < /tmp/out.html)
+            echo "$code size=$size $path"
+          done
