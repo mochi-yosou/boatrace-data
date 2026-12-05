@@ -261,6 +261,10 @@ color:#eaf2fb; padding:10px 12px; margin-bottom:8px;
 .hit-day{ display:flex; align-items:baseline; gap:10px; margin:14px 0 8px; }
 .hit-day .d{ font-size:15px; font-weight:900; }
 .hit-day .n{ color:var(--ink3); font-size:12.5px; font-weight:700; }
+.hit-tabs{ display:flex; gap:0; border:1px solid var(--line); border-radius:10px; overflow:hidden; margin-bottom:10px; }
+.hit-tabs button{ flex:1; background:var(--card2); color:var(--ink2); border:none; font-size:14px; font-weight:700; padding:10px 0; cursor:pointer; min-height:44px; }
+.hit-tabs button.on{ background:var(--card); color:#7db8ff; box-shadow:inset 0 -3px 0 #7db8ff; }
+.pred-badge{ flex:none; background:rgba(125,184,255,.16); color:#7db8ff; border-radius:6px; font-size:12px; font-weight:900; padding:3px 8px; }
 .result-banner{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; background:linear-gradient(120deg,#7a5b00,#a87f0a); color:#fff; border-radius:10px; padding:10px 12px; margin-bottom:10px; }
 .rb-lbl{ font-weight:900; }
 .rb-combo{ font-size:18px; font-weight:900; letter-spacing:1px; }
@@ -2045,39 +2049,45 @@ var tN = todays.filter(function(r){ return r.hit3t; }).length;
 var aH = all.filter(function(r){ return r.hitHonmei; }).length;
 var aT = all.filter(function(r){ return r.hit3t; }).length;
 var h = '<div class="hit-stats">本日：結果確定 <b>'+todays.length+'</b>レース ／ ◎1着 <b>'+hN+'</b>（'+rate(hN, todays.length)+'%） ／ 3連単本命 <b>'+tN+'</b>（'+rate(tN, todays.length)+'%）<br />通算：'+all.length+'レース ／ ◎1着率 '+rate(aH, all.length)+'% ／ 3連単本命 '+rate(aT, all.length)+'%</div>';
-function comboChips(r){
-return '<span class="pay-combo">'+(r.result||[]).map(function(w){ return '<span class="waku w'+w+'">'+w+'</span>'; }).join("")+'</span>';
+function comboChips(combo){
+return '<span class="pay-combo">'+(combo||[]).map(function(w){ return '<span class="waku w'+w+'">'+w+'</span>'; }).join("")+'</span>';
 }
 function fmtDate(ds){
 var d = new Date(ds+"T00:00:00");
 var wd = "日月火水木金土".charAt(d.getDay());
 return (d.getMonth()+1)+"/"+d.getDate()+"（"+wd+"）";
 }
-function payRow(r, rank){
+var TYPES = [ ["t2","2連単"], ["t2f","2連複"], ["t3","3連単"], ["t3f","3連複"] ];
+var tab = state.hitTab || "t3";
+h += '<div class="hit-tabs">' + TYPES.map(function(tp){
+return '<button type="button" data-hittab="'+tp[0]+'" class="'+(tab===tp[0]?"on":"")+'">'+tp[1]+'</button>';
+}).join("") + '</div>';
+function hitOf(r){ return (r.hits && r.hits[tab])? r.hits[tab]: null; }
+function payRow(r, hit, rank){
 return '<div class="pay-row">'
 + (rank? '<span class="pay-rank r'+rank+'">'+rank+'</span>': '')
 + '<span class="pay-main"><span><span class="pay-vr">'+esc(r.venue)+' '+r.raceNo+'R</span><span class="pay-date">'+fmtDate(r.date)+'</span></span>'
-+ comboChips(r) + '</span>'
-+ '<span class="pay-amt">'+(r.payout3t? Number(r.payout3t).toLocaleString()+'円': '―')+'</span></div>';
++ comboChips(hit.combo) + '</span>'
++ (hit.rank? '<span class="pred-badge">'+hit.rank+'番予想</span>': '')
++ '<span class="pay-amt">'+(hit.payout? Number(hit.payout).toLocaleString()+'円': '―')+'</span></div>';
 }
-var hits3 = all.filter(function(r){ return r.hit3t; });
-hits3.sort(function(a,b){ return (a.date+(a.deadline||"")) < (b.date+(b.deadline||""))? 1: -1; });
-if(hits3.length){
-var top = hits3.slice().sort(function(a,b){ return (b.payout3t||0)-(a.payout3t||0); }).slice(0,3);
-h += '<div class="hit-sub">最近の高配当（3連単）</div>' + top.map(function(r, i){ return payRow(r, i+1); }).join("");
+var hits = [];
+all.forEach(function(r){ var hit = hitOf(r); if(hit) hits.push({r:r, hit:hit}); });
+hits.sort(function(a,b){ var ka = a.r.date+(a.r.deadline||""), kb = b.r.date+(b.r.deadline||""); return ka<kb? 1: -1; });
+if(hits.length){
+var top = hits.slice().sort(function(a,b){ return (b.hit.payout||0)-(a.hit.payout||0); }).slice(0,3);
+h += '<div class="hit-sub">最近の高配当</div>' + top.map(function(x, i){ return payRow(x.r, x.hit, i+1); }).join("");
 var days = [];
-hits3.forEach(function(r){ if(days.indexOf(r.date)<0) days.push(r.date); });
+hits.forEach(function(x){ if(days.indexOf(x.r.date)<0) days.push(x.r.date); });
 days.sort().reverse();
 days = days.slice(0, 7);
 days.forEach(function(ds){
-var rows = hits3.filter(function(r){ return r.date === ds; });
-h += '<div class="hit-day"><span class="d">'+fmtDate(ds)+'</span><span class="n">3連単的中 '+rows.length+'件</span></div>'
-+ rows.map(function(r){ return payRow(r, 0); }).join("");
+var rows = hits.filter(function(x){ return x.r.date === ds; });
+h += '<div class="hit-day"><span class="d">'+fmtDate(ds)+'</span><span class="n">的中 '+rows.length+'件</span></div>'
++ rows.map(function(x){ return payRow(x.r, x.hit, 0); }).join("");
 });
-} else if(todays.length){
-h += '<div class="empty">3連単の的中はまだありません。</div>';
 } else {
-h += '<div class="empty">本日の結果はまだありません。</div>';
+h += '<div class="empty">この券種の的中はまだありません。</div>';
 }
 box.innerHTML = h;
 }
@@ -2534,6 +2544,8 @@ state.filterVenue = fb.getAttribute("data-venue");
 renderAll();
 return;
 }
+var ht = e.target.closest? e.target.closest("[data-hittab]"): null;
+if(ht){ state.hitTab = ht.getAttribute("data-hittab"); renderHits(); return; }
 var bk = e.target.closest? e.target.closest("[data-back]"): null;
 if(bk){ location.hash = ""; return; }
 var go = e.target.closest? e.target.closest("[data-goto]"): null;
