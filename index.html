@@ -1988,6 +1988,7 @@ function applyRoute(){
 var lv = $("listView"), rv = $("raceView");
 if(!lv || !rv) return;
 var anchor = (location.hash||"").replace(/^#/, "");
+try{ anchor = decodeURIComponent(anchor); }catch(e){}
 var race = null;
 if(anchor.indexOf("race-")===0 && state.data){
 race = (state.data.races||[]).filter(function(r){ return raceAnchor(r)===anchor; })[0] || null;
