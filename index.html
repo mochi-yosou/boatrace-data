@@ -187,6 +187,33 @@ border:1px solid rgba(255,255,255,.4); border-radius:8px;
 font-size:13px; font-weight:700; padding:5px 12px; min-height:34px;
 display:inline-flex; align-items:center; white-space:nowrap;
 }
+
+/* ライブ場グリッド＋下部タブバー */
+body{ padding-bottom:86px; }
+h2.sec, #filter{ scroll-margin-top:8px; }
+.live-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+.live-tile{
+background:#152a44; border:1px solid rgba(255,255,255,.14); border-radius:10px;
+color:#eaf2fb; text-decoration:none; text-align:center; padding:11px 4px 9px;
+display:flex; flex-direction:column; gap:3px; align-items:center;
+}
+.live-tile .lt-name{ font-size:16px; font-weight:900; }
+.live-tile .lt-sub{ font-size:11.5px; color:#9fc0e4; font-variant-numeric:tabular-nums; }
+.live-tile.off{ opacity:.42; }
+.live-tile.off .lt-sub{ color:#8aa0b8; }
+.tabbar{
+position:fixed; left:0; right:0; bottom:0; z-index:60;
+display:flex; background:rgba(9,20,36,.98);
+border-top:1px solid rgba(255,255,255,.18);
+padding-bottom:env(safe-area-inset-bottom);
+}
+.tabbar .tab{
+flex:1; background:none; border:0; color:#cfe0f2; cursor:pointer;
+display:flex; flex-direction:column; align-items:center; gap:2px;
+padding:8px 0 7px; font-size:11px; font-weight:700;
+}
+.tabbar .tab .ti{ font-size:19px; line-height:1.1; }
+.tabbar .tab .ti.red{ color:#ff5252; }
 .race-body{ padding:14px;}
 h3.blk{ font-size:15.5px; font-weight:900; margin:4px 0 10px; color:var(--ink);}
 h3.blk.sub{ font-size:12px; color:var(--ink3); font-weight:500; margin-left:6px;}
@@ -342,7 +369,10 @@ table.cmp{ font-size:11px;}
 <h2 class="sec">いま買えるレース <span class="cnt" id="openCnt"></span></h2>
 <div id="openList"></div>
 
-<h2 class="sec">レース詳細・AI予想</h2>
+<h2 class="sec" id="liveSec">レースライブ <span class="cnt">各場の公式YouTubeへ</span></h2>
+<div class="live-grid" id="liveGrid"></div>
+
+<h2 class="sec" id="detailSec">レース詳細・AI予想</h2>
 <div id="detailList"></div>
 
 <h2 class="sec">締切済み <span class="cnt" id="closedCnt"></span></h2>
@@ -354,6 +384,13 @@ AIスコアは全国勝率・当地勝率・モーター/ボート2連率・平�
 </p>
 </div>
 <div class="toast" id="toast"></div>
+
+<nav class="tabbar" aria-label="ページ内メニュー">
+<button type="button" class="tab" data-goto="top"><span class="ti">⌂</span>トップ</button>
+<button type="button" class="tab" data-goto="detailSec"><span class="ti">◎</span>AI予想</button>
+<button type="button" class="tab" data-goto="liveSec"><span class="ti red">▶</span>ライブ</button>
+<button type="button" class="tab" data-goto="filter"><span class="ti">☰</span>場で選ぶ</button>
+</nav>
 
 <script>
 "use strict";
@@ -1811,6 +1848,7 @@ venues.forEach(function(v){
 fHtml += '<button type="button" data-venue="'+esc(v)+'" class="'+(state.filterVenue===v?"on":"")+'">'+esc(v)+'</button>';
 });
 $("filter").innerHTML = fHtml;
+renderLiveGrid(open);
 
 function match(r){ return state.filterVenue==="all" || r.venue===state.filterVenue;}
 var openF = open.filter(match), closedF = closed.filter(match);
@@ -1897,6 +1935,34 @@ var VENUE_LIVE = {
 "唐津": "https://www.youtube.com/@boatracekaratsu/live",
 "大村": "https://www.youtube.com/@boat-race-omura/live"
 };
+
+var VENUE_ORDER = ["桐生","戸田","江戸川","平和島","多摩川","浜名湖","蒲郡","常滑","津","三国","びわこ","住之江","尼崎","鳴門","丸亀","児島","宮島","徳山","下関","若松","芦屋","福岡","唐津","大村"];
+
+function renderLiveGrid(openRaces){
+var el = document.getElementById("liveGrid");
+if(!el) return;
+var nextByVenue = {};
+(openRaces||[]).forEach(function(r){
+var cur = nextByVenue[r.venue];
+if(!cur || new Date(r.deadline).getTime() < new Date(cur.deadline).getTime()) nextByVenue[r.venue] = r;
+});
+el.innerHTML = VENUE_ORDER.map(function(v){
+var r = nextByVenue[v];
+var sub = r? (r.raceNo+"R / 締切 "+(r.deadlineLabel||"")) : "本日の対象なし";
+return '<a class="live-tile'+(r?"":" off")+'" href="'+VENUE_LIVE[v]+'" target="_blank" rel="noopener">'
++ '<span class="lt-name">'+v+'</span>'
++ '<span class="lt-sub">'+sub+'</span></a>';
+}).join("");
+}
+
+document.querySelectorAll(".tabbar .tab").forEach(function(b){
+b.addEventListener("click", function(){
+var t = b.getAttribute("data-goto");
+if(t==="top"){ window.scrollTo({top:0, behavior:"smooth"}); return; }
+var el = document.getElementById(t);
+if(el) el.scrollIntoView({behavior:"smooth", block:"start"});
+});
+});
 
 function raceCard(race, W, isClosed){
 var scored = computeRace(race, W);
