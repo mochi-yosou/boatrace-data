@@ -234,6 +234,10 @@ color:#eaf2fb; padding:10px 12px; margin-bottom:8px;
 .vtbl tr.vhot td{ background:rgba(200,30,30,.10); }
 .vtbl td.vidx{ font-weight:900; }
 .vtag{ background:#c81e1e; color:#fff; border-radius:999px; font-size:10.5px; padding:2px 7px; margin-left:4px; }
+.rnav{ display:flex; align-items:center; gap:8px; margin:12px 0; flex-wrap:wrap; }
+.btn-back{ background:#152a44; color:#fff; border:1px solid #152a44; border-radius:8px; font-size:13.5px; font-weight:700; padding:9px 14px; min-height:40px; cursor:pointer; }
+.rnav-links{ margin-left:auto; display:flex; gap:8px; }
+.btn-nav{ background:#fff; color:#152a44; border:1px solid #b9c9dd; border-radius:8px; font-size:13px; font-weight:700; padding:9px 12px; min-height:40px; cursor:pointer; }
 .race-body{ padding:14px;}
 h3.blk{ font-size:15.5px; font-weight:900; margin:4px 0 10px; color:var(--ink);}
 h3.blk.sub{ font-size:12px; color:var(--ink3); font-weight:500; margin-left:6px;}
@@ -384,19 +388,19 @@ table.cmp{ font-size:11px;}
 <b>このページの見方：</b>舟券が買えるのは<b>締切前のレースだけ</b>です。まず下の「いま買えるレース」で、締切が近い順に本命◎と3連単の買い目を確認してください。タップすると詳しい予想（全艇のAIスコアと根拠）に移動します。残り時間は端末の時刻で自動判定していて、締切を過ぎたレースは自動で一番下の「締切済み」へ移動します。
 </div>
 
+<div id="listView">
 <nav class="filter" id="filter" aria-label="場フィルタ"></nav>
 
-<h2 class="sec">いま買えるレース <span class="cnt" id="openCnt"></span></h2>
+<h2 class="sec" id="openSec">いま買えるレース <span class="cnt" id="openCnt"></span></h2>
 <div id="openList"></div>
 
 <h2 class="sec" id="liveSec">レースライブ <span class="cnt">各場の公式YouTubeへ</span></h2>
 <div class="live-grid" id="liveGrid"></div>
 
-<h2 class="sec" id="detailSec">レース詳細・AI予想</h2>
-<div id="detailList"></div>
-
 <h2 class="sec">締切済み <span class="cnt" id="closedCnt"></span></h2>
 <div id="closedList"></div>
+</div>
+<div id="raceView" style="display:none"></div>
 
 <p class="foot">
 AIスコアは全国勝率・当地勝率・モーター/ボート2連率・平均ST・今節成績・展示タイム・枠番をもとに100点満点で算出した目安です。予想は参考情報であり、舟券の購入は自己責任でお願いします。<br />
@@ -407,7 +411,7 @@ AIスコアは全国勝率・当地勝率・モーター/ボート2連率・平�
 
 <nav class="tabbar" aria-label="ページ内メニュー">
 <button type="button" class="tab" data-goto="top"><span class="ti">⌂</span>トップ</button>
-<button type="button" class="tab" data-goto="detailSec"><span class="ti">◎</span>AI予想</button>
+<button type="button" class="tab" data-goto="openSec"><span class="ti">◎</span>AI予想</button>
 <button type="button" class="tab" data-goto="liveSec"><span class="ti red">▶</span>ライブ</button>
 <button type="button" class="tab" data-goto="filter"><span class="ti">☰</span>場で選ぶ</button>
 </nav>
@@ -1896,15 +1900,7 @@ return '<button type="button" class="sum-row" data-goto="'+raceAnchor(r)+'">'
 }).join("");
 }
 
-/* 詳細（締切前→締切済みの順） */
-var detailRaces = openF.concat(closedF);
-if(!detailRaces.length){
-$("detailList").innerHTML = '<div class="empty">表示できるレースがありません。</div>';
-} else {
-$("detailList").innerHTML = detailRaces.map(function(r){
-return raceCard(r, W, new Date(r.deadline).getTime() <= now);
-}).join("");
-}
+/* 詳細はレース単体ビュー（applyRoute）で表示する */
 
 if(!closedF.length){
 $("closedList").innerHTML = '<div class="empty">締切済みのレースはまだありません。</div>';
@@ -1926,6 +1922,7 @@ var venuesCnt = venues.length;
 var dateLbl = data.updatedAt? ((new Date(data.updatedAt).getMonth()+1)+"/"+new Date(data.updatedAt).getDate()): "―";
 $("chipTarget").textContent = "対象："+dateLbl+"・"+venuesCnt+"場 "+races.length+"レース";
 updatePanel();
+applyRoute();
 }
 
 var VENUE_LIVE = {
@@ -1977,11 +1974,51 @@ return '<a class="live-tile'+(r?"":" off")+'" href="'+VENUE_LIVE[v]+'" target="_
 document.querySelectorAll(".tabbar .tab").forEach(function(b){
 b.addEventListener("click", function(){
 var t = b.getAttribute("data-goto");
+function go(){
 if(t==="top"){ window.scrollTo({top:0, behavior:"smooth"}); return; }
 var el = document.getElementById(t);
 if(el) el.scrollIntoView({behavior:"smooth", block:"start"});
+}
+if(state._routeAnchor){ location.hash = ""; setTimeout(go, 60); } else { go(); }
 });
 });
+
+/* ---------- 画面遷移（一覧⇔レース詳細） ---------- */
+function applyRoute(){
+var lv = $("listView"), rv = $("raceView");
+if(!lv || !rv) return;
+var anchor = (location.hash||"").replace(/^#/, "");
+var race = null;
+if(anchor.indexOf("race-")===0 && state.data){
+race = (state.data.races||[]).filter(function(r){ return raceAnchor(r)===anchor; })[0] || null;
+}
+var sy = window.scrollY;
+if(race){
+if(state._routeAnchor !== anchor) state._listScrollY = sy;
+var W = getWeights(state.data);
+var isClosed = new Date(race.deadline).getTime() <= Date.now();
+var sorted = (state.data.races||[]).slice().sort(function(a,b){ return new Date(a.deadline)-new Date(b.deadline); });
+var idx = sorted.indexOf(race);
+var prev = idx>0? sorted[idx-1]: null;
+var next = (idx>=0 && idx<sorted.length-1)? sorted[idx+1]: null;
+rv.innerHTML = '<div class="rnav"><button type="button" class="btn-back" data-back="1">← 一覧に戻る</button><span class="rnav-links">'
++ (prev? '<button type="button" class="btn-nav" data-goto="'+raceAnchor(prev)+'">← 前のレース</button>': '')
++ (next? '<button type="button" class="btn-nav" data-goto="'+raceAnchor(next)+'">次のレース →</button>': '')
++ '</span></div>' + raceCard(race, W, isClosed);
+lv.style.display = "none";
+rv.style.display = "";
+if(state._routeAnchor !== anchor) window.scrollTo(0,0); else window.scrollTo(0, sy);
+state._routeAnchor = anchor;
+} else {
+var wasDetail = !!state._routeAnchor;
+lv.style.display = "";
+rv.style.display = "none";
+rv.innerHTML = "";
+state._routeAnchor = "";
+if(wasDetail && state._listScrollY!=null) window.scrollTo(0, state._listScrollY);
+}
+}
+window.addEventListener("hashchange", applyRoute);
 
 function valueIndexHtml(race, scored){
 var odds = race.odds;
@@ -2370,9 +2407,14 @@ state.filterVenue = fb.getAttribute("data-venue");
 renderAll();
 return;
 }
+var bk = e.target.closest? e.target.closest("[data-back]"): null;
+if(bk){ location.hash = ""; return; }
 var go = e.target.closest? e.target.closest("[data-goto]"): null;
 if(go){
-var el = document.getElementById(go.getAttribute("data-goto"));
+if(go.closest && go.closest(".tabbar")) return;
+var gid = go.getAttribute("data-goto");
+if(gid.indexOf("race-")===0){ location.hash = gid; return; }
+var el = document.getElementById(gid);
 if(el) el.scrollIntoView({ behavior:"smooth", block:"start"});
 return;
 }
