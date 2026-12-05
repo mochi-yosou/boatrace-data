@@ -1956,7 +1956,7 @@ perms.forEach(function(pm){ pp += P3(combo[pm[0]],combo[pm[1]],combo[pm[2]]); })
 t3f.push({c:combo, p:pp});
 }
 t3f.sort(function(x,y){ return y.p-x.p; });
-t3f = t3f.slice(0,6).map(function(x){ return x.c; });
+t3f = t3f.slice(0,3).map(function(x){ return x.c; });
 function str(c){ return c.join("-"); }
 return { t3: t3.map(str), t3f: t3f.map(str), t2: t2.map(str), t2f: t2f.map(str) };
 }
@@ -2144,7 +2144,8 @@ var todays = all.filter(function(r){ return r.date === t; });
 function rate(hits, total){ return total? Math.round(hits/total*100): 0; }
 function cntType(list, key){ return list.filter(function(r){ return r.hits && r.hits[key]; }).length; }
 function paySum(list, key){ return list.reduce(function(s, r){ var hit = r.hits && r.hits[key]; return s + (hit && hit.payout? hit.payout: 0); }, 0); }
-function recRate(list, key){ return list.length? Math.round(paySum(list, key)/(list.length*600)*100): 0; }
+var BET_POINTS = { t2: 6, t2f: 6, t3: 6, t3f: 3 };
+function recRate(list, key){ return list.length? Math.round(paySum(list, key)/(list.length*(BET_POINTS[key]||6)*100)*100): 0; }
 var h = '<div class="hit-stats">本日：結果確定 <b>'+todays.length+'</b>レース<br />'
 + '2連単 <b>'+cntType(todays,"t2")+'</b>（'+rate(cntType(todays,"t2"), todays.length)+'%・回収率'+recRate(todays,"t2")+'%） ／ 2連複 <b>'+cntType(todays,"t2f")+'</b>（'+rate(cntType(todays,"t2f"), todays.length)+'%・回収率'+recRate(todays,"t2f")+'%） ／ 3連単 <b>'+cntType(todays,"t3")+'</b>（'+rate(cntType(todays,"t3"), todays.length)+'%・回収率'+recRate(todays,"t3")+'%） ／ 3連複 <b>'+cntType(todays,"t3f")+'</b>（'+rate(cntType(todays,"t3f"), todays.length)+'%・回収率'+recRate(todays,"t3f")+'%）<br />'
 + '通算：'+all.length+'レース ／ 2連単 '+rate(cntType(all,"t2"), all.length)+'%・回収率'+recRate(all,"t2")+'% ／ 2連複 '+rate(cntType(all,"t2f"), all.length)+'%・回収率'+recRate(all,"t2f")+'% ／ 3連単 '+rate(cntType(all,"t3"), all.length)+'%・回収率'+recRate(all,"t3")+'% ／ 3連複 '+rate(cntType(all,"t3f"), all.length)+'%・回収率'+recRate(all,"t3f")+'%</div>';
@@ -2390,9 +2391,9 @@ function kBlock(lbl, sub, list){
 return '<div class="kaime"><div class="k-lbl">'+lbl+'<span>'+sub+'</span></div><div class="k-list">'
 + list.map(function(k){ return '<span class="k-item">'+wakuComboStr(k)+'</span>'; }).join("") + '</div></div>';
 }
-h += '<h3 class="blk">的中判定の買い目<span class="sub">「本日の的中」はこの各6点で判定しています</span></h3>'
+h += '<h3 class="blk">的中判定の買い目<span class="sub">「的中結果」はこの買い目で判定しています（3連複のみ3点、他は6点）</span></h3>'
 + kBlock('3連単・本命6点', '◎→○▲△→○▲△', jsets.t3)
-+ kBlock('3連複・6点', '確率上位6点', jsets.t3f)
++ kBlock('3連複・3点', '確率上位3点', jsets.t3f)
 + kBlock('2連単・6点', '確率上位6点', jsets.t2)
 + kBlock('2連複・6点', '確率上位6点', jsets.t2f);
 }
