@@ -49,8 +49,8 @@ def main():
         if line.startswith("オッズ取得:"):
             cur.setdefault("odds", {})["at"] = line[len("オッズ取得:"):].strip()
             continue
-        if line.startswith("オッズ3連単:") or line.startswith("オッズ2連単:"):
-            key = "t3" if line.startswith("オッズ3連単:") else "t2"
+        if line.startswith("オッズ3連単:") or line.startswith("オッズ2連単:") or line.startswith("オッズ3連複:") or line.startswith("オッズ2連複:"):
+            key = {"オッズ3連単": "t3", "オッズ2連単": "t2", "オッズ3連複": "t3f", "オッズ2連複": "t2f"}[line.split(":", 1)[0].split("：", 1)[0]]
             body = line.split(":", 1)[1] if ":" in line else line.split("：", 1)[1]
             odds = {}
             for part in body.split(","):

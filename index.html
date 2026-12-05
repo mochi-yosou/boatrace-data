@@ -249,6 +249,8 @@ color:#eaf2fb; padding:10px 12px; margin-bottom:8px;
 .sr-title{ display:block; margin-top:4px; font-size:12px; color:#9fc0e4; }
 .v-lbl{ font-size:13px; font-weight:900; color:var(--ink); margin:12px 0 6px; }
 .vtbl{ width:100%; border-collapse:collapse; font-size:13px; }
+.vtbl-wrap{ max-height:430px; overflow-y:auto; border:1px solid var(--line2); border-radius:10px; }
+.vtbl-wrap .vtbl th{ position:sticky; top:0; background:var(--card2); z-index:1; }
 .vtbl th{ background:#152a44; color:#cfe0f2; padding:6px 8px; text-align:right; font-size:12px; }
 .vtbl th:first-child{ text-align:left; }
 .vtbl td{ padding:6px 8px; text-align:right; border-bottom:1px solid rgba(0,0,0,.07); font-variant-numeric:tabular-nums; }
@@ -455,10 +457,13 @@ table.cmp{ font-size:11px;}
 <h2 class="sec" id="openSec">いま買えるレース <span class="cnt" id="openCnt"></span></h2>
 <div id="openList"></div>
 
+<h2 class="sec" id="focusSec">絞り込み <span class="cnt">ガチガチ＝1号艇が堅い／穴＝荒れやすい</span></h2>
+<div id="focusList"></div>
+
 <h2 class="sec" id="liveSec">本日のレース予想 <span class="cnt">場タップで次レースのAI予想／▶はYouTubeライブ</span></h2>
 <div class="live-grid" id="liveGrid"></div>
 
-<h2 class="sec" id="hitSec">本日の的中</h2>
+<h2 class="sec" id="hitSec">的中結果</h2>
 <div id="hitList"><div class="empty">結果を読み込み中…</div></div>
 
 <h2 class="sec">締切済み <span class="cnt" id="closedCnt"></span></h2>
@@ -1632,6 +1637,7 @@ nextIn: 60, // 次回自動取得まで秒
 filterVenue: "all",
 expanded: {}, // raceId|waku -> true
 ktype: {}, // raceId -> 買い目タイプ honmei/balance/ana
+vtab: {}, // raceId -> バリュー表の券種 t3/t3f/t2/t2f
 openKey: "" // 締切前/済みの振り分けキー（変化検知用）
 };
 
@@ -2006,6 +2012,33 @@ return '<button type="button" class="soon-row" data-goto="'+raceAnchor(r)+'">'
 }).join("") + '</div>';
 }
 
+/* 絞り込み（ガチガチ／穴） */
+var focusEl = $("focusList");
+if(focusEl){
+if(!openF.length){ focusEl.innerHTML = ""; }
+else {
+var fItems = openF.map(function(r){
+var sc = computeRace(r, W);
+var one = null; sc.forEach(function(s){ if(s.racer.waku===1) one = s; });
+var mt = raceMeta(sc, r);
+return { r: r, p1: one? (one.prob||0): 0, are: mt.are };
+});
+function fRow(x){
+return '<button type="button" class="soon-row" data-goto="'+raceAnchor(x.r)+'">'
++ '<span class="soon-time cool"><span class="st-t">'+esc(x.r.deadlineLabel||"")+'</span><span class="st-r">締切</span></span>'
++ '<span class="soon-main"><span class="soon-vr">'+esc(x.r.venue)+' '+x.r.raceNo+'R'+(x.r.raceName? '<span class="sr-name">'+esc(x.r.raceName)+'</span>': '')+'</span>'
++ '<span class="soon-sub">1号艇1着率 '+x.p1.toFixed(0)+'% ・ 荒れ度 '+x.are+'</span></span>'
++ '<span class="soon-chev">›</span></button>';
+}
+var gachi = fItems.slice().sort(function(a,b){ return b.p1-a.p1; }).slice(0,5);
+var ana = fItems.slice().sort(function(a,b){ return a.p1-b.p1; }).slice(0,5);
+focusEl.innerHTML = '<div class="hit-sub">ガチガチ（1号艇1着率が高い順）</div><div class="soon-list">'
++ gachi.map(fRow).join("") + '</div>'
++ '<div class="hit-sub">穴（1号艇1着率が低い順）</div><div class="soon-list">'
++ ana.map(fRow).join("") + '</div>';
+}
+}
+
 /* 詳細はレース単体ビュー（applyRoute）で表示する */
 
 if(!closedF.length){
@@ -2146,7 +2179,6 @@ h += '<div class="hit-sub">最近の高配当</div>' + top.map(function(x, i){ r
 var days = [];
 hits.forEach(function(x){ if(days.indexOf(x.r.date)<0) days.push(x.r.date); });
 days.sort().reverse();
-days = days.slice(0, 7);
 days.forEach(function(ds){
 var rows = hits.filter(function(x){ return x.r.date === ds; });
 var dayAll = all.filter(function(r){ return r.date === ds; });
@@ -2226,12 +2258,18 @@ window.addEventListener("hashchange", applyRoute);
 
 function valueIndexHtml(race, scored){
 var odds = race.odds;
-if(!odds || (!odds.t3 && !odds.t2)) return "";
+if(!odds || (!odds.t3 && !odds.t2 && !odds.t3f && !odds.t2f)) return "";
 var p = {};
 scored.forEach(function(s){ p[s.racer.waku] = (s.prob||0)/100; });
 function p2(a,b){ var pa=p[a], pb=p[b]; if(!pa || !pb || pa>=1) return 0; return pa*pb/(1-pa); }
+function p2f(a,b){ return p2(a,b)+p2(b,a); }
 function p3(a,b,c){ var pa=p[a], pb=p[b], pc=p[c]; if(!pa || !pb || !pc || pa>=1 || pa+pb>=1) return 0; return pa*(pb/(1-pa))*(pc/(1-pa-pb)); }
-function rows(map, probFn, limit){
+function p3f(a,b,c){
+var perms = [[a,b,c],[a,c,b],[b,a,c],[b,c,a],[c,a,b],[c,b,a]], s = 0;
+perms.forEach(function(pm){ s += p3(pm[0],pm[1],pm[2]); });
+return s;
+}
+function rows(map, probFn){
 var arr = [];
 Object.keys(map||{}).forEach(function(k){
 var o = map[k]; if(!o || o<=0) return;
@@ -2240,20 +2278,28 @@ var pr = probFn.apply(null, parts);
 if(!pr || pr<=0) return;
 arr.push({k:k, prob:pr*100, odds:o, idx:pr*100*o});
 });
-arr.sort(function(x,y){ return y.idx-x.idx; });
-return arr.slice(0, limit);
+arr.sort(function(x,y){ return y.prob-x.prob; });
+return arr;
 }
-function vtable(title, arr){
-if(!arr.length) return "";
-var h = '<div class="v-lbl">'+title+'</div><table class="vtbl"><thead><tr><th>組</th><th>AI確率</th><th>オッズ</th><th>バリュー指数</th></tr></thead><tbody>';
+function vtable(arr){
+if(!arr.length) return '<div class="empty">この券種のオッズはまだ取得できていません。</div>';
+var h = '<div class="vtbl-wrap"><table class="vtbl"><thead><tr><th>組</th><th>AI確率</th><th>オッズ</th><th>バリュー指数</th></tr></thead><tbody>';
 arr.forEach(function(r){
 h += '<tr'+(r.idx>=100?' class="vhot"':'')+'><td class="vcombo">'+wakuComboStr(r.k)+'</td><td>'+r.prob.toFixed(2)+'%</td><td>'+r.odds.toFixed(1)+'</td><td class="vidx">'+r.idx.toFixed(0)+'pt'+(r.idx>=100?' <span class="vtag">旨味</span>':'')+'</td></tr>';
 });
-return h + '</tbody></table>';
+return h + '</tbody></table></div>';
 }
-var h = '<h3 class="blk">バリュー指数<span class="sub">AI確率×オッズ／100pt超が旨味の目安'+(odds.at? '／オッズ '+esc(odds.at)+' 時点': '')+'</span></h3>';
-h += vtable('2連単（指数順・上位15）', rows(odds.t2, p2, 15));
-h += vtable('3連単（指数順・上位20）', rows(odds.t3, p3, 20));
+var VTYPES = [ ["t3","3連単", odds.t3, p3], ["t3f","3連複", odds.t3f, p3f], ["t2","2連単", odds.t2, p2], ["t2f","2連複", odds.t2f, p2f] ];
+var avail = VTYPES.filter(function(tp){ return tp[2] && Object.keys(tp[2]).length; });
+if(!avail.length) return "";
+var vRid = raceId(race);
+var vt = state.vtab[vRid];
+if(!vt || !avail.some(function(tp){ return tp[0]===vt; })) vt = avail[0][0];
+var cur = avail.filter(function(tp){ return tp[0]===vt; })[0];
+var h = '<h3 class="blk">バリュー指数<span class="sub">AI確率×オッズ／100pt超が旨味の目安／全通り・確率順'+(odds.at? '／オッズ '+esc(odds.at)+' 時点': '')+'</span></h3>';
+h += '<div class="ktabs" role="tablist" aria-label="券種">'
++ avail.map(function(tp){ return '<button type="button" data-vtab="'+tp[0]+'" data-vrace="'+esc(vRid)+'" class="'+(vt===tp[0]?"on":"")+'">'+tp[1]+'</button>'; }).join("") + '</div>';
+h += vtable(rows(cur[2], cur[3]));
 return h;
 }
 
@@ -2651,6 +2697,14 @@ var ksy = window.scrollY;
 state.ktype[kb.getAttribute("data-krace")] = kb.getAttribute("data-ktype");
 renderAll();
 window.scrollTo(0, ksy);
+return;
+}
+var vb = e.target.closest? e.target.closest("[data-vtab]"): null;
+if(vb){
+var vsy = window.scrollY;
+state.vtab[vb.getAttribute("data-vrace")] = vb.getAttribute("data-vtab");
+renderAll();
+window.scrollTo(0, vsy);
 return;
 }
 var sh = e.target.closest? e.target.closest("[data-share]"): null;
