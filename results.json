@@ -5615,6 +5615,35 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "下関",
+   "raceNo": 9,
+   "deadline": "2026-12-05T21:25:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "浜本裕己",
+   "result": [
+    5,
+    1,
+    4
+   ],
+   "payout3t": 32870,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      1,
+      5
+     ],
+     "payout": 740,
+     "rank": 6
+    },
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
