@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T09:57:00+09:00",
+ "updatedAt": "2026-12-05T10:02:52+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -297,11 +297,11 @@
    "deadline": "2026-12-05T10:16:00+09:00",
    "deadlineLabel": "10:16",
    "distance": "H1800m",
-   "weather": null,
+   "weather": "気温11.0℃ 曇り 風速1m 水温16.0℃ 波高1cm（9:30現在）",
    "racers": [
     {
      "waku": 1,
-     "name": "鈴谷一平",
+     "name": "鈴谷 一平",
      "regNo": "4877",
      "class": "A1",
      "branch": "兵庫/兵庫",
@@ -333,11 +333,19 @@
       "1",
       "1"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.69,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.02,
+      "tilt": 0.0,
+      "shinnyu": 1
+     }
     },
     {
      "waku": 2,
-     "name": "雑賀勇貴",
+     "name": "雑賀 勇貴",
      "regNo": "4639",
      "class": "B1",
      "branch": "大阪/大阪",
@@ -368,11 +376,19 @@
       "3",
       "5"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.67,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.1,
+      "tilt": 0.0,
+      "shinnyu": 2
+     }
     },
     {
      "waku": 3,
-     "name": "和田操拓",
+     "name": "和田 操拓",
      "regNo": "4649",
      "class": "B1",
      "branch": "滋賀/京都",
@@ -403,11 +419,19 @@
       "5",
       "2"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.72,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.05,
+      "tilt": 0.0,
+      "shinnyu": 3
+     }
     },
     {
      "waku": 4,
-     "name": "佐々木英樹",
+     "name": "佐々木 英樹",
      "regNo": "3584",
      "class": "B1",
      "branch": "広島/広島",
@@ -438,11 +462,19 @@
       "6",
       "3"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.82,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.15,
+      "tilt": 0.0,
+      "shinnyu": 4
+     }
     },
     {
      "waku": 5,
-     "name": "佐藤世那",
+     "name": "佐藤 世那",
      "regNo": "5359",
      "class": "B1",
      "branch": "東京/宮城",
@@ -474,11 +506,19 @@
       "3",
       "3"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.67,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.2,
+      "tilt": 0.0,
+      "shinnyu": 5
+     }
     },
     {
      "waku": 6,
-     "name": "池田美優",
+     "name": "池田 美優",
      "regNo": "5442",
      "class": "B2",
      "branch": "広島/広島",
@@ -510,7 +550,15 @@
       "5",
       "5"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": 6.73,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": 0.16,
+      "tilt": 0.5,
+      "shinnyu": 6
+     }
     }
    ]
   },
