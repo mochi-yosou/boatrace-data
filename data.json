@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T15:00:40+09:00",
+ "updatedAt": "2026-12-06T15:00:50+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -273,7 +273,7 @@
     }
    ],
    "odds": {
-    "at": "14:59",
+    "at": "14:58",
     "t3": {
      "1-2-3": 26.1,
      "1-2-4": 30.9,
@@ -477,7 +477,7 @@
    "deadline": "2026-12-06T15:11:00+09:00",
    "deadlineLabel": "15:11",
    "distance": "H1800m",
-   "weather": "気温17.0℃ 雨 風速1m 水温17.0℃ 波高1cm",
+   "weather": "気温17.0℃ 晴 風速1m 水温17.0℃ 波高1cm",
    "racers": [
     {
      "waku": 1,
@@ -745,7 +745,7 @@
     }
    ],
    "odds": {
-    "at": "14:59",
+    "at": "14:58",
     "t3": {
      "1-2-3": 10.9,
      "1-2-4": 10.7,
@@ -1214,7 +1214,7 @@
     }
    ],
    "odds": {
-    "at": "14:59",
+    "at": "14:58",
     "t3": {
      "1-2-3": 9.6,
      "1-2-4": 8.0,
@@ -1663,7 +1663,7 @@
     }
    ],
    "odds": {
-    "at": "14:59",
+    "at": "14:58",
     "t3": {
      "1-2-3": 15.5,
      "1-2-4": 9.9,
@@ -2129,7 +2129,7 @@
     }
    ],
    "odds": {
-    "at": "14:59",
+    "at": "14:58",
     "t3": {
      "1-2-3": 27.2,
      "1-2-4": 18.9,
@@ -2608,7 +2608,7 @@
     }
    ],
    "odds": {
-    "at": "14:59",
+    "at": "14:58",
     "t3": {
      "1-2-3": 30.5,
      "1-2-4": 58.7,
@@ -3044,7 +3044,7 @@
     }
    ],
    "odds": {
-    "at": "14:59",
+    "at": "14:58",
     "t3": {
      "1-2-3": 15.8,
      "1-2-4": 23.5,
@@ -3248,7 +3248,7 @@
    "deadline": "2026-12-06T15:29:00+09:00",
    "deadlineLabel": "15:29",
    "distance": "H1800m",
-   "weather": "気温17.0℃ 曇り 風速4m 水温19.0℃ 波高5cm",
+   "weather": "気温17.0℃ 晴 風速4m 水温19.0℃ 波高5cm",
    "racers": [
     {
      "waku": 1,
@@ -4718,15 +4718,7 @@
       "2",
       "6"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 2,
@@ -4761,15 +4753,7 @@
       "4",
       "6"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 3,
@@ -4804,15 +4788,7 @@
       "3",
       "3"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 4,
@@ -4848,15 +4824,7 @@
       "2",
       "2"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 5,
@@ -4891,15 +4859,7 @@
       "3",
       "2"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 6,
@@ -4934,15 +4894,7 @@
       "1",
       "5"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     }
    ],
    "odds": {
@@ -5376,7 +5328,7 @@
    "deadline": "2026-12-06T15:42:00+09:00",
    "deadlineLabel": "15:42",
    "distance": "H1800m",
-   "weather": null,
+   "weather": "気温16.0℃ 雨 風速1m 水温17.0℃ 波高1cm",
    "racers": [
     {
      "waku": 1,
