@@ -10851,6 +10851,28 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-06",
+   "venue": "蒲郡",
+   "raceNo": 8,
+   "deadline": "2026-12-06T18:43:00+09:00",
+   "honmeiWaku": 4,
+   "honmeiName": "吉田裕平",
+   "result": [
+    1,
+    2,
+    3
+   ],
+   "payout3t": 1130,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
