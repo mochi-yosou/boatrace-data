@@ -5829,6 +5829,94 @@
      "rank": 1
     }
    }
+  },
+  {
+   "date": "2026-12-06",
+   "venue": "鳴門",
+   "raceNo": 2,
+   "deadline": "2026-12-06T09:01:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "野中一平",
+   "result": [
+    3,
+    1,
+    2
+   ],
+   "payout3t": 3830,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      3,
+      1
+     ],
+     "payout": 2770,
+     "rank": 6
+    },
+    "t2f": {
+     "combo": [
+      1,
+      3
+     ],
+     "payout": 620,
+     "rank": 3
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 190,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "venue": "唐津",
+   "raceNo": 1,
+   "deadline": "2026-12-06T09:05:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "金子賢志",
+   "result": [
+    1,
+    4,
+    6
+   ],
+   "payout3t": 970,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 250,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 230,
+     "rank": 1
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      4,
+      6
+     ],
+     "payout": 630,
+     "rank": 3
+    }
+   }
   }
  ]
 }
