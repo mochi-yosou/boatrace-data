@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T14:04:25+09:00",
+ "updatedAt": "2026-12-06T14:04:59+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -278,7 +278,7 @@
     }
    ],
    "odds": {
-    "at": "14:03",
+    "at": "14:02",
     "t3": {
      "1-2-3": 12.2,
      "1-2-4": 14.8,
@@ -726,7 +726,7 @@
     }
    ],
    "odds": {
-    "at": "14:03",
+    "at": "14:02",
     "t3": {
      "1-2-3": 14.3,
      "1-2-4": 33.6,
@@ -1191,7 +1191,7 @@
     }
    ],
    "odds": {
-    "at": "14:03",
+    "at": "14:02",
     "t3": {
      "1-2-3": 20.6,
      "1-2-4": 37.3,
@@ -1315,26 +1315,26 @@
      "6-5-4": 1334.0
     },
     "t3f": {
-     "1-2-3": 8.0,
-     "1-2-4": 20.1,
-     "1-2-5": 8.0,
-     "1-2-6": 80.6,
-     "1-3-4": 3.5,
-     "1-3-5": 3.8,
-     "1-3-6": 80.6,
-     "1-4-5": 6.4,
-     "1-4-6": 40.3,
-     "1-5-6": 80.6,
-     "2-3-4": 32.2,
-     "2-3-5": 17.9,
-     "2-3-6": 80.6,
-     "2-4-5": 20.1,
-     "2-4-6": 161.2,
-     "2-5-6": 161.2,
-     "3-4-5": 14.6,
-     "3-4-6": 40.3,
-     "3-5-6": 161.2,
-     "4-5-6": 53.7
+     "1-2-3": 6.6,
+     "1-2-4": 24.1,
+     "1-2-5": 8.7,
+     "1-2-6": 96.7,
+     "1-3-4": 3.6,
+     "1-3-5": 3.5,
+     "1-3-6": 64.5,
+     "1-4-5": 5.8,
+     "1-4-6": 48.3,
+     "1-5-6": 96.7,
+     "2-3-4": 38.7,
+     "2-3-5": 17.5,
+     "2-3-6": 96.7,
+     "2-4-5": 24.1,
+     "2-4-6": 193.5,
+     "2-5-6": 193.5,
+     "3-4-5": 17.5,
+     "3-4-6": 48.3,
+     "3-5-6": 193.5,
+     "4-5-6": 64.5
     },
     "t2": {
      "1-2": 11.1,
@@ -1679,7 +1679,7 @@
     }
    ],
    "odds": {
-    "at": "14:03",
+    "at": "14:02",
     "t3": {
      "1-2-3": 8.3,
      "1-2-4": 10.0,
@@ -1803,26 +1803,26 @@
      "6-5-4": 768.2
     },
     "t3f": {
-     "1-2-3": 4.4,
-     "1-2-4": 3.2,
-     "1-2-5": 17.6,
-     "1-2-6": 9.0,
-     "1-3-4": 7.6,
-     "1-3-5": 31.3,
-     "1-3-6": 15.6,
+     "1-2-3": 4.5,
+     "1-2-4": 2.8,
+     "1-2-5": 18.0,
+     "1-2-6": 8.7,
+     "1-3-4": 8.5,
+     "1-3-5": 34.2,
+     "1-3-6": 18.0,
      "1-4-5": 20.1,
-     "1-4-6": 17.6,
-     "1-5-6": 35.2,
-     "2-3-4": 13.4,
-     "2-3-5": 94.0,
-     "2-3-6": 70.5,
-     "2-4-5": 35.2,
-     "2-4-6": 20.1,
-     "2-5-6": 282.0,
-     "3-4-5": 17.6,
-     "3-4-6": 47.0,
-     "3-5-6": 282.0,
-     "4-5-6": 94.0
+     "1-4-6": 19.0,
+     "1-5-6": 42.7,
+     "2-3-4": 13.6,
+     "2-3-5": 114.0,
+     "2-3-6": 68.4,
+     "2-4-5": 34.2,
+     "2-4-6": 21.3,
+     "2-5-6": 342.0,
+     "3-4-5": 20.1,
+     "3-4-6": 48.8,
+     "3-5-6": 114.0,
+     "4-5-6": 68.4
     },
     "t2": {
      "1-2": 4.1,
@@ -2154,7 +2154,7 @@
     }
    ],
    "odds": {
-    "at": "14:03",
+    "at": "14:02",
     "t3": {
      "1-2-3": 10.1,
      "1-2-4": 15.3,
@@ -2630,7 +2630,7 @@
     }
    ],
    "odds": {
-    "at": "14:03",
+    "at": "14:02",
     "t3": {
      "1-2-3": 22.3,
      "1-2-4": 27.7,
@@ -3078,7 +3078,7 @@
     }
    ],
    "odds": {
-    "at": "14:03",
+    "at": "14:02",
     "t3": {
      "1-2-3": 18.5,
      "1-2-4": 22.3,
@@ -3563,7 +3563,7 @@
     }
    ],
    "odds": {
-    "at": "14:03",
+    "at": "14:02",
     "t3": {
      "1-2-3": 21.9,
      "1-2-4": 31.1,
@@ -4018,7 +4018,7 @@
     }
    ],
    "odds": {
-    "at": "14:03",
+    "at": "14:02",
     "t3": {
      "1-2-3": 34.4,
      "1-2-4": 54.0,
@@ -4725,15 +4725,7 @@
       "5",
       "5"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 2,
@@ -4768,15 +4760,7 @@
       "6",
       "4"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 3,
@@ -4812,15 +4796,7 @@
       "2",
       "3"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 4,
@@ -4856,15 +4832,7 @@
       "4",
       "5"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 5,
@@ -4900,15 +4868,7 @@
       "1",
       "4"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 6,
@@ -4943,15 +4903,7 @@
       "4",
       "4"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     }
    ],
    "odds": {
@@ -5156,10 +5108,10 @@
    "raceNo": 9,
    "raceName": "予選特賞",
    "title": "福岡Ｊ・アンクラス杯（3日目）",
-   "deadline": "2026-12-06T14:44:00+09:00",
-   "deadlineLabel": "14:44",
+   "deadline": "2026-12-06T14:46:00+09:00",
+   "deadlineLabel": "14:46",
    "distance": "H1800m",
-   "weather": null,
+   "weather": "気温20.0℃ 雨 風速1m 水温17.0℃ 波高2cm",
    "racers": [
     {
      "waku": 1,
@@ -5192,9 +5144,18 @@
       "3",
       "4",
       "2",
-      "5"
+      "5",
+      "4"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 2,
@@ -5226,9 +5187,18 @@
      "session": [
       "2",
       "6",
-      "3"
+      "3",
+      "2"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 3,
@@ -5260,9 +5230,18 @@
      "session": [
       "5",
       "4",
+      "3",
       "3"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": -0.5,
+      "shinnyu": null
+     }
     },
     {
      "waku": 4,
@@ -5294,9 +5273,18 @@
      "session": [
       "5",
       "3",
-      "5"
+      "5",
+      "3"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 5,
@@ -5330,7 +5318,15 @@
       "3",
       "5"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 6,
@@ -5362,9 +5358,18 @@
      "session": [
       "5",
       "1",
-      "4"
+      "4",
+      "2"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     }
    ]
   },
