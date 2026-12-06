@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T17:08:07+09:00",
+ "updatedAt": "2026-12-06T17:09:04+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -1874,15 +1874,7 @@
       "ren2": 38.71
      },
      "session": [],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 2,
@@ -1914,15 +1906,7 @@
      "session": [
       "2"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 3,
@@ -1952,15 +1936,7 @@
       "ren2": 47.3
      },
      "session": [],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 4,
@@ -1990,15 +1966,7 @@
       "ren2": 39.47
      },
      "session": [],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 5,
@@ -2028,15 +1996,7 @@
       "ren2": 41.94
      },
      "session": [],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 6,
@@ -2066,15 +2026,7 @@
       "ren2": 30.3
      },
      "session": [],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": null,
-      "shinnyu": null
-     }
+     "exhibition": null
     }
    ],
    "odds": {
