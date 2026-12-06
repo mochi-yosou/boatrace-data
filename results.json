@@ -10428,6 +10428,94 @@
      "rank": 1
     }
    }
+  },
+  {
+   "date": "2026-12-06",
+   "venue": "丸亀",
+   "raceNo": 5,
+   "deadline": "2026-12-06T17:01:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "真庭明志",
+   "result": [
+    2,
+    3,
+    5
+   ],
+   "payout3t": 4880,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      2,
+      3
+     ],
+     "payout": 1910,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      2,
+      3
+     ],
+     "payout": 930,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      2,
+      3,
+      5
+     ],
+     "payout": 4880,
+     "rank": 1
+    },
+    "t3f": {
+     "combo": [
+      2,
+      3,
+      5
+     ],
+     "payout": 1190,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "venue": "大村",
+   "raceNo": 5,
+   "deadline": "2026-12-06T17:10:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "笠置博之",
+   "result": [
+    1,
+    2,
+    6
+   ],
+   "payout3t": 2190,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 180,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 160,
+     "rank": 1
+    },
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
