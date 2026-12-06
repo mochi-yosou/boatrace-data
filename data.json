@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T17:47:40+09:00",
+ "updatedAt": "2026-12-06T17:48:49+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -40,8 +40,7 @@
       "ren2": 34.15
      },
      "session": [
-      "2",
-      "2"
+      "2 2"
      ],
      "exhibition": {
       "tenjiTime": 6.82,
@@ -81,8 +80,7 @@
       "ren2": 31.25
      },
      "session": [
-      "2",
-      "4"
+      "2 4"
      ],
      "exhibition": {
       "tenjiTime": 6.8,
@@ -162,8 +160,7 @@
       "ren2": 35.9
      },
      "session": [
-      "6",
-      "3"
+      "6 3"
      ],
      "exhibition": {
       "tenjiTime": 6.81,
@@ -203,8 +200,7 @@
       "ren2": 32.95
      },
      "session": [
-      "5",
-      "2"
+      "5 2"
      ],
      "exhibition": {
       "tenjiTime": 6.93,
@@ -244,8 +240,7 @@
       "ren2": 32.14
      },
      "session": [
-      "4",
-      "4"
+      "4 4"
      ],
      "exhibition": {
       "tenjiTime": 6.95,
