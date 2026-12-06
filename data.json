@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T13:56:24+09:00",
+ "updatedAt": "2026-12-06T13:56:49+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -290,7 +290,7 @@
     }
    ],
    "odds": {
-    "at": "13:55",
+    "at": "13:54",
     "t3": {
      "1-2-3": 13.3,
      "1-2-4": 20.9,
@@ -746,7 +746,7 @@
     }
    ],
    "odds": {
-    "at": "13:55",
+    "at": "13:54",
     "t3": {
      "1-2-3": 26.3,
      "1-2-4": 13.9,
@@ -1218,7 +1218,7 @@
     }
    ],
    "odds": {
-    "at": "13:55",
+    "at": "13:54",
     "t3": {
      "1-2-3": 12.2,
      "1-2-4": 21.5,
@@ -1666,7 +1666,7 @@
     }
    ],
    "odds": {
-    "at": "13:55",
+    "at": "13:54",
     "t3": {
      "1-2-3": 14.7,
      "1-2-4": 34.6,
@@ -2131,7 +2131,7 @@
     }
    ],
    "odds": {
-    "at": "13:55",
+    "at": "13:54",
     "t3": {
      "1-2-3": 19.5,
      "1-2-4": 39.9,
@@ -2619,7 +2619,7 @@
     }
    ],
    "odds": {
-    "at": "13:55",
+    "at": "13:54",
     "t3": {
      "1-2-3": 8.6,
      "1-2-4": 10.2,
@@ -3094,7 +3094,7 @@
     }
    ],
    "odds": {
-    "at": "13:55",
+    "at": "13:54",
     "t3": {
      "1-2-3": 10.4,
      "1-2-4": 15.4,
@@ -3570,7 +3570,7 @@
     }
    ],
    "odds": {
-    "at": "13:55",
+    "at": "13:54",
     "t3": {
      "1-2-3": 23.0,
      "1-2-4": 28.5,
@@ -4740,15 +4740,7 @@
       "5",
       "1"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.5,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 2,
@@ -4781,15 +4773,7 @@
       "5",
       "6"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.5,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 3,
@@ -4822,15 +4806,7 @@
       "3",
       "2"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 1.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 4,
@@ -4863,15 +4839,7 @@
       "1",
       "5"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 1.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 5,
@@ -4905,15 +4873,7 @@
       "6",
       "6"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 0.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     },
     {
      "waku": 6,
@@ -4946,15 +4906,7 @@
       "3",
       "Ｆ"
      ],
-     "exhibition": {
-      "tenjiTime": null,
-      "shukaiTime": null,
-      "mawariashiTime": null,
-      "chokusenTime": null,
-      "tenjiSt": null,
-      "tilt": 1.0,
-      "shinnyu": null
-     }
+     "exhibition": null
     }
    ],
    "odds": {
@@ -5629,7 +5581,7 @@
    "deadline": "2026-12-06T14:39:00+09:00",
    "deadlineLabel": "14:39",
    "distance": "H1800m",
-   "weather": null,
+   "weather": "気温17.0℃ 雨 風速2m 水温17.0℃ 波高2cm",
    "racers": [
     {
      "waku": 1,
@@ -5662,6 +5614,7 @@
       "4",
       "1",
       "6",
+      "5",
       "5"
      ],
      "exhibition": null
@@ -5732,7 +5685,8 @@
       "2",
       "6",
       "5",
-      "2"
+      "2",
+      "3"
      ],
      "exhibition": null
     },
@@ -5803,7 +5757,8 @@
       "4",
       "2",
       "4",
-      "1"
+      "1",
+      "4"
      ],
      "exhibition": null
     },
