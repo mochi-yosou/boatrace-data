@@ -6173,6 +6173,145 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-06",
+   "venue": "宮島",
+   "raceNo": 1,
+   "deadline": "2026-12-06T10:20:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "鶴田勇雄",
+   "result": [
+    1,
+    3,
+    4
+   ],
+   "payout3t": 650,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      3
+     ],
+     "payout": 220,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      3
+     ],
+     "payout": 220,
+     "rank": 1
+    },
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "venue": "唐津",
+   "raceNo": 4,
+   "deadline": "2026-12-06T10:23:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "原田秀弥",
+   "result": [
+    2,
+    1,
+    3
+   ],
+   "payout3t": 690,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      2,
+      1
+     ],
+     "payout": 390,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 270,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      2,
+      1,
+      3
+     ],
+     "payout": 690,
+     "rank": 5
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 390,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "venue": "鳴門",
+   "raceNo": 5,
+   "deadline": "2026-12-06T10:24:00+09:00",
+   "honmeiWaku": 4,
+   "honmeiName": "赤岩善生",
+   "result": [
+    3,
+    5,
+    4
+   ],
+   "payout3t": 4790,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "venue": "びわこ",
+   "raceNo": 1,
+   "deadline": "2026-12-06T10:28:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "湯淺紀香",
+   "result": [
+    1,
+    2,
+    3
+   ],
+   "payout3t": 1670,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 470,
+     "rank": 5
+    },
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
