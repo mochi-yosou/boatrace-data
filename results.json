@@ -10588,6 +10588,86 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-06",
+   "venue": "大村",
+   "raceNo": 6,
+   "deadline": "2026-12-06T17:37:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "平尾崇典",
+   "result": [
+    1,
+    2,
+    6
+   ],
+   "payout3t": 2620,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 340,
+     "rank": 6
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 160,
+     "rank": 2
+    },
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "venue": "蒲郡",
+   "raceNo": 6,
+   "deadline": "2026-12-06T17:46:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "小池修平",
+   "result": [
+    1,
+    2,
+    3
+   ],
+   "payout3t": 1160,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 310,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 140,
+     "rank": 1
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 570,
+     "rank": 3
+    }
+   }
   }
  ]
 }
