@@ -10770,6 +10770,87 @@
      "rank": 3
     }
    }
+  },
+  {
+   "date": "2026-12-06",
+   "venue": "丸亀",
+   "raceNo": 8,
+   "deadline": "2026-12-06T18:23:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "市川哲也",
+   "result": [
+    1,
+    2,
+    4
+   ],
+   "payout3t": 460,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 180,
+     "rank": 2
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 150,
+     "rank": 2
+    },
+    "t3": {
+     "combo": [
+      1,
+      2,
+      4
+     ],
+     "payout": 460,
+     "rank": 2
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      4
+     ],
+     "payout": 190,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "venue": "大村",
+   "raceNo": 8,
+   "deadline": "2026-12-06T18:33:00+09:00",
+   "honmeiWaku": 3,
+   "honmeiName": "有賀達也",
+   "result": [
+    2,
+    3,
+    5
+   ],
+   "payout3t": 8210,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      2,
+      3
+     ],
+     "payout": 690,
+     "rank": 3
+    },
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
