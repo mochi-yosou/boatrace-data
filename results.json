@@ -21038,6 +21038,94 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "蒲郡",
+   "raceNo": 11,
+   "deadline": "2026-12-08T20:16:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "上條暢嵩",
+   "result": [
+    1,
+    2,
+    3
+   ],
+   "payout3t": 720,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 370,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 360,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 720,
+     "rank": 1
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 270,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "下関",
+   "raceNo": 12,
+   "deadline": "2026-12-08T20:30:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "今泉友吾",
+   "result": [
+    1,
+    5,
+    3
+   ],
+   "payout3t": 2560,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      5
+     ],
+     "payout": 540,
+     "rank": 6
+    },
+    "t2f": {
+     "combo": [
+      1,
+      5
+     ],
+     "payout": 450,
+     "rank": 4
+    },
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
