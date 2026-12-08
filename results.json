@@ -20817,6 +20817,50 @@
      "rank": 2
     }
    }
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "下関",
+   "raceNo": 10,
+   "deadline": "2026-12-08T19:25:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "魚谷香織",
+   "result": [
+    1,
+    2,
+    4
+   ],
+   "payout3t": 590,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 290,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 150,
+     "rank": 1
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      4
+     ],
+     "payout": 340,
+     "rank": 3
+    }
+   }
   }
  ]
 }
