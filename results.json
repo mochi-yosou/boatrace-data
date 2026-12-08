@@ -20965,6 +20965,79 @@
      "rank": 2
     }
    }
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "下関",
+   "raceNo": 11,
+   "deadline": "2026-12-08T19:58:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "篠田優也",
+   "result": [
+    2,
+    5,
+    1
+   ],
+   "payout3t": 5880,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      2,
+      5
+     ],
+     "payout": 1690,
+     "rank": 4
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      5
+     ],
+     "payout": 310,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "丸亀",
+   "raceNo": 11,
+   "deadline": "2026-12-08T20:07:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "田口節子",
+   "result": [
+    1,
+    5,
+    4
+   ],
+   "payout3t": 4500,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      5
+     ],
+     "payout": 1130,
+     "rank": 6
+    },
+    "t2f": {
+     "combo": [
+      1,
+      5
+     ],
+     "payout": 1730,
+     "rank": 5
+    },
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
