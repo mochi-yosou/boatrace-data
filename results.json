@@ -20575,6 +20575,86 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "下関",
+   "raceNo": 8,
+   "deadline": "2026-12-08T18:23:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "藤原碧生",
+   "result": [
+    5,
+    1,
+    2
+   ],
+   "payout3t": 4540,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      5,
+      1
+     ],
+     "payout": 1440,
+     "rank": 4
+    },
+    "t2f": {
+     "combo": [
+      1,
+      5
+     ],
+     "payout": 720,
+     "rank": 2
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      5
+     ],
+     "payout": 290,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "丸亀",
+   "raceNo": 8,
+   "deadline": "2026-12-08T18:33:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "高倉和士",
+   "result": [
+    1,
+    4,
+    5
+   ],
+   "payout3t": 3770,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 370,
+     "rank": 4
+    },
+    "t2f": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 290,
+     "rank": 3
+    },
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
