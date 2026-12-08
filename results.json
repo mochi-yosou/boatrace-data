@@ -20096,6 +20096,80 @@
      "rank": 1
     }
    }
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "丸亀",
+   "raceNo": 4,
+   "deadline": "2026-12-08T16:43:00+09:00",
+   "honmeiWaku": 5,
+   "honmeiName": "古賀繁輝",
+   "result": [
+    1,
+    6,
+    5
+   ],
+   "payout3t": 3510,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      1,
+      6
+     ],
+     "payout": 1400,
+     "rank": 5
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      5,
+      6
+     ],
+     "payout": 380,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "蒲郡",
+   "raceNo": 4,
+   "deadline": "2026-12-08T16:52:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "椎名豊",
+   "result": [
+    1,
+    2,
+    4
+   ],
+   "payout3t": 990,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 220,
+     "rank": 4
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      4
+     ],
+     "payout": 310,
+     "rank": 2
+    }
+   }
   }
  ]
 }
