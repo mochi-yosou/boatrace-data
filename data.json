@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T16:53:45+09:00",
+ "updatedAt": "2026-12-08T16:55:03+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -242,7 +242,7 @@
     }
    ],
    "odds": {
-    "at": "16:52",
+    "at": "16:53",
     "t3": {
      "1-2-3": 4.2,
      "1-2-4": 6.6,
@@ -482,7 +482,7 @@
       "4"
      ],
      "exhibition": {
-      "tenjiTime": null,
+      "tenjiTime": 6.82,
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
@@ -526,7 +526,7 @@
       "3"
      ],
      "exhibition": {
-      "tenjiTime": null,
+      "tenjiTime": 6.82,
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
@@ -570,7 +570,7 @@
       "6"
      ],
      "exhibition": {
-      "tenjiTime": null,
+      "tenjiTime": 6.76,
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
@@ -614,7 +614,7 @@
       "5"
      ],
      "exhibition": {
-      "tenjiTime": null,
+      "tenjiTime": 6.79,
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
@@ -658,7 +658,7 @@
       "1"
      ],
      "exhibition": {
-      "tenjiTime": null,
+      "tenjiTime": 6.79,
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
@@ -703,7 +703,7 @@
       "1"
      ],
      "exhibition": {
-      "tenjiTime": null,
+      "tenjiTime": 6.77,
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
@@ -714,7 +714,7 @@
     }
    ],
    "odds": {
-    "at": "16:52",
+    "at": "16:53",
     "t3": {
      "1-2-3": 45.6,
      "1-2-4": 77.1,
@@ -1172,7 +1172,7 @@
     }
    ],
    "odds": {
-    "at": "16:52",
+    "at": "16:53",
     "t3": {
      "1-2-3": 12.7,
      "1-2-4": 27.7,
