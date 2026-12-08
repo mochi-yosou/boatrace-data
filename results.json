@@ -20384,6 +20384,28 @@
      "rank": 1
     }
    }
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "蒲郡",
+   "raceNo": 6,
+   "deadline": "2026-12-08T17:46:00+09:00",
+   "honmeiWaku": 6,
+   "honmeiName": "毒島誠",
+   "result": [
+    5,
+    1,
+    4
+   ],
+   "payout3t": 42080,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
