@@ -24661,6 +24661,80 @@
      "rank": 1
     }
    }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "蒲郡",
+   "raceNo": 3,
+   "deadline": "2026-12-09T16:20:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "丸野一樹",
+   "result": [
+    5,
+    2,
+    6
+   ],
+   "payout3t": 19340,
+   "hitHonmei": false,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      5,
+      2
+     ],
+     "payout": 3870,
+     "rank": 4
+    },
+    "t2f": {
+     "combo": [
+      2,
+      5
+     ],
+     "payout": 1430,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      5,
+      2,
+      6
+     ],
+     "payout": 19340,
+     "rank": 5
+    },
+    "t3f": {
+     "combo": [
+      2,
+      5,
+      6
+     ],
+     "payout": 3490,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "福岡",
+   "raceNo": 12,
+   "deadline": "2026-12-09T16:30:00+09:00",
+   "honmeiWaku": 6,
+   "honmeiName": "佐々木康幸",
+   "result": [
+    2,
+    4,
+    1
+   ],
+   "payout3t": 10530,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
