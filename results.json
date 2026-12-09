@@ -21230,6 +21230,28 @@
      "rank": 2
     }
    }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "三国",
+   "raceNo": 1,
+   "deadline": "2026-12-09T08:47:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "高憧四季",
+   "result": [
+    6,
+    5,
+    1
+   ],
+   "payout3t": 38470,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
