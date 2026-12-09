@@ -25365,6 +25365,35 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "下関",
+   "raceNo": 10,
+   "deadline": "2026-12-09T19:25:00+09:00",
+   "honmeiWaku": 3,
+   "honmeiName": "吉田光",
+   "result": [
+    2,
+    1,
+    5
+   ],
+   "payout3t": 6460,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 240,
+     "rank": 6
+    },
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
