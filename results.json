@@ -24809,6 +24809,154 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "下関",
+   "raceNo": 4,
+   "deadline": "2026-12-09T16:35:00+09:00",
+   "honmeiWaku": 3,
+   "honmeiName": "今泉友吾",
+   "result": [
+    3,
+    5,
+    6
+   ],
+   "payout3t": 2120,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      3,
+      5
+     ],
+     "payout": 550,
+     "rank": 2
+    },
+    "t2f": {
+     "combo": [
+      3,
+      5
+     ],
+     "payout": 570,
+     "rank": 2
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      3,
+      5,
+      6
+     ],
+     "payout": 1770,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "下関",
+   "raceNo": 5,
+   "deadline": "2026-12-09T17:01:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "田代達也",
+   "result": [
+    2,
+    1,
+    5
+   ],
+   "payout3t": 2160,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      2,
+      1
+     ],
+     "payout": 810,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 470,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      2,
+      1,
+      5
+     ],
+     "payout": 2160,
+     "rank": 1
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      5
+     ],
+     "payout": 450,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "丸亀",
+   "raceNo": 5,
+   "deadline": "2026-12-09T17:10:00+09:00",
+   "honmeiWaku": 4,
+   "honmeiName": "田口節子",
+   "result": [
+    1,
+    4,
+    2
+   ],
+   "payout3t": 700,
+   "hitHonmei": false,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 380,
+     "rank": 3
+    },
+    "t2f": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 320,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      1,
+      4,
+      2
+     ],
+     "payout": 700,
+     "rank": 6
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      4
+     ],
+     "payout": 340,
+     "rank": 2
+    }
+   }
   }
  ]
 }
