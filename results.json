@@ -22217,6 +22217,132 @@
      "rank": 1
     }
    }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "常滑",
+   "raceNo": 4,
+   "deadline": "2026-12-09T11:42:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "富澤祐作",
+   "result": [
+    1,
+    4,
+    2
+   ],
+   "payout3t": 680,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 530,
+     "rank": 2
+    },
+    "t2f": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 310,
+     "rank": 2
+    },
+    "t3": {
+     "combo": [
+      1,
+      4,
+      2
+     ],
+     "payout": 680,
+     "rank": 2
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      4
+     ],
+     "payout": 150,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "福岡",
+   "raceNo": 3,
+   "deadline": "2026-12-09T11:45:00+09:00",
+   "honmeiWaku": 3,
+   "honmeiName": "山口裕二",
+   "result": [
+    2,
+    1,
+    6
+   ],
+   "payout3t": 2070,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "鳴門",
+   "raceNo": 8,
+   "deadline": "2026-12-09T11:48:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "横川聖志",
+   "result": [
+    1,
+    2,
+    3
+   ],
+   "payout3t": 630,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 300,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 160,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 630,
+     "rank": 3
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 310,
+     "rank": 2
+    }
+   }
   }
  ]
 }
