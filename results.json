@@ -21233,6 +21233,58 @@
   },
   {
    "date": "2026-12-09",
+   "venue": "鳴門",
+   "raceNo": 1,
+   "deadline": "2026-12-09T08:35:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "山ノ内雅人",
+   "result": [
+    1,
+    5,
+    4
+   ],
+   "payout3t": 1630,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      5
+     ],
+     "payout": 510,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      5
+     ],
+     "payout": 320,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      1,
+      5,
+      4
+     ],
+     "payout": 1630,
+     "rank": 3
+    },
+    "t3f": {
+     "combo": [
+      1,
+      4,
+      5
+     ],
+     "payout": 640,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "date": "2026-12-09",
    "venue": "三国",
    "raceNo": 1,
    "deadline": "2026-12-09T08:47:00+09:00",
@@ -21355,6 +21407,42 @@
      "payout": 360,
      "rank": 1
     }
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "鳴門",
+   "raceNo": 3,
+   "deadline": "2026-12-09T09:27:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "中田友也",
+   "result": [
+    1,
+    2,
+    5
+   ],
+   "payout3t": 3540,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 680,
+     "rank": 5
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 350,
+     "rank": 3
+    },
+    "t3": null,
+    "t3f": null
    }
   }
  ]
