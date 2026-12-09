@@ -25314,6 +25314,57 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "下関",
+   "raceNo": 9,
+   "deadline": "2026-12-09T18:54:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "長野壮志郎",
+   "result": [
+    1,
+    4,
+    2
+   ],
+   "payout3t": 2240,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 340,
+     "rank": 4
+    },
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "丸亀",
+   "raceNo": 9,
+   "deadline": "2026-12-09T19:04:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "堀之内紀代子",
+   "result": [
+    5,
+    3,
+    2
+   ],
+   "payout3t": 36120,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
