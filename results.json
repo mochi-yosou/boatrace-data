@@ -23826,6 +23826,94 @@
      "rank": 1
     }
    }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "多摩川",
+   "raceNo": 10,
+   "deadline": "2026-12-09T14:45:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "尾嶋一広",
+   "result": [
+    1,
+    2,
+    3
+   ],
+   "payout3t": 320,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 160,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 180,
+     "rank": 1
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 200,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "戸田",
+   "raceNo": 10,
+   "deadline": "2026-12-09T14:52:00+09:00",
+   "honmeiWaku": 5,
+   "honmeiName": "齊藤廉",
+   "result": [
+    2,
+    4,
+    5
+   ],
+   "payout3t": 4400,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      2,
+      4
+     ],
+     "payout": 1420,
+     "rank": 6
+    },
+    "t2f": {
+     "combo": [
+      2,
+      4
+     ],
+     "payout": 880,
+     "rank": 3
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      2,
+      4,
+      5
+     ],
+     "payout": 1370,
+     "rank": 1
+    }
+   }
   }
  ]
 }
