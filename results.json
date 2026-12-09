@@ -21444,6 +21444,94 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "三国",
+   "raceNo": 3,
+   "deadline": "2026-12-09T09:39:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "吉川貴仁",
+   "result": [
+    1,
+    2,
+    4
+   ],
+   "payout3t": 2110,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 460,
+     "rank": 4
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 420,
+     "rank": 4
+    },
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "鳴門",
+   "raceNo": 4,
+   "deadline": "2026-12-09T09:53:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "深井利寿",
+   "result": [
+    1,
+    2,
+    3
+   ],
+   "payout3t": 680,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 350,
+     "rank": 2
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 340,
+     "rank": 2
+    },
+    "t3": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 680,
+     "rank": 2
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 260,
+     "rank": 1
+    }
+   }
   }
  ]
 }
