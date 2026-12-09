@@ -25643,6 +25643,80 @@
      "rank": 3
     }
    }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "蒲郡",
+   "raceNo": 11,
+   "deadline": "2026-12-09T20:16:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "吉田拡郎",
+   "result": [
+    1,
+    5,
+    2
+   ],
+   "payout3t": 980,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      5
+     ],
+     "payout": 440,
+     "rank": 2
+    },
+    "t2f": {
+     "combo": [
+      1,
+      5
+     ],
+     "payout": 330,
+     "rank": 2
+    },
+    "t3": {
+     "combo": [
+      1,
+      5,
+      2
+     ],
+     "payout": 980,
+     "rank": 2
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      5
+     ],
+     "payout": 320,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "蒲郡",
+   "raceNo": 12,
+   "deadline": "2026-12-09T20:45:00+09:00",
+   "honmeiWaku": 4,
+   "honmeiName": "菅章哉",
+   "result": [
+    1,
+    2,
+    5
+   ],
+   "payout3t": 2770,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
