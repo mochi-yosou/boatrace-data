@@ -25717,6 +25717,35 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "丸亀",
+   "raceNo": 12,
+   "deadline": "2026-12-09T20:38:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "大須賀友",
+   "result": [
+    3,
+    2,
+    5
+   ],
+   "payout3t": 15370,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      2,
+      3
+     ],
+     "payout": 930,
+     "rank": 5
+    },
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
