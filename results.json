@@ -21532,6 +21532,28 @@
      "rank": 1
     }
    }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "三国",
+   "raceNo": 4,
+   "deadline": "2026-12-09T10:05:00+09:00",
+   "honmeiWaku": 4,
+   "honmeiName": "小林孝彰",
+   "result": [
+    1,
+    3,
+    6
+   ],
+   "payout3t": 9590,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
