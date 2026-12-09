@@ -24957,6 +24957,50 @@
      "rank": 2
     }
    }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "蒲郡",
+   "raceNo": 5,
+   "deadline": "2026-12-09T17:19:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "豊田健士郎",
+   "result": [
+    4,
+    3,
+    6
+   ],
+   "payout3t": 70730,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "下関",
+   "raceNo": 6,
+   "deadline": "2026-12-09T17:28:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "渡邉英児",
+   "result": [
+    4,
+    1,
+    3
+   ],
+   "payout3t": 23570,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
