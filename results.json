@@ -30625,6 +30625,57 @@
      "rank": 3
     }
    }
+  },
+  {
+   "date": "2026-12-10",
+   "venue": "蒲郡",
+   "raceNo": 8,
+   "deadline": "2026-12-10T18:43:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "土屋智則",
+   "result": [
+    1,
+    2,
+    4
+   ],
+   "payout3t": 1170,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 240,
+     "rank": 4
+    },
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "venue": "若松",
+   "raceNo": 9,
+   "deadline": "2026-12-10T18:54:00+09:00",
+   "honmeiWaku": 6,
+   "honmeiName": "武富智亮",
+   "result": [
+    1,
+    5,
+    4
+   ],
+   "payout3t": 14130,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
