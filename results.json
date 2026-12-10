@@ -26316,6 +26316,204 @@
      "rank": 2
     }
    }
+  },
+  {
+   "date": "2026-12-10",
+   "venue": "尼崎",
+   "raceNo": 1,
+   "deadline": "2026-12-10T10:35:00+09:00",
+   "honmeiWaku": 3,
+   "honmeiName": "大山千広",
+   "result": [
+    3,
+    1,
+    2
+   ],
+   "payout3t": 760,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      3,
+      1
+     ],
+     "payout": 410,
+     "rank": 3
+    },
+    "t2f": {
+     "combo": [
+      1,
+      3
+     ],
+     "payout": 200,
+     "rank": 2
+    },
+    "t3": {
+     "combo": [
+      3,
+      1,
+      2
+     ],
+     "payout": 760,
+     "rank": 2
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 200,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "venue": "三国",
+   "raceNo": 5,
+   "deadline": "2026-12-10T10:38:00+09:00",
+   "honmeiWaku": 6,
+   "honmeiName": "黒井達矢",
+   "result": [
+    1,
+    4,
+    5
+   ],
+   "payout3t": 1530,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 370,
+     "rank": 6
+    },
+    "t2f": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 290,
+     "rank": 3
+    },
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "venue": "児島",
+   "raceNo": 1,
+   "deadline": "2026-12-10T10:43:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "小林文彦",
+   "result": [
+    4,
+    6,
+    3
+   ],
+   "payout3t": 59370,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      4,
+      6
+     ],
+     "payout": 3820,
+     "rank": 6
+    },
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "venue": "戸田",
+   "raceNo": 1,
+   "deadline": "2026-12-10T10:45:00+09:00",
+   "honmeiWaku": 6,
+   "honmeiName": "齊藤廉",
+   "result": [
+    1,
+    2,
+    6
+   ],
+   "payout3t": 520,
+   "hitHonmei": false,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 310,
+     "rank": 5
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 230,
+     "rank": 3
+    },
+    "t3": {
+     "combo": [
+      1,
+      2,
+      6
+     ],
+     "payout": 520,
+     "rank": 4
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      6
+     ],
+     "payout": 270,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "venue": "唐津",
+   "raceNo": 6,
+   "deadline": "2026-12-10T10:50:00+09:00",
+   "honmeiWaku": 3,
+   "honmeiName": "森野正弘",
+   "result": [
+    1,
+    3,
+    5
+   ],
+   "payout3t": 1990,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      1,
+      3
+     ],
+     "payout": 320,
+     "rank": 3
+    },
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
