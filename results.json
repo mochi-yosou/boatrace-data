@@ -30889,6 +30889,88 @@
      "rank": 1
     }
    }
+  },
+  {
+   "date": "2026-12-10",
+   "venue": "若松",
+   "raceNo": 11,
+   "deadline": "2026-12-10T19:58:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "鈴木博",
+   "result": [
+    2,
+    4,
+    1
+   ],
+   "payout3t": 20550,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      4
+     ],
+     "payout": 330,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "venue": "下関",
+   "raceNo": 11,
+   "deadline": "2026-12-10T20:07:00+09:00",
+   "honmeiWaku": 6,
+   "honmeiName": "山田佑樹",
+   "result": [
+    1,
+    6,
+    3
+   ],
+   "payout3t": 4880,
+   "hitHonmei": false,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      6
+     ],
+     "payout": 1520,
+     "rank": 2
+    },
+    "t2f": {
+     "combo": [
+      1,
+      6
+     ],
+     "payout": 1470,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      1,
+      6,
+      3
+     ],
+     "payout": 4880,
+     "rank": 6
+    },
+    "t3f": {
+     "combo": [
+      1,
+      3,
+      6
+     ],
+     "payout": 1190,
+     "rank": 2
+    }
+   }
   }
  ]
 }
