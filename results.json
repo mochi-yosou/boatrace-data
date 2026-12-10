@@ -30676,6 +30676,35 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-10",
+   "venue": "下関",
+   "raceNo": 9,
+   "deadline": "2026-12-10T19:04:00+09:00",
+   "honmeiWaku": 3,
+   "honmeiName": "和田拓也",
+   "result": [
+    1,
+    4,
+    5
+   ],
+   "payout3t": 3710,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 860,
+     "rank": 6
+    },
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
