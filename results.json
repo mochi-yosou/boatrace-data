@@ -36748,6 +36748,58 @@
   },
   {
    "date": "2026-12-11",
+   "venue": "下関",
+   "raceNo": 12,
+   "deadline": "2026-12-11T20:38:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "土屋千明",
+   "result": [
+    1,
+    2,
+    5
+   ],
+   "payout3t": 260,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 160,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 130,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      1,
+      2,
+      5
+     ],
+     "payout": 260,
+     "rank": 4
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      5
+     ],
+     "payout": 180,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
    "venue": "蒲郡",
    "raceNo": 12,
    "deadline": "2026-12-11T20:45:00+09:00",
