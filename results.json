@@ -36375,6 +36375,35 @@
   },
   {
    "date": "2026-12-11",
+   "venue": "若松",
+   "raceNo": 9,
+   "deadline": "2026-12-11T18:54:00+09:00",
+   "honmeiWaku": 5,
+   "honmeiName": "中澤和志",
+   "result": [
+    1,
+    2,
+    3
+   ],
+   "payout3t": 2310,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 560,
+     "rank": 5
+    },
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-11",
    "venue": "下関",
    "raceNo": 9,
    "deadline": "2026-12-11T19:04:00+09:00",
@@ -36423,6 +36452,28 @@
      "payout": 230,
      "rank": 1
     }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "若松",
+   "raceNo": 10,
+   "deadline": "2026-12-11T19:25:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "河野真也",
+   "result": [
+    1,
+    4,
+    2
+   ],
+   "payout3t": 2520,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
    }
   }
  ]
