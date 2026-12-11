@@ -31125,6 +31125,50 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "芦屋",
+   "raceNo": 2,
+   "deadline": "2026-12-11T09:09:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "岡瀬正人",
+   "result": [
+    1,
+    4,
+    5
+   ],
+   "payout3t": 1790,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 400,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 240,
+     "rank": 1
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      4,
+      5
+     ],
+     "payout": 800,
+     "rank": 3
+    }
+   }
   }
  ]
 }
