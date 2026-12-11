@@ -34659,6 +34659,102 @@
   },
   {
    "date": "2026-12-11",
+   "venue": "宮島",
+   "raceNo": 10,
+   "deadline": "2026-12-11T14:34:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "古結宏",
+   "result": [
+    1,
+    2,
+    3
+   ],
+   "payout3t": 550,
+   "hitHonmei": false,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 250,
+     "rank": 2
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 110,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 550,
+     "rank": 3
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 290,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "尼崎",
+   "raceNo": 9,
+   "deadline": "2026-12-11T14:36:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "寺田千恵",
+   "result": [
+    2,
+    1,
+    5
+   ],
+   "payout3t": 670,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      2,
+      1
+     ],
+     "payout": 390,
+     "rank": 4
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 200,
+     "rank": 3
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      5
+     ],
+     "payout": 170,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
    "venue": "児島",
    "raceNo": 9,
    "deadline": "2026-12-11T14:44:00+09:00",
@@ -34799,6 +34895,80 @@
       6
      ],
      "payout": 250,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "宮島",
+   "raceNo": 11,
+   "deadline": "2026-12-11T15:03:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "山下大輝",
+   "result": [
+    3,
+    2,
+    4
+   ],
+   "payout3t": 60470,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "尼崎",
+   "raceNo": 10,
+   "deadline": "2026-12-11T15:06:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "武井莉里佳",
+   "result": [
+    1,
+    4,
+    6
+   ],
+   "payout3t": 520,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 250,
+     "rank": 3
+    },
+    "t2f": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 240,
+     "rank": 2
+    },
+    "t3": {
+     "combo": [
+      1,
+      4,
+      6
+     ],
+     "payout": 520,
+     "rank": 3
+    },
+    "t3f": {
+     "combo": [
+      1,
+      4,
+      6
+     ],
+     "payout": 180,
      "rank": 1
     }
    }
