@@ -35871,6 +35871,36 @@
   },
   {
    "date": "2026-12-11",
+   "venue": "若松",
+   "raceNo": 4,
+   "deadline": "2026-12-11T16:35:00+09:00",
+   "honmeiWaku": 2,
+   "honmeiName": "林祐介",
+   "result": [
+    3,
+    1,
+    2
+   ],
+   "payout3t": 1730,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 220,
+     "rank": 2
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
    "venue": "下関",
    "raceNo": 4,
    "deadline": "2026-12-11T16:43:00+09:00",
@@ -35916,6 +35946,64 @@
      "payout": 310,
      "rank": 6
     },
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "若松",
+   "raceNo": 5,
+   "deadline": "2026-12-11T17:01:00+09:00",
+   "honmeiWaku": 4,
+   "honmeiName": "後藤翔之",
+   "result": [
+    1,
+    4,
+    3
+   ],
+   "payout3t": 2360,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 490,
+     "rank": 5
+    },
+    "t2f": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 320,
+     "rank": 2
+    },
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "下関",
+   "raceNo": 5,
+   "deadline": "2026-12-11T17:10:00+09:00",
+   "honmeiWaku": 3,
+   "honmeiName": "吉田一心",
+   "result": [
+    4,
+    1,
+    6
+   ],
+   "payout3t": 45900,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": null,
     "t3": null,
     "t3f": null
    }
