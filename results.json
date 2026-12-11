@@ -32191,6 +32191,35 @@
   },
   {
    "date": "2026-12-11",
+   "venue": "びわこ",
+   "raceNo": 3,
+   "deadline": "2026-12-11T11:16:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "山下夏鈴",
+   "result": [
+    4,
+    5,
+    3
+   ],
+   "payout3t": 4150,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      4,
+      5
+     ],
+     "payout": 820,
+     "rank": 5
+    },
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-11",
    "venue": "唐津",
    "raceNo": 7,
    "deadline": "2026-12-11T11:18:00+09:00",
