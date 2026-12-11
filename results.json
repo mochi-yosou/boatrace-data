@@ -31632,6 +31632,160 @@
      "rank": 1
     }
    }
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "児島",
+   "raceNo": 1,
+   "deadline": "2026-12-11T10:43:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "樋口亮",
+   "result": [
+    1,
+    4,
+    6
+   ],
+   "payout3t": 690,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 350,
+     "rank": 3
+    },
+    "t2f": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 230,
+     "rank": 3
+    },
+    "t3": null,
+    "t3f": {
+     "combo": [
+      1,
+      4,
+      6
+     ],
+     "payout": 380,
+     "rank": 3
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "戸田",
+   "raceNo": 1,
+   "deadline": "2026-12-11T10:45:00+09:00",
+   "honmeiWaku": 5,
+   "honmeiName": "村松将平",
+   "result": [
+    5,
+    3,
+    6
+   ],
+   "payout3t": 20100,
+   "hitHonmei": true,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      3,
+      5
+     ],
+     "payout": 4660,
+     "rank": 4
+    },
+    "t3": null,
+    "t3f": null
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "びわこ",
+   "raceNo": 2,
+   "deadline": "2026-12-11T10:49:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "中村真",
+   "result": [
+    1,
+    5,
+    2
+   ],
+   "payout3t": 1520,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      5
+     ],
+     "payout": 460,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      5
+     ],
+     "payout": 790,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      1,
+      5,
+      2
+     ],
+     "payout": 1520,
+     "rank": 1
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      5
+     ],
+     "payout": 280,
+     "rank": 1
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "唐津",
+   "raceNo": 6,
+   "deadline": "2026-12-11T10:51:00+09:00",
+   "honmeiWaku": 4,
+   "honmeiName": "森野正弘",
+   "result": [
+    1,
+    4,
+    3
+   ],
+   "payout3t": 2720,
+   "hitHonmei": false,
+   "hit3t": false,
+   "hits": {
+    "t2": null,
+    "t2f": {
+     "combo": [
+      1,
+      4
+     ],
+     "payout": 330,
+     "rank": 4
+    },
+    "t3": null,
+    "t3f": null
+   }
   }
  ]
 }
