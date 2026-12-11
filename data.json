@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T08:43:41+09:00",
+ "updatedAt": "2026-12-12T08:44:53+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -266,7 +266,7 @@
     }
    ],
    "odds": {
-    "at": "08:42",
+    "at": "08:43",
     "t3": {
      "1-2-3": 13.3,
      "1-2-4": 20.5,
@@ -726,7 +726,7 @@
     }
    ],
    "odds": {
-    "at": "08:42",
+    "at": "08:43",
     "t3": {
      "1-2-3": 8.5,
      "1-2-4": 10.8,
@@ -1162,7 +1162,7 @@
     }
    ],
    "odds": {
-    "at": "08:42",
+    "at": "08:43",
     "t3": {
      "1-2-3": 9.2,
      "1-2-4": 27.3,
@@ -9402,6 +9402,224 @@
       "ren2": 33.33
      },
      "session": [],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "芦屋",
+   "raceNo": 12,
+   "raceName": "予選特選",
+   "title": "ＢＴＳ日向開設１６周年記念（3日目）",
+   "deadline": "2026-12-12T14:26:00+09:00",
+   "deadlineLabel": "14:26",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "松田大志郎",
+     "regNo": "4544",
+     "class": "A1",
+     "branch": "福岡/福岡",
+     "age": 39,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 6.98,
+      "ren2": 47.57
+     },
+     "touchi": {
+      "win": 7.64,
+      "ren2": 59.09
+     },
+     "motor": {
+      "no": 54,
+      "ren2": 25.0
+     },
+     "boat": {
+      "no": 135,
+      "ren2": 35.29
+     },
+     "session": [
+      "2",
+      "1",
+      "4",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "大澤誠也",
+     "regNo": "5074",
+     "class": "B1",
+     "branch": "愛知/愛知",
+     "age": 31,
+     "weightKg": 54,
+     "f": 1,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 4.37,
+      "ren2": 23.46
+     },
+     "touchi": {
+      "win": 3.92,
+      "ren2": 25.0
+     },
+     "motor": {
+      "no": 38,
+      "ren2": 35.9
+     },
+     "boat": {
+      "no": 125,
+      "ren2": 29.79
+     },
+     "session": [
+      "3",
+      "2",
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "大場敏",
+     "regNo": "3489",
+     "class": "A2",
+     "branch": "静岡/静岡",
+     "age": 59,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.88,
+      "ren2": 38.94
+     },
+     "touchi": {
+      "win": 4.9,
+      "ren2": 20.0
+     },
+     "motor": {
+      "no": 10,
+      "ren2": 44.59
+     },
+     "boat": {
+      "no": 151,
+      "ren2": 31.82
+     },
+     "session": [
+      "1",
+      "4",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "野長瀬正孝",
+     "regNo": "3327",
+     "class": "A2",
+     "branch": "静岡/静岡",
+     "age": 59,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.57,
+      "ren2": 30.0
+     },
+     "touchi": {
+      "win": 6.03,
+      "ren2": 36.36
+     },
+     "motor": {
+      "no": 19,
+      "ren2": 31.54
+     },
+     "boat": {
+      "no": 158,
+      "ren2": 30.61
+     },
+     "session": [
+      "2",
+      "3",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "寺本重宣",
+     "regNo": "4086",
+     "class": "A2",
+     "branch": "東京/神奈川",
+     "age": 46,
+     "weightKg": 50,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 6.57,
+      "ren2": 45.92
+     },
+     "touchi": {
+      "win": 4.44,
+      "ren2": 22.22
+     },
+     "motor": {
+      "no": 3,
+      "ren2": 42.95
+     },
+     "boat": {
+      "no": 170,
+      "ren2": 36.88
+     },
+     "session": [
+      "2",
+      "2",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "吉田凌太朗",
+     "regNo": "4903",
+     "class": "A1",
+     "branch": "愛知/愛知",
+     "age": 33,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 6.53,
+      "ren2": 46.74
+     },
+     "touchi": {
+      "win": 7.43,
+      "ren2": 71.43
+     },
+     "motor": {
+      "no": 49,
+      "ren2": 30.82
+     },
+     "boat": {
+      "no": 166,
+      "ren2": 38.85
+     },
+     "session": [
+      "2",
+      "5",
+      "1",
+      "2"
+     ],
      "exhibition": null
     }
    ]
