@@ -36693,6 +36693,58 @@
     "t3": null,
     "t3f": null
    }
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "若松",
+   "raceNo": 12,
+   "deadline": "2026-12-11T20:30:00+09:00",
+   "honmeiWaku": 1,
+   "honmeiName": "米丸乃絵",
+   "result": [
+    1,
+    2,
+    3
+   ],
+   "payout3t": 450,
+   "hitHonmei": true,
+   "hit3t": true,
+   "hits": {
+    "t2": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 370,
+     "rank": 1
+    },
+    "t2f": {
+     "combo": [
+      1,
+      2
+     ],
+     "payout": 300,
+     "rank": 1
+    },
+    "t3": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 450,
+     "rank": 1
+    },
+    "t3f": {
+     "combo": [
+      1,
+      2,
+      3
+     ],
+     "payout": 180,
+     "rank": 1
+    }
+   }
   }
  ]
 }
