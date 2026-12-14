@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T09:33:23+09:00",
+ "updatedAt": "2026-12-14T09:34:35+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -268,7 +268,7 @@
     }
    ],
    "odds": {
-    "at": "09:32",
+    "at": "09:33",
     "t3": {
      "1-2-3": 16.7,
      "1-2-4": 10.7,
@@ -750,7 +750,7 @@
     }
    ],
    "odds": {
-    "at": "09:32",
+    "at": "09:33",
     "t3": {
      "1-2-3": 9.4,
      "1-2-4": 48.1,
@@ -1231,7 +1231,7 @@
     }
    ],
    "odds": {
-    "at": "09:32",
+    "at": "09:33",
     "t3": {
      "1-2-3": 38.4,
      "1-2-4": 41.3,
@@ -1692,7 +1692,7 @@
     }
    ],
    "odds": {
-    "at": "09:32",
+    "at": "09:33",
     "t3": {
      "1-2-3": 5.6,
      "1-2-4": 15.9,
@@ -1935,7 +1935,15 @@
       "3",
       "5"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": -0.5,
+      "shinnyu": null
+     }
     },
     {
      "waku": 2,
@@ -1973,7 +1981,15 @@
       "2",
       "6"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.5,
+      "shinnyu": null
+     }
     },
     {
      "waku": 3,
@@ -2010,7 +2026,15 @@
       "6",
       "2"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": -0.5,
+      "shinnyu": null
+     }
     },
     {
      "waku": 4,
@@ -2047,7 +2071,15 @@
       "5",
       "4"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": -0.5,
+      "shinnyu": null
+     }
     },
     {
      "waku": 5,
@@ -2085,7 +2117,15 @@
       "5",
       "5"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 6,
@@ -2122,7 +2162,15 @@
       "3",
       "2"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     }
    ]
   },
@@ -8607,6 +8655,212 @@
       "2",
       "2",
       "4"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "常滑",
+   "raceNo": 7,
+   "raceName": "予選",
+   "title": "第２０回日本モーターボート選手会会長賞争奪戦（2日目）",
+   "deadline": "2026-12-14T13:07:00+09:00",
+   "deadlineLabel": "13:07",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "西川新太郎",
+     "regNo": "4016",
+     "class": "B1",
+     "branch": "愛知/愛知",
+     "age": 46,
+     "weightKg": 54,
+     "f": 1,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 4.8,
+      "ren2": 22.92
+     },
+     "touchi": {
+      "win": 5.93,
+      "ren2": 40.0
+     },
+     "motor": {
+      "no": 59,
+      "ren2": 40.43
+     },
+     "boat": {
+      "no": 33,
+      "ren2": 32.61
+     },
+     "session": [
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "大串重幸",
+     "regNo": "4241",
+     "class": "A2",
+     "branch": "長崎/長崎",
+     "age": 41,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.95,
+      "ren2": 45.05
+     },
+     "touchi": {
+      "win": 4.14,
+      "ren2": 42.86
+     },
+     "motor": {
+      "no": 22,
+      "ren2": 33.93
+     },
+     "boat": {
+      "no": 39,
+      "ren2": 35.85
+     },
+     "session": [
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "中島航",
+     "regNo": "5070",
+     "class": "B1",
+     "branch": "東京/千葉",
+     "age": 32,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.22,
+     "zenkoku": {
+      "win": 4.16,
+      "ren2": 21.52
+     },
+     "touchi": {
+      "win": 3.71,
+      "ren2": 23.53
+     },
+     "motor": {
+      "no": 20,
+      "ren2": 28.89
+     },
+     "boat": {
+      "no": 47,
+      "ren2": 40.18
+     },
+     "session": [
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "山崎鉄平",
+     "regNo": "4879",
+     "class": "B1",
+     "branch": "佐賀/佐賀",
+     "age": 31,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.36,
+      "ren2": 30.53
+     },
+     "touchi": {
+      "win": 4.43,
+      "ren2": 23.81
+     },
+     "motor": {
+      "no": 11,
+      "ren2": 20.93
+     },
+     "boat": {
+      "no": 12,
+      "ren2": 24.73
+     },
+     "session": [
+      "4",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "永井亮次",
+     "regNo": "4422",
+     "class": "B1",
+     "branch": "大阪/大阪",
+     "age": 38,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.18,
+     "zenkoku": {
+      "win": 4.6,
+      "ren2": 28.13
+     },
+     "touchi": {
+      "win": 4.63,
+      "ren2": 31.25
+     },
+     "motor": {
+      "no": 16,
+      "ren2": 32.5
+     },
+     "boat": {
+      "no": 73,
+      "ren2": 38.89
+     },
+     "session": [
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "島田賢人",
+     "regNo": "4505",
+     "class": "A1",
+     "branch": "埼玉/埼玉",
+     "age": 38,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 6.55,
+      "ren2": 47.01
+     },
+     "touchi": {
+      "win": 5.73,
+      "ren2": 40.0
+     },
+     "motor": {
+      "no": 17,
+      "ren2": 22.92
+     },
+     "boat": {
+      "no": 63,
+      "ren2": 28.13
+     },
+     "session": [
+      "1",
+      "5"
      ],
      "exhibition": null
     }
