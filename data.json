@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T08:16:22+09:00",
+ "updatedAt": "2026-12-16T08:17:36+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -256,7 +256,7 @@
     }
    ],
    "odds": {
-    "at": "08:15",
+    "at": "08:16",
     "t3": {
      "1-2-3": 8.0,
      "1-2-4": 15.8,
@@ -688,7 +688,7 @@
     }
    ],
    "odds": {
-    "at": "08:15",
+    "at": "08:16",
     "t3": {
      "1-2-3": 5.8,
      "1-2-4": 24.4,
@@ -1132,7 +1132,7 @@
    "deadline": "2026-12-16T09:01:00+09:00",
    "deadlineLabel": "9:01",
    "distance": "H1800m",
-   "weather": null,
+   "weather": "気温11.0℃ 曇り 風速1m 水温16.0℃ 波高1cm",
    "racers": [
     {
      "waku": 1,
@@ -9656,6 +9656,198 @@
       "6",
       "4"
      ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "三国",
+   "raceNo": 12,
+   "raceName": "シリーズ選抜",
+   "title": "ＳＯＤＡ杯（初日）",
+   "deadline": "2026-12-16T14:27:00+09:00",
+   "deadlineLabel": "14:27",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "赤岩善生",
+     "regNo": "3946",
+     "class": "A1",
+     "branch": "愛知/愛知",
+     "age": 50,
+     "weightKg": 56,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 7.79,
+      "ren2": 68.33
+     },
+     "touchi": {
+      "win": 7.54,
+      "ren2": 64.29
+     },
+     "motor": {
+      "no": 65,
+      "ren2": 29.17
+     },
+     "boat": {
+      "no": 63,
+      "ren2": 33.7
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "藤岡俊介",
+     "regNo": "4278",
+     "class": "A1",
+     "branch": "兵庫/兵庫",
+     "age": 43,
+     "weightKg": 51,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 7.07,
+      "ren2": 52.03
+     },
+     "touchi": {
+      "win": 5.7,
+      "ren2": 30.0
+     },
+     "motor": {
+      "no": 44,
+      "ren2": 35.96
+     },
+     "boat": {
+      "no": 27,
+      "ren2": 30.73
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "木田峰由季",
+     "regNo": "4587",
+     "class": "A1",
+     "branch": "福井/石川",
+     "age": 36,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.49,
+      "ren2": 37.93
+     },
+     "touchi": {
+      "win": 5.94,
+      "ren2": 44.29
+     },
+     "motor": {
+      "no": 48,
+      "ren2": 33.67
+     },
+     "boat": {
+      "no": 54,
+      "ren2": 33.13
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "下條雄太郎",
+     "regNo": "4352",
+     "class": "A1",
+     "branch": "長崎/長崎",
+     "age": 40,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 7.3,
+      "ren2": 49.18
+     },
+     "touchi": {
+      "win": 0.0,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 28,
+      "ren2": 30.41
+     },
+     "boat": {
+      "no": 20,
+      "ren2": 34.57
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "三浦敬太",
+     "regNo": "4702",
+     "class": "A1",
+     "branch": "東京/北海道",
+     "age": 39,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 6.29,
+      "ren2": 50.0
+     },
+     "touchi": {
+      "win": 6.82,
+      "ren2": 58.82
+     },
+     "motor": {
+      "no": 53,
+      "ren2": 35.16
+     },
+     "boat": {
+      "no": 19,
+      "ren2": 36.81
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "羽野直也",
+     "regNo": "4831",
+     "class": "A1",
+     "branch": "福岡/福岡",
+     "age": 31,
+     "weightKg": 54,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 7.05,
+      "ren2": 50.47
+     },
+     "touchi": {
+      "win": 5.89,
+      "ren2": 33.33
+     },
+     "motor": {
+      "no": 29,
+      "ren2": 27.27
+     },
+     "boat": {
+      "no": 61,
+      "ren2": 38.1
+     },
+     "session": [],
      "exhibition": null
     }
    ]
