@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T08:45:19+09:00",
+ "updatedAt": "2026-12-16T08:46:35+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -242,7 +242,7 @@
     }
    ],
    "odds": {
-    "at": "08:44",
+    "at": "08:45",
     "t3": {
      "1-2-3": 12.4,
      "1-2-4": 15.8,
@@ -483,9 +483,9 @@
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
-      "tenjiSt": null,
+      "tenjiSt": 0.1,
       "tilt": -0.5,
-      "shinnyu": null
+      "shinnyu": 1
      }
     },
     {
@@ -524,9 +524,9 @@
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
-      "tenjiSt": null,
+      "tenjiSt": 0.05,
       "tilt": -0.5,
-      "shinnyu": null
+      "shinnyu": 2
      }
     },
     {
@@ -564,9 +564,9 @@
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
-      "tenjiSt": null,
+      "tenjiSt": 0.03,
       "tilt": 0.0,
-      "shinnyu": null
+      "shinnyu": 3
      }
     },
     {
@@ -605,9 +605,9 @@
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
-      "tenjiSt": null,
+      "tenjiSt": 0.02,
       "tilt": 0.0,
-      "shinnyu": null
+      "shinnyu": 4
      }
     },
     {
@@ -645,9 +645,9 @@
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
-      "tenjiSt": null,
+      "tenjiSt": 0.06,
       "tilt": 0.0,
-      "shinnyu": null
+      "shinnyu": 5
      }
     },
     {
@@ -686,14 +686,14 @@
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
-      "tenjiSt": null,
+      "tenjiSt": 0.01,
       "tilt": 0.0,
-      "shinnyu": null
+      "shinnyu": 6
      }
     }
    ],
    "odds": {
-    "at": "08:44",
+    "at": "08:45",
     "t3": {
      "1-2-3": 69.8,
      "1-2-4": 76.7,
@@ -1173,7 +1173,7 @@
     }
    ],
    "odds": {
-    "at": "08:44",
+    "at": "08:45",
     "t3": {
      "1-2-3": 26.9,
      "1-2-4": 67.3,
