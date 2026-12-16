@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T18:01:59+09:00",
+ "updatedAt": "2026-12-16T18:03:19+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -286,7 +286,7 @@
     }
    ],
    "odds": {
-    "at": "18:00",
+    "at": "18:02",
     "t3": {
      "1-2-3": 31.8,
      "1-2-4": 51.9,
@@ -527,7 +527,7 @@
       "6"
      ],
      "exhibition": {
-      "tenjiTime": null,
+      "tenjiTime": 6.76,
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
@@ -571,7 +571,7 @@
       "5"
      ],
      "exhibition": {
-      "tenjiTime": null,
+      "tenjiTime": 6.81,
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
@@ -615,7 +615,7 @@
       "1"
      ],
      "exhibition": {
-      "tenjiTime": null,
+      "tenjiTime": 6.84,
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
@@ -660,7 +660,7 @@
       "4"
      ],
      "exhibition": {
-      "tenjiTime": null,
+      "tenjiTime": 6.82,
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
@@ -704,7 +704,7 @@
       "3"
      ],
      "exhibition": {
-      "tenjiTime": null,
+      "tenjiTime": 6.88,
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
@@ -748,7 +748,7 @@
       "6"
      ],
      "exhibition": {
-      "tenjiTime": null,
+      "tenjiTime": 6.69,
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
@@ -759,7 +759,7 @@
     }
    ],
    "odds": {
-    "at": "18:00",
+    "at": "18:02",
     "t3": {
      "1-2-3": 16.6,
      "1-2-4": 3.5,
@@ -1212,7 +1212,7 @@
     }
    ],
    "odds": {
-    "at": "18:00",
+    "at": "18:02",
     "t3": {
      "1-2-3": 12.3,
      "1-2-4": 8.2,
@@ -1700,7 +1700,7 @@
    "deadline": "2026-12-16T18:47:00+09:00",
    "deadlineLabel": "18:47",
    "distance": "H1800m",
-   "weather": null,
+   "weather": "気温12.0℃ 曇り 風速2m 水温16.0℃ 波高2cm",
    "racers": [
     {
      "waku": 1,
@@ -1770,7 +1770,8 @@
       "1",
       "2",
       "4",
-      "2"
+      "2",
+      "1"
      ],
      "exhibition": null
     },
@@ -1805,7 +1806,8 @@
       "5",
       "1",
       "4",
-      "4"
+      "4",
+      "1"
      ],
      "exhibition": null
     },
@@ -1878,6 +1880,7 @@
       "3",
       "2",
       "3",
+      "3",
       "3"
      ],
      "exhibition": null
@@ -1913,7 +1916,8 @@
       "6",
       "4",
       "3",
-      "2"
+      "2",
+      "6"
      ],
      "exhibition": null
     }
