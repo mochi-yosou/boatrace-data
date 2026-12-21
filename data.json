@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T08:46:04+09:00",
+ "updatedAt": "2026-12-22T08:47:18+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -266,7 +266,7 @@
     }
    ],
    "odds": {
-    "at": "08:44",
+    "at": "08:46",
     "t3": {
      "1-2-3": 12.8,
      "1-2-4": 9.2,
@@ -697,7 +697,7 @@
     }
    ],
    "odds": {
-    "at": "08:44",
+    "at": "08:46",
     "t3": {
      "1-2-3": 7.0,
      "1-2-4": 19.3,
@@ -892,222 +892,6 @@
      "5-6": 29.5
     }
    }
-  },
-  {
-   "venue": "唐津",
-   "raceNo": 2,
-   "raceName": "モー２ング戦",
-   "title": "第２７回酒の聚楽太閤杯（3日目）",
-   "deadline": "2026-12-22T09:11:00+09:00",
-   "deadlineLabel": "9:11",
-   "distance": "H1800m",
-   "weather": "気温3.0℃ 風速3m 水温11.0℃ 波高3cm",
-   "racers": [
-    {
-     "waku": 1,
-     "name": "野長瀬正孝",
-     "regNo": "3327",
-     "class": "A2",
-     "branch": "静岡/静岡",
-     "age": 59,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.16,
-     "zenkoku": {
-      "win": 5.61,
-      "ren2": 29.36
-     },
-     "touchi": {
-      "win": 6.0,
-      "ren2": 38.46
-     },
-     "motor": {
-      "no": 28,
-      "ren2": 17.86
-     },
-     "boat": {
-      "no": 15,
-      "ren2": 34.97
-     },
-     "session": [
-      "1",
-      "6",
-      "4"
-     ],
-     "exhibition": null
-    },
-    {
-     "waku": 2,
-     "name": "君島秀三",
-     "regNo": "4137",
-     "class": "A1",
-     "branch": "滋賀/滋賀",
-     "age": 46,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.14,
-     "zenkoku": {
-      "win": 6.55,
-      "ren2": 48.94
-     },
-     "touchi": {
-      "win": 7.21,
-      "ren2": 57.89
-     },
-     "motor": {
-      "no": 58,
-      "ren2": 13.33
-     },
-     "boat": {
-      "no": 39,
-      "ren2": 30.43
-     },
-     "session": [
-      "1",
-      "4",
-      "4"
-     ],
-     "exhibition": null
-    },
-    {
-     "waku": 3,
-     "name": "重冨勇哉",
-     "regNo": "5027",
-     "class": "B1",
-     "branch": "山口/山口",
-     "age": 30,
-     "weightKg": 54,
-     "f": 0,
-     "l": 0,
-     "st": 0.2,
-     "zenkoku": {
-      "win": 5.72,
-      "ren2": 38.89
-     },
-     "touchi": {
-      "win": 5.04,
-      "ren2": 25.0
-     },
-     "motor": {
-      "no": 21,
-      "ren2": 49.06
-     },
-     "boat": {
-      "no": 37,
-      "ren2": 32.96
-     },
-     "session": [
-      "4",
-      "3",
-      "2"
-     ],
-     "exhibition": null
-    },
-    {
-     "waku": 4,
-     "name": "折下寛法",
-     "regNo": "3771",
-     "class": "B1",
-     "branch": "東京/東京",
-     "age": 52,
-     "weightKg": 51,
-     "f": 0,
-     "l": 0,
-     "st": 0.15,
-     "zenkoku": {
-      "win": 5.18,
-      "ren2": 28.57
-     },
-     "touchi": {
-      "win": 4.0,
-      "ren2": 12.5
-     },
-     "motor": {
-      "no": 37,
-      "ren2": 33.33
-     },
-     "boat": {
-      "no": 6,
-      "ren2": 37.91
-     },
-     "session": [
-      "4",
-      "2",
-      "3"
-     ],
-     "exhibition": null
-    },
-    {
-     "waku": 5,
-     "name": "吉永泰弘",
-     "regNo": "3710",
-     "class": "B1",
-     "branch": "香川/香川",
-     "age": 52,
-     "weightKg": 55,
-     "f": 0,
-     "l": 0,
-     "st": 0.18,
-     "zenkoku": {
-      "win": 4.56,
-      "ren2": 25.24
-     },
-     "touchi": {
-      "win": 4.71,
-      "ren2": 25.71
-     },
-     "motor": {
-      "no": 34,
-      "ren2": 43.55
-     },
-     "boat": {
-      "no": 32,
-      "ren2": 31.69
-     },
-     "session": [
-      "6",
-      "6",
-      "6"
-     ],
-     "exhibition": null
-    },
-    {
-     "waku": 6,
-     "name": "下河誉史",
-     "regNo": "4151",
-     "class": "B1",
-     "branch": "福岡/福岡",
-     "age": 44,
-     "weightKg": 54,
-     "f": 0,
-     "l": 0,
-     "st": 0.19,
-     "zenkoku": {
-      "win": 5.5,
-      "ren2": 34.21
-     },
-     "touchi": {
-      "win": 6.14,
-      "ren2": 38.1
-     },
-     "motor": {
-      "no": 55,
-      "ren2": 28.07
-     },
-     "boat": {
-      "no": 46,
-      "ren2": 25.27
-     },
-     "session": [
-      "4",
-      "3",
-      "1"
-     ],
-     "exhibition": null
-    }
-   ]
   },
   {
    "venue": "芦屋",
@@ -1342,6 +1126,222 @@
       "5",
       "4",
       "4"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "唐津",
+   "raceNo": 2,
+   "raceName": "モー２ング戦",
+   "title": "第２７回酒の聚楽太閤杯（3日目）",
+   "deadline": "2026-12-22T09:31:00+09:00",
+   "deadlineLabel": "9:31",
+   "distance": "H1800m",
+   "weather": "気温3.0℃ 風速3m 水温11.0℃ 波高3cm",
+   "racers": [
+    {
+     "waku": 1,
+     "name": "野長瀬正孝",
+     "regNo": "3327",
+     "class": "A2",
+     "branch": "静岡/静岡",
+     "age": 59,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.61,
+      "ren2": 29.36
+     },
+     "touchi": {
+      "win": 6.0,
+      "ren2": 38.46
+     },
+     "motor": {
+      "no": 28,
+      "ren2": 17.86
+     },
+     "boat": {
+      "no": 15,
+      "ren2": 34.97
+     },
+     "session": [
+      "1",
+      "6",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "君島秀三",
+     "regNo": "4137",
+     "class": "A1",
+     "branch": "滋賀/滋賀",
+     "age": 46,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 6.55,
+      "ren2": 48.94
+     },
+     "touchi": {
+      "win": 7.21,
+      "ren2": 57.89
+     },
+     "motor": {
+      "no": 58,
+      "ren2": 13.33
+     },
+     "boat": {
+      "no": 39,
+      "ren2": 30.43
+     },
+     "session": [
+      "1",
+      "4",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "重冨勇哉",
+     "regNo": "5027",
+     "class": "B1",
+     "branch": "山口/山口",
+     "age": 30,
+     "weightKg": 54,
+     "f": 0,
+     "l": 0,
+     "st": 0.2,
+     "zenkoku": {
+      "win": 5.72,
+      "ren2": 38.89
+     },
+     "touchi": {
+      "win": 5.04,
+      "ren2": 25.0
+     },
+     "motor": {
+      "no": 21,
+      "ren2": 49.06
+     },
+     "boat": {
+      "no": 37,
+      "ren2": 32.96
+     },
+     "session": [
+      "4",
+      "3",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "折下寛法",
+     "regNo": "3771",
+     "class": "B1",
+     "branch": "東京/東京",
+     "age": 52,
+     "weightKg": 51,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 5.18,
+      "ren2": 28.57
+     },
+     "touchi": {
+      "win": 4.0,
+      "ren2": 12.5
+     },
+     "motor": {
+      "no": 37,
+      "ren2": 33.33
+     },
+     "boat": {
+      "no": 6,
+      "ren2": 37.91
+     },
+     "session": [
+      "4",
+      "2",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "吉永泰弘",
+     "regNo": "3710",
+     "class": "B1",
+     "branch": "香川/香川",
+     "age": 52,
+     "weightKg": 55,
+     "f": 0,
+     "l": 0,
+     "st": 0.18,
+     "zenkoku": {
+      "win": 4.56,
+      "ren2": 25.24
+     },
+     "touchi": {
+      "win": 4.71,
+      "ren2": 25.71
+     },
+     "motor": {
+      "no": 34,
+      "ren2": 43.55
+     },
+     "boat": {
+      "no": 32,
+      "ren2": 31.69
+     },
+     "session": [
+      "6",
+      "6",
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "下河誉史",
+     "regNo": "4151",
+     "class": "B1",
+     "branch": "福岡/福岡",
+     "age": 44,
+     "weightKg": 54,
+     "f": 0,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 5.5,
+      "ren2": 34.21
+     },
+     "touchi": {
+      "win": 6.14,
+      "ren2": 38.1
+     },
+     "motor": {
+      "no": 55,
+      "ren2": 28.07
+     },
+     "boat": {
+      "no": 46,
+      "ren2": 25.27
+     },
+     "session": [
+      "4",
+      "3",
+      "1"
      ],
      "exhibition": null
     }
