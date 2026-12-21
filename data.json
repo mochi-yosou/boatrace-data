@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T17:03:45+09:00",
+ "updatedAt": "2026-12-21T17:05:03+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -244,7 +244,7 @@
     }
    ],
    "odds": {
-    "at": "17:02",
+    "at": "17:03",
     "t3": {
      "1-2-3": 22.1,
      "1-2-4": 31.9,
@@ -704,7 +704,7 @@
     }
    ],
    "odds": {
-    "at": "17:02",
+    "at": "17:03",
     "t3": {
      "1-2-3": 20.3,
      "1-2-4": 9.6,
@@ -1179,7 +1179,7 @@
     }
    ],
    "odds": {
-    "at": "17:02",
+    "at": "17:03",
     "t3": {
      "1-2-3": 14.6,
      "1-2-4": 61.8,
@@ -1819,7 +1819,7 @@
    "deadline": "2026-12-21T17:48:00+09:00",
    "deadlineLabel": "17:48",
    "distance": "H1800m",
-   "weather": null,
+   "weather": "気温10.0℃ 晴 風速1m 水温13.0℃ 波高1cm",
    "racers": [
     {
      "waku": 1,
@@ -1920,7 +1920,8 @@
      "session": [
       "2",
       "6",
-      "2"
+      "2",
+      "3"
      ],
      "exhibition": null
     },
@@ -2022,7 +2023,8 @@
      "session": [
       "6",
       "6",
-      "6"
+      "6",
+      "落"
      ],
      "exhibition": null
     }
@@ -7624,6 +7626,198 @@
      "boat": {
       "no": 38,
       "ren2": 38.98
+     },
+     "session": [],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "若松",
+   "raceNo": 11,
+   "raceName": "予選特選",
+   "title": "ＭＮＢＲ若松６ｔｈ「わかまちゅーぶ」カップ（初日）",
+   "deadline": "2026-12-21T22:22:00+09:00",
+   "deadlineLabel": "22:22",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "井内将太郎",
+     "regNo": "4600",
+     "class": "A1",
+     "branch": "広島/広島",
+     "age": 42,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.12,
+     "zenkoku": {
+      "win": 6.19,
+      "ren2": 48.28
+     },
+     "touchi": {
+      "win": 6.1,
+      "ren2": 41.38
+     },
+     "motor": {
+      "no": 24,
+      "ren2": 21.43
+     },
+     "boat": {
+      "no": 56,
+      "ren2": 27.93
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "山田佑樹",
+     "regNo": "4323",
+     "class": "B1",
+     "branch": "岡山/岡山",
+     "age": 40,
+     "weightKg": 55,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 6.58,
+      "ren2": 52.33
+     },
+     "touchi": {
+      "win": 5.3,
+      "ren2": 32.56
+     },
+     "motor": {
+      "no": 23,
+      "ren2": 21.43
+     },
+     "boat": {
+      "no": 51,
+      "ren2": 40.19
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "井上大輔",
+     "regNo": "4410",
+     "class": "B1",
+     "branch": "岡山/岡山",
+     "age": 40,
+     "weightKg": 52,
+     "f": 1,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 4.94,
+      "ren2": 31.11
+     },
+     "touchi": {
+      "win": 4.9,
+      "ren2": 25.81
+     },
+     "motor": {
+      "no": 38,
+      "ren2": 21.43
+     },
+     "boat": {
+      "no": 63,
+      "ren2": 28.7
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "山本梨菜",
+     "regNo": "4994",
+     "class": "A2",
+     "branch": "佐賀/佐賀",
+     "age": 28,
+     "weightKg": 47,
+     "f": 1,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.41,
+      "ren2": 30.53
+     },
+     "touchi": {
+      "win": 5.88,
+      "ren2": 30.23
+     },
+     "motor": {
+      "no": 37,
+      "ren2": 26.67
+     },
+     "boat": {
+      "no": 26,
+      "ren2": 46.55
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "松田真実",
+     "regNo": "5272",
+     "class": "B1",
+     "branch": "愛知/愛知",
+     "age": 25,
+     "weightKg": 47,
+     "f": 1,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 5.13,
+      "ren2": 29.91
+     },
+     "touchi": {
+      "win": 3.67,
+      "ren2": 20.0
+     },
+     "motor": {
+      "no": 36,
+      "ren2": 14.29
+     },
+     "boat": {
+      "no": 19,
+      "ren2": 38.26
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "三川昂暁",
+     "regNo": "4551",
+     "class": "A2",
+     "branch": "福岡/福岡",
+     "age": 38,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.76,
+      "ren2": 38.89
+     },
+     "touchi": {
+      "win": 5.6,
+      "ren2": 33.33
+     },
+     "motor": {
+      "no": 4,
+      "ren2": 21.43
+     },
+     "boat": {
+      "no": 60,
+      "ren2": 38.74
      },
      "session": [],
      "exhibition": null
