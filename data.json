@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T17:05:51+09:00",
+ "updatedAt": "2026-12-22T17:07:12+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -277,7 +277,7 @@
     }
    ],
    "odds": {
-    "at": "17:04",
+    "at": "17:05",
     "t3": {
      "1-2-3": 16.2,
      "1-2-4": 14.4,
@@ -481,7 +481,7 @@
    "deadline": "2026-12-22T17:17:00+09:00",
    "deadlineLabel": "17:17",
    "distance": "H1800m",
-   "weather": "気温5.0℃ 晴 風速1m 水温9.0℃ 波高1cm",
+   "weather": "気温4.0℃ 晴 風速2m 水温9.0℃ 波高1cm",
    "racers": [
     {
      "waku": 1,
@@ -728,7 +728,7 @@
     }
    ],
    "odds": {
-    "at": "17:04",
+    "at": "17:05",
     "t3": {
      "1-2-3": 58.9,
      "1-2-4": 17.1,
@@ -1220,7 +1220,7 @@
     }
    ],
    "odds": {
-    "at": "17:04",
+    "at": "17:05",
     "t3": {
      "1-2-3": 6.5,
      "1-2-4": 43.0,
@@ -1690,7 +1690,7 @@
     }
    ],
    "odds": {
-    "at": "17:04",
+    "at": "17:05",
     "t3": {
      "1-2-3": 7.6,
      "1-2-4": 39.5,
@@ -2147,7 +2147,7 @@
    "deadline": "2026-12-22T17:48:00+09:00",
    "deadlineLabel": "17:48",
    "distance": "H1800m",
-   "weather": "気温5.0℃ 晴 風速1m 水温9.0℃ 波高1cm",
+   "weather": "気温4.0℃ 晴 風速2m 水温9.0℃ 波高1cm",
    "racers": [
     {
      "waku": 1,
@@ -8496,6 +8496,216 @@
      },
      "session": [
       "1"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "若松",
+   "raceNo": 12,
+   "raceName": "一般特選",
+   "title": "ＭＮＢＲ若松６ｔｈ「わかまちゅーぶ」カップ（2日目）",
+   "deadline": "2026-12-22T22:50:00+09:00",
+   "deadlineLabel": "22:50",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "山本梨菜",
+     "regNo": "4994",
+     "class": "A2",
+     "branch": "佐賀/佐賀",
+     "age": 28,
+     "weightKg": 47,
+     "f": 1,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.41,
+      "ren2": 30.53
+     },
+     "touchi": {
+      "win": 5.88,
+      "ren2": 30.23
+     },
+     "motor": {
+      "no": 37,
+      "ren2": 26.67
+     },
+     "boat": {
+      "no": 26,
+      "ren2": 46.55
+     },
+     "session": [
+      "4",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "深見亜由美",
+     "regNo": "4897",
+     "class": "B1",
+     "branch": "愛知/愛知",
+     "age": 35,
+     "weightKg": 45,
+     "f": 0,
+     "l": 0,
+     "st": 0.21,
+     "zenkoku": {
+      "win": 4.21,
+      "ren2": 15.15
+     },
+     "touchi": {
+      "win": 2.78,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 11,
+      "ren2": 20.83
+     },
+     "boat": {
+      "no": 12,
+      "ren2": 36.21
+     },
+     "session": [
+      "4",
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "寺田空詩",
+     "regNo": "5231",
+     "class": "B1",
+     "branch": "山口/山口",
+     "age": 23,
+     "weightKg": 46,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.23,
+      "ren2": 29.55
+     },
+     "touchi": {
+      "win": 5.08,
+      "ren2": 41.67
+     },
+     "motor": {
+      "no": 9,
+      "ren2": 50.0
+     },
+     "boat": {
+      "no": 42,
+      "ren2": 39.82
+     },
+     "session": [
+      "5",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "松田真実",
+     "regNo": "5272",
+     "class": "B1",
+     "branch": "愛知/愛知",
+     "age": 25,
+     "weightKg": 47,
+     "f": 1,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 5.13,
+      "ren2": 29.91
+     },
+     "touchi": {
+      "win": 3.67,
+      "ren2": 20.0
+     },
+     "motor": {
+      "no": 36,
+      "ren2": 14.29
+     },
+     "boat": {
+      "no": 19,
+      "ren2": 38.26
+     },
+     "session": [
+      "1",
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "古園井綾南",
+     "regNo": "5428",
+     "class": "B2",
+     "branch": "佐賀/福岡",
+     "age": 24,
+     "weightKg": 48,
+     "f": 0,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 1.33,
+      "ren2": 1.49
+     },
+     "touchi": {
+      "win": 1.5,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 54,
+      "ren2": 50.0
+     },
+     "boat": {
+      "no": 74,
+      "ren2": 34.96
+     },
+     "session": [
+      "6",
+      "4"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "森陽多",
+     "regNo": "5335",
+     "class": "B1",
+     "branch": "長崎/長崎",
+     "age": 22,
+     "weightKg": 47,
+     "f": 0,
+     "l": 0,
+     "st": 0.18,
+     "zenkoku": {
+      "win": 3.98,
+      "ren2": 26.88
+     },
+     "touchi": {
+      "win": 2.27,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 57,
+      "ren2": 21.74
+     },
+     "boat": {
+      "no": 33,
+      "ren2": 29.66
+     },
+     "session": [
+      "6",
+      "6"
      ],
      "exhibition": null
     }
