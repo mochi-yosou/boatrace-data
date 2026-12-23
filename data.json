@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T09:35:22+09:00",
+ "updatedAt": "2026-12-23T09:36:48+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -297,7 +297,7 @@
     }
    ],
    "odds": {
-    "at": "09:34",
+    "at": "09:35",
     "t3": {
      "1-2-3": 8.4,
      "1-2-4": 27.0,
@@ -767,7 +767,7 @@
     }
    ],
    "odds": {
-    "at": "09:34",
+    "at": "09:35",
     "t3": {
      "1-2-3": 12.1,
      "1-2-4": 9.6,
@@ -1203,7 +1203,7 @@
     }
    ],
    "odds": {
-    "at": "09:34",
+    "at": "09:35",
     "t3": {
      "1-2-3": 15.3,
      "1-2-4": 12.7,
@@ -1903,8 +1903,8 @@
    "raceNo": 4,
    "raceName": "予選",
    "title": "第２７回酒の聚楽太閤杯（4日目）",
-   "deadline": "2026-12-23T10:18:00+09:00",
-   "deadlineLabel": "10:18",
+   "deadline": "2026-12-23T10:19:00+09:00",
+   "deadlineLabel": "10:19",
    "distance": "H1800m",
    "weather": "気温3.0℃ 晴 風速3m 水温11.0℃ 波高3cm",
    "racers": [
@@ -10446,6 +10446,212 @@
       "4",
       "4",
       "2",
+      "4"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "常滑",
+   "raceNo": 10,
+   "raceName": "予選特賞",
+   "title": "中日ドラゴンズ杯（2日目）",
+   "deadline": "2026-12-23T14:40:00+09:00",
+   "deadlineLabel": "14:40",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "藤田靖弘",
+     "regNo": "4376",
+     "class": "A2",
+     "branch": "静岡/静岡",
+     "age": 42,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 5.39,
+      "ren2": 35.43
+     },
+     "touchi": {
+      "win": 5.76,
+      "ren2": 38.89
+     },
+     "motor": {
+      "no": 2,
+      "ren2": 54.0
+     },
+     "boat": {
+      "no": 66,
+      "ren2": 36.61
+     },
+     "session": [
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "根岸真優",
+     "regNo": "5322",
+     "class": "B1",
+     "branch": "埼玉/埼玉",
+     "age": 24,
+     "weightKg": 45,
+     "f": 0,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 4.26,
+      "ren2": 20.75
+     },
+     "touchi": {
+      "win": 1.78,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 24,
+      "ren2": 42.0
+     },
+     "boat": {
+      "no": 12,
+      "ren2": 25.24
+     },
+     "session": [
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "石川真二",
+     "regNo": "3473",
+     "class": "A1",
+     "branch": "福岡/福岡",
+     "age": 56,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.14,
+     "zenkoku": {
+      "win": 7.2,
+      "ren2": 58.72
+     },
+     "touchi": {
+      "win": 6.25,
+      "ren2": 56.25
+     },
+     "motor": {
+      "no": 57,
+      "ren2": 28.57
+     },
+     "boat": {
+      "no": 77,
+      "ren2": 40.52
+     },
+     "session": [
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "石原光",
+     "regNo": "5076",
+     "class": "B1",
+     "branch": "静岡/静岡",
+     "age": 30,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.25,
+      "ren2": 35.59
+     },
+     "touchi": {
+      "win": 4.31,
+      "ren2": 7.69
+     },
+     "motor": {
+      "no": 47,
+      "ren2": 29.17
+     },
+     "boat": {
+      "no": 33,
+      "ren2": 30.69
+     },
+     "session": [
+      "2",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "松田祐季",
+     "regNo": "4391",
+     "class": "A1",
+     "branch": "福井/福井",
+     "age": 40,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 6.94,
+      "ren2": 54.26
+     },
+     "touchi": {
+      "win": 6.64,
+      "ren2": 50.0
+     },
+     "motor": {
+      "no": 51,
+      "ren2": 41.18
+     },
+     "boat": {
+      "no": 65,
+      "ren2": 28.7
+     },
+     "session": [
+      "3",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "木幡純也",
+     "regNo": "4785",
+     "class": "B1",
+     "branch": "愛知/愛知",
+     "age": 39,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.2,
+     "zenkoku": {
+      "win": 4.26,
+      "ren2": 15.48
+     },
+     "touchi": {
+      "win": 4.16,
+      "ren2": 17.65
+     },
+     "motor": {
+      "no": 60,
+      "ren2": 36.36
+     },
+     "boat": {
+      "no": 37,
+      "ren2": 36.21
+     },
+     "session": [
       "4"
      ],
      "exhibition": null
