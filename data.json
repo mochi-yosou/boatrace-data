@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:53:57+09:00",
+ "updatedAt": "2026-12-23T16:55:20+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -242,7 +242,7 @@
     }
    ],
    "odds": {
-    "at": "16:52",
+    "at": "16:53",
     "t3": {
      "1-2-3": 27.4,
      "1-2-4": 43.6,
@@ -480,7 +480,15 @@
       "3",
       "3"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": -0.5,
+      "shinnyu": null
+     }
     },
     {
      "waku": 2,
@@ -515,7 +523,15 @@
       "1",
       "5"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": -0.5,
+      "shinnyu": null
+     }
     },
     {
      "waku": 3,
@@ -549,7 +565,15 @@
       "1",
       "5"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 4,
@@ -583,7 +607,15 @@
       "2",
       "4"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": -0.5,
+      "shinnyu": null
+     }
     },
     {
      "waku": 5,
@@ -617,7 +649,15 @@
       "4",
       "2"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": -0.5,
+      "shinnyu": null
+     }
     },
     {
      "waku": 6,
@@ -651,11 +691,19 @@
       "5",
       "5"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": -0.5,
+      "shinnyu": null
+     }
     }
    ],
    "odds": {
-    "at": "16:52",
+    "at": "16:53",
     "t3": {
      "1-2-3": 27.3,
      "1-2-4": 32.0,
@@ -1333,7 +1381,7 @@
     }
    ],
    "odds": {
-    "at": "16:52",
+    "at": "16:53",
     "t3": {
      "1-2-3": 6.7,
      "1-2-4": 8.6,
@@ -3208,6 +3256,223 @@
       "1",
       "6",
       "6"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "若松",
+   "raceNo": 4,
+   "raceName": "一般戦",
+   "title": "ＭＮＢＲ若松６ｔｈ「わかまちゅーぶ」カップ（3日目）",
+   "deadline": "2026-12-23T19:03:00+09:00",
+   "deadlineLabel": "19:03",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "森永淳",
+     "regNo": "4072",
+     "class": "A1",
+     "branch": "佐賀/佐賀",
+     "age": 45,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 6.99,
+      "ren2": 56.07
+     },
+     "touchi": {
+      "win": 9.44,
+      "ren2": 88.89
+     },
+     "motor": {
+      "no": 18,
+      "ren2": 50.0
+     },
+     "boat": {
+      "no": 29,
+      "ren2": 30.09
+     },
+     "session": [
+      "3",
+      "3",
+      "2",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "山田和佐",
+     "regNo": "4978",
+     "class": "B1",
+     "branch": "広島/島根",
+     "age": 32,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.19,
+      "ren2": 25.97
+     },
+     "touchi": {
+      "win": 4.32,
+      "ren2": 25.0
+     },
+     "motor": {
+      "no": 25,
+      "ren2": 23.53
+     },
+     "boat": {
+      "no": 21,
+      "ren2": 36.21
+     },
+     "session": [
+      "2",
+      "5",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "畑竜生",
+     "regNo": "4962",
+     "class": "A2",
+     "branch": "三重/三重",
+     "age": 30,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 5.8,
+      "ren2": 41.35
+     },
+     "touchi": {
+      "win": 5.13,
+      "ren2": 21.74
+     },
+     "motor": {
+      "no": 53,
+      "ren2": 9.09
+     },
+     "boat": {
+      "no": 38,
+      "ren2": 38.98
+     },
+     "session": [
+      "4",
+      "3",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "菊池宏志",
+     "regNo": "4871",
+     "class": "B1",
+     "branch": "山口/山口",
+     "age": 34,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 4.04,
+      "ren2": 24.71
+     },
+     "touchi": {
+      "win": 4.5,
+      "ren2": 25.0
+     },
+     "motor": {
+      "no": 39,
+      "ren2": 31.25
+     },
+     "boat": {
+      "no": 70,
+      "ren2": 47.73
+     },
+     "session": [
+      "2",
+      "2",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "堤昇",
+     "regNo": "3563",
+     "class": "B1",
+     "branch": "静岡/静岡",
+     "age": 57,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 5.9,
+      "ren2": 42.86
+     },
+     "touchi": {
+      "win": 5.76,
+      "ren2": 42.86
+     },
+     "motor": {
+      "no": 32,
+      "ren2": 66.67
+     },
+     "boat": {
+      "no": 31,
+      "ren2": 32.43
+     },
+     "session": [
+      "1",
+      "3",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "伊藤栞",
+     "regNo": "5305",
+     "class": "B1",
+     "branch": "愛知/愛知",
+     "age": 23,
+     "weightKg": 54,
+     "f": 0,
+     "l": 0,
+     "st": 0.18,
+     "zenkoku": {
+      "win": 3.35,
+      "ren2": 8.82
+     },
+     "touchi": {
+      "win": 2.11,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 22,
+      "ren2": 33.33
+     },
+     "boat": {
+      "no": 28,
+      "ren2": 25.23
+     },
+     "session": [
+      "2",
+      "5",
+      "4"
      ],
      "exhibition": null
     }
