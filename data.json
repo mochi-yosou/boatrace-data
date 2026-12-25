@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T18:44:03+09:00",
+ "updatedAt": "2026-12-25T18:45:24+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -7,8 +7,8 @@
    "raceNo": 11,
    "raceName": "予選特選",
    "title": "年末感謝競走（2日目）",
-   "deadline": "2026-12-25T18:53:00+09:00",
-   "deadlineLabel": "18:53",
+   "deadline": "2026-12-25T18:49:00+09:00",
+   "deadlineLabel": "18:49",
    "distance": "H1200m",
    "weather": null,
    "racers": [
@@ -212,7 +212,7 @@
     }
    ],
    "odds": {
-    "at": "18:42"
+    "at": "18:44"
    }
   },
   {
@@ -463,7 +463,7 @@
     }
    ],
    "odds": {
-    "at": "18:42",
+    "at": "18:44",
     "t3": {
      "1-2-3": 10.2,
      "1-2-4": 5.2,
@@ -657,6 +657,216 @@
      "4-6": 15.1,
      "5-6": 25.1
     }
+   }
+  },
+  {
+   "venue": "大村",
+   "raceNo": 12,
+   "raceName": "予選特選",
+   "title": "年末感謝競走（2日目）",
+   "deadline": "2026-12-25T18:59:00+09:00",
+   "deadlineLabel": "18:59",
+   "distance": "H1200m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "福来剛",
+     "regNo": "4095",
+     "class": "A1",
+     "branch": "東京/東京",
+     "age": 45,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 7.02,
+      "ren2": 54.65
+     },
+     "touchi": {
+      "win": 7.32,
+      "ren2": 48.65
+     },
+     "motor": {
+      "no": 43,
+      "ren2": 33.59
+     },
+     "boat": {
+      "no": 29,
+      "ren2": 40.52
+     },
+     "session": [
+      "2",
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "田中孝明",
+     "regNo": "4393",
+     "class": "B1",
+     "branch": "福岡/福岡",
+     "age": 40,
+     "weightKg": 55,
+     "f": 0,
+     "l": 0,
+     "st": 0.2,
+     "zenkoku": {
+      "win": 3.83,
+      "ren2": 10.71
+     },
+     "touchi": {
+      "win": 4.25,
+      "ren2": 19.44
+     },
+     "motor": {
+      "no": 76,
+      "ren2": 34.15
+     },
+     "boat": {
+      "no": 21,
+      "ren2": 27.36
+     },
+     "session": [
+      "1",
+      "2"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "柘植政浩",
+     "regNo": "4120",
+     "class": "A2",
+     "branch": "滋賀/滋賀",
+     "age": 45,
+     "weightKg": 51,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.88,
+      "ren2": 37.8
+     },
+     "touchi": {
+      "win": 5.21,
+      "ren2": 31.58
+     },
+     "motor": {
+      "no": 50,
+      "ren2": 23.33
+     },
+     "boat": {
+      "no": 12,
+      "ren2": 36.07
+     },
+     "session": [
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "関根彰人",
+     "regNo": "4258",
+     "class": "B1",
+     "branch": "埼玉/埼玉",
+     "age": 43,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.18,
+     "zenkoku": {
+      "win": 4.93,
+      "ren2": 30.1
+     },
+     "touchi": {
+      "win": 5.0,
+      "ren2": 33.33
+     },
+     "motor": {
+      "no": 33,
+      "ren2": 34.38
+     },
+     "boat": {
+      "no": 31,
+      "ren2": 39.5
+     },
+     "session": [
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "高山敬悟",
+     "regNo": "5207",
+     "class": "B1",
+     "branch": "福岡/福岡",
+     "age": 29,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.0,
+      "ren2": 32.53
+     },
+     "touchi": {
+      "win": 5.14,
+      "ren2": 33.33
+     },
+     "motor": {
+      "no": 57,
+      "ren2": 42.4
+     },
+     "boat": {
+      "no": 11,
+      "ren2": 42.24
+     },
+     "session": [
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "眞鳥章太",
+     "regNo": "5055",
+     "class": "A2",
+     "branch": "長崎/長崎",
+     "age": 30,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.8,
+      "ren2": 37.38
+     },
+     "touchi": {
+      "win": 5.76,
+      "ren2": 38.95
+     },
+     "motor": {
+      "no": 48,
+      "ren2": 38.71
+     },
+     "boat": {
+      "no": 53,
+      "ren2": 26.17
+     },
+     "session": [
+      "1",
+      "3"
+     ],
+     "exhibition": null
+    }
+   ],
+   "odds": {
+    "at": "18:44"
    }
   },
   {
@@ -965,7 +1175,7 @@
     }
    ],
    "odds": {
-    "at": "18:42",
+    "at": "18:44",
     "t3": {
      "1-2-3": 21.9,
      "1-2-4": 10.1,
@@ -1159,216 +1369,6 @@
      "4-6": 35.8,
      "5-6": 35.8
     }
-   }
-  },
-  {
-   "venue": "大村",
-   "raceNo": 12,
-   "raceName": "予選特選",
-   "title": "年末感謝競走（2日目）",
-   "deadline": "2026-12-25T19:03:00+09:00",
-   "deadlineLabel": "19:03",
-   "distance": "H1200m",
-   "weather": null,
-   "racers": [
-    {
-     "waku": 1,
-     "name": "福来剛",
-     "regNo": "4095",
-     "class": "A1",
-     "branch": "東京/東京",
-     "age": 45,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.13,
-     "zenkoku": {
-      "win": 7.02,
-      "ren2": 54.65
-     },
-     "touchi": {
-      "win": 7.32,
-      "ren2": 48.65
-     },
-     "motor": {
-      "no": 43,
-      "ren2": 33.59
-     },
-     "boat": {
-      "no": 29,
-      "ren2": 40.52
-     },
-     "session": [
-      "2",
-      "6"
-     ],
-     "exhibition": null
-    },
-    {
-     "waku": 2,
-     "name": "田中孝明",
-     "regNo": "4393",
-     "class": "B1",
-     "branch": "福岡/福岡",
-     "age": 40,
-     "weightKg": 55,
-     "f": 0,
-     "l": 0,
-     "st": 0.2,
-     "zenkoku": {
-      "win": 3.83,
-      "ren2": 10.71
-     },
-     "touchi": {
-      "win": 4.25,
-      "ren2": 19.44
-     },
-     "motor": {
-      "no": 76,
-      "ren2": 34.15
-     },
-     "boat": {
-      "no": 21,
-      "ren2": 27.36
-     },
-     "session": [
-      "1",
-      "2"
-     ],
-     "exhibition": null
-    },
-    {
-     "waku": 3,
-     "name": "柘植政浩",
-     "regNo": "4120",
-     "class": "A2",
-     "branch": "滋賀/滋賀",
-     "age": 45,
-     "weightKg": 51,
-     "f": 0,
-     "l": 0,
-     "st": 0.16,
-     "zenkoku": {
-      "win": 5.88,
-      "ren2": 37.8
-     },
-     "touchi": {
-      "win": 5.21,
-      "ren2": 31.58
-     },
-     "motor": {
-      "no": 50,
-      "ren2": 23.33
-     },
-     "boat": {
-      "no": 12,
-      "ren2": 36.07
-     },
-     "session": [
-      "3"
-     ],
-     "exhibition": null
-    },
-    {
-     "waku": 4,
-     "name": "関根彰人",
-     "regNo": "4258",
-     "class": "B1",
-     "branch": "埼玉/埼玉",
-     "age": 43,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.18,
-     "zenkoku": {
-      "win": 4.93,
-      "ren2": 30.1
-     },
-     "touchi": {
-      "win": 5.0,
-      "ren2": 33.33
-     },
-     "motor": {
-      "no": 33,
-      "ren2": 34.38
-     },
-     "boat": {
-      "no": 31,
-      "ren2": 39.5
-     },
-     "session": [
-      "1"
-     ],
-     "exhibition": null
-    },
-    {
-     "waku": 5,
-     "name": "高山敬悟",
-     "regNo": "5207",
-     "class": "B1",
-     "branch": "福岡/福岡",
-     "age": 29,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.16,
-     "zenkoku": {
-      "win": 5.0,
-      "ren2": 32.53
-     },
-     "touchi": {
-      "win": 5.14,
-      "ren2": 33.33
-     },
-     "motor": {
-      "no": 57,
-      "ren2": 42.4
-     },
-     "boat": {
-      "no": 11,
-      "ren2": 42.24
-     },
-     "session": [
-      "6"
-     ],
-     "exhibition": null
-    },
-    {
-     "waku": 6,
-     "name": "眞鳥章太",
-     "regNo": "5055",
-     "class": "A2",
-     "branch": "長崎/長崎",
-     "age": 30,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.16,
-     "zenkoku": {
-      "win": 5.8,
-      "ren2": 37.38
-     },
-     "touchi": {
-      "win": 5.76,
-      "ren2": 38.95
-     },
-     "motor": {
-      "no": 48,
-      "ren2": 38.71
-     },
-     "boat": {
-      "no": 53,
-      "ren2": 26.17
-     },
-     "session": [
-      "1",
-      "3"
-     ],
-     "exhibition": null
-    }
-   ],
-   "odds": {
-    "at": "18:42"
    }
   },
   {
@@ -1641,7 +1641,7 @@
     }
    ],
    "odds": {
-    "at": "18:42",
+    "at": "18:44",
     "t3": {
      "1-2-3": 27.9,
      "1-2-4": 20.0,
