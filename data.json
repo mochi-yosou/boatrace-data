@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T20:02:02+09:00",
+ "updatedAt": "2026-12-25T20:03:36+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -274,6 +274,235 @@
    ],
    "odds": {
     "at": "20:00"
+   }
+  },
+  {
+   "venue": "丸亀",
+   "raceNo": 11,
+   "raceName": "一般選抜",
+   "title": "香川県中部ボートレース事業組合５８周年記念（3日目）",
+   "deadline": "2026-12-25T20:07:00+09:00",
+   "deadlineLabel": "20:07",
+   "distance": "H1200m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "西丸侑太朗",
+     "regNo": "5257",
+     "class": "A1",
+     "branch": "香川/香川",
+     "age": 22,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 6.88,
+      "ren2": 52.07
+     },
+     "touchi": {
+      "win": 6.13,
+      "ren2": 41.34
+     },
+     "motor": {
+      "no": 43,
+      "ren2": 16.67
+     },
+     "boat": {
+      "no": 35,
+      "ren2": 25.53
+     },
+     "session": [
+      "4",
+      "2",
+      "1",
+      "2",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "桑島和宏",
+     "regNo": "4379",
+     "class": "A2",
+     "branch": "東京/千葉",
+     "age": 42,
+     "weightKg": 54,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 5.81,
+      "ren2": 35.59
+     },
+     "touchi": {
+      "win": 6.42,
+      "ren2": 44.74
+     },
+     "motor": {
+      "no": 45,
+      "ren2": 35.71
+     },
+     "boat": {
+      "no": 33,
+      "ren2": 31.87
+     },
+     "session": [
+      "3",
+      "2",
+      "3",
+      "1",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "牟田奨太",
+     "regNo": "4988",
+     "class": "B1",
+     "branch": "静岡/長崎",
+     "age": 29,
+     "weightKg": 53,
+     "f": 0,
+     "l": 0,
+     "st": 0.15,
+     "zenkoku": {
+      "win": 4.23,
+      "ren2": 27.78
+     },
+     "touchi": {
+      "win": 5.29,
+      "ren2": 41.18
+     },
+     "motor": {
+      "no": 61,
+      "ren2": 25.45
+     },
+     "boat": {
+      "no": 21,
+      "ren2": 25.84
+     },
+     "session": [
+      "3",
+      "1",
+      "6",
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "山本隆幸",
+     "regNo": "4025",
+     "class": "A1",
+     "branch": "兵庫/兵庫",
+     "age": 49,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.18,
+     "zenkoku": {
+      "win": 6.72,
+      "ren2": 54.81
+     },
+     "touchi": {
+      "win": 5.76,
+      "ren2": 39.02
+     },
+     "motor": {
+      "no": 58,
+      "ren2": 39.34
+     },
+     "boat": {
+      "no": 48,
+      "ren2": 30.77
+     },
+     "session": [
+      "1",
+      "6",
+      "2",
+      "4",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "渡邊伸太郎",
+     "regNo": "3284",
+     "class": "B1",
+     "branch": "佐賀/佐賀",
+     "age": 59,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.18,
+     "zenkoku": {
+      "win": 5.51,
+      "ren2": 34.04
+     },
+     "touchi": {
+      "win": 5.41,
+      "ren2": 37.04
+     },
+     "motor": {
+      "no": 3,
+      "ren2": 33.33
+     },
+     "boat": {
+      "no": 50,
+      "ren2": 33.68
+     },
+     "session": [
+      "4",
+      "2",
+      "3",
+      "6"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "山崎裕司",
+     "regNo": "4163",
+     "class": "A2",
+     "branch": "広島/広島",
+     "age": 44,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.16,
+     "zenkoku": {
+      "win": 6.27,
+      "ren2": 44.55
+     },
+     "touchi": {
+      "win": 6.18,
+      "ren2": 46.94
+     },
+     "motor": {
+      "no": 37,
+      "ren2": 33.96
+     },
+     "boat": {
+      "no": 13,
+      "ren2": 21.84
+     },
+     "session": [
+      "4",
+      "5",
+      "2",
+      "3",
+      "1"
+     ],
+     "exhibition": null
+    }
+   ],
+   "odds": {
+    "at": "20:02"
    }
   },
   {
@@ -588,7 +817,7 @@
     }
    ],
    "odds": {
-    "at": "20:00",
+    "at": "20:02",
     "t3": {
      "1-2-3": 7.0,
      "1-2-4": 16.2,
@@ -786,240 +1015,11 @@
   },
   {
    "venue": "丸亀",
-   "raceNo": 11,
-   "raceName": "一般選抜",
-   "title": "香川県中部ボートレース事業組合５８周年記念（3日目）",
-   "deadline": "2026-12-25T20:15:00+09:00",
-   "deadlineLabel": "20:15",
-   "distance": "H1200m",
-   "weather": null,
-   "racers": [
-    {
-     "waku": 1,
-     "name": "西丸侑太朗",
-     "regNo": "5257",
-     "class": "A1",
-     "branch": "香川/香川",
-     "age": 22,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.16,
-     "zenkoku": {
-      "win": 6.88,
-      "ren2": 52.07
-     },
-     "touchi": {
-      "win": 6.13,
-      "ren2": 41.34
-     },
-     "motor": {
-      "no": 43,
-      "ren2": 16.67
-     },
-     "boat": {
-      "no": 35,
-      "ren2": 25.53
-     },
-     "session": [
-      "4",
-      "2",
-      "1",
-      "2",
-      "1"
-     ],
-     "exhibition": null
-    },
-    {
-     "waku": 2,
-     "name": "桑島和宏",
-     "regNo": "4379",
-     "class": "A2",
-     "branch": "東京/千葉",
-     "age": 42,
-     "weightKg": 54,
-     "f": 0,
-     "l": 0,
-     "st": 0.16,
-     "zenkoku": {
-      "win": 5.81,
-      "ren2": 35.59
-     },
-     "touchi": {
-      "win": 6.42,
-      "ren2": 44.74
-     },
-     "motor": {
-      "no": 45,
-      "ren2": 35.71
-     },
-     "boat": {
-      "no": 33,
-      "ren2": 31.87
-     },
-     "session": [
-      "3",
-      "2",
-      "3",
-      "1",
-      "1"
-     ],
-     "exhibition": null
-    },
-    {
-     "waku": 3,
-     "name": "牟田奨太",
-     "regNo": "4988",
-     "class": "B1",
-     "branch": "静岡/長崎",
-     "age": 29,
-     "weightKg": 53,
-     "f": 0,
-     "l": 0,
-     "st": 0.15,
-     "zenkoku": {
-      "win": 4.23,
-      "ren2": 27.78
-     },
-     "touchi": {
-      "win": 5.29,
-      "ren2": 41.18
-     },
-     "motor": {
-      "no": 61,
-      "ren2": 25.45
-     },
-     "boat": {
-      "no": 21,
-      "ren2": 25.84
-     },
-     "session": [
-      "3",
-      "1",
-      "6",
-      "6"
-     ],
-     "exhibition": null
-    },
-    {
-     "waku": 4,
-     "name": "山本隆幸",
-     "regNo": "4025",
-     "class": "A1",
-     "branch": "兵庫/兵庫",
-     "age": 49,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.18,
-     "zenkoku": {
-      "win": 6.72,
-      "ren2": 54.81
-     },
-     "touchi": {
-      "win": 5.76,
-      "ren2": 39.02
-     },
-     "motor": {
-      "no": 58,
-      "ren2": 39.34
-     },
-     "boat": {
-      "no": 48,
-      "ren2": 30.77
-     },
-     "session": [
-      "1",
-      "6",
-      "2",
-      "4",
-      "5"
-     ],
-     "exhibition": null
-    },
-    {
-     "waku": 5,
-     "name": "渡邊伸太郎",
-     "regNo": "3284",
-     "class": "B1",
-     "branch": "佐賀/佐賀",
-     "age": 59,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.18,
-     "zenkoku": {
-      "win": 5.51,
-      "ren2": 34.04
-     },
-     "touchi": {
-      "win": 5.41,
-      "ren2": 37.04
-     },
-     "motor": {
-      "no": 3,
-      "ren2": 33.33
-     },
-     "boat": {
-      "no": 50,
-      "ren2": 33.68
-     },
-     "session": [
-      "4",
-      "2",
-      "3",
-      "6"
-     ],
-     "exhibition": null
-    },
-    {
-     "waku": 6,
-     "name": "山崎裕司",
-     "regNo": "4163",
-     "class": "A2",
-     "branch": "広島/広島",
-     "age": 44,
-     "weightKg": 52,
-     "f": 0,
-     "l": 0,
-     "st": 0.16,
-     "zenkoku": {
-      "win": 6.27,
-      "ren2": 44.55
-     },
-     "touchi": {
-      "win": 6.18,
-      "ren2": 46.94
-     },
-     "motor": {
-      "no": 37,
-      "ren2": 33.96
-     },
-     "boat": {
-      "no": 13,
-      "ren2": 21.84
-     },
-     "session": [
-      "4",
-      "5",
-      "2",
-      "3",
-      "1"
-     ],
-     "exhibition": null
-    }
-   ],
-   "odds": {
-    "at": "20:00"
-   }
-  },
-  {
-   "venue": "丸亀",
    "raceNo": 12,
    "raceName": "一般選抜",
    "title": "香川県中部ボートレース事業組合５８周年記念（3日目）",
-   "deadline": "2026-12-25T20:25:00+09:00",
-   "deadlineLabel": "20:25",
+   "deadline": "2026-12-25T20:17:00+09:00",
+   "deadlineLabel": "20:17",
    "distance": "H1200m",
    "weather": null,
    "racers": [
@@ -1239,7 +1239,7 @@
     }
    ],
    "odds": {
-    "at": "20:00"
+    "at": "20:02"
    }
   },
   {
@@ -1494,7 +1494,7 @@
     }
    ],
    "odds": {
-    "at": "20:00",
+    "at": "20:02",
     "t3": {
      "1-2-3": 9.0,
      "1-2-4": 10.8,
