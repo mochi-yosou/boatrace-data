@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T19:21:57+09:00",
+ "updatedAt": "2026-12-26T19:23:14+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -262,7 +262,7 @@
     }
    ],
    "odds": {
-    "at": "19:20",
+    "at": "19:21",
     "t3": {
      "1-2-3": 5.1,
      "1-2-4": 12.5,
@@ -718,7 +718,7 @@
     }
    ],
    "odds": {
-    "at": "19:20",
+    "at": "19:21",
     "t3": {
      "1-2-3": 26.3,
      "1-2-4": 9.7,
@@ -1195,7 +1195,7 @@
     }
    ],
    "odds": {
-    "at": "19:20",
+    "at": "19:21",
     "t3": {
      "1-2-3": 4.3,
      "1-2-4": 12.1,
@@ -1432,7 +1432,15 @@
       "4",
       "4"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 2,
@@ -1465,7 +1473,15 @@
       "5",
       "5"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 3,
@@ -1499,7 +1515,15 @@
       "2",
       "2"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 4,
@@ -1533,7 +1557,15 @@
       "2",
       "4"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 5,
@@ -1566,7 +1598,15 @@
       "1",
       "4"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 6,
@@ -1600,11 +1640,19 @@
       "6",
       "6"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     }
    ],
    "odds": {
-    "at": "19:20",
+    "at": "19:21",
     "t3": {
      "1-2-3": 19.9,
      "1-2-4": 37.9,
