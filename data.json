@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T09:27:24+09:00",
+ "updatedAt": "2026-12-27T09:28:37+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -267,7 +267,7 @@
     }
    ],
    "odds": {
-    "at": "09:26",
+    "at": "09:27",
     "t3": {
      "1-2-3": 4.4,
      "1-2-4": 37.6,
@@ -748,7 +748,7 @@
     }
    ],
    "odds": {
-    "at": "09:26",
+    "at": "09:27",
     "t3": {
      "1-2-3": 6.4,
      "1-2-4": 13.2,
@@ -2510,6 +2510,225 @@
       "1",
       "3",
       "2",
+      "5"
+     ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "宮島",
+   "raceNo": 2,
+   "raceName": "一般戦",
+   "title": "第２０回ヤクルトカップ（3日目）",
+   "deadline": "2026-12-27T10:44:00+09:00",
+   "deadlineLabel": "10:44",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "小林基樹",
+     "regNo": "4041",
+     "class": "B1",
+     "branch": "山口/山口",
+     "age": 47,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.21,
+     "zenkoku": {
+      "win": 4.03,
+      "ren2": 18.09
+     },
+     "touchi": {
+      "win": 2.75,
+      "ren2": 12.5
+     },
+     "motor": {
+      "no": 77,
+      "ren2": 41.46
+     },
+     "boat": {
+      "no": 16,
+      "ren2": 11.54
+     },
+     "session": [
+      "5",
+      "3",
+      "3"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "出畑孝典",
+     "regNo": "4079",
+     "class": "A2",
+     "branch": "福岡/福岡",
+     "age": 48,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 6.47,
+      "ren2": 50.36
+     },
+     "touchi": {
+      "win": 5.5,
+      "ren2": 46.88
+     },
+     "motor": {
+      "no": 26,
+      "ren2": 30.91
+     },
+     "boat": {
+      "no": 55,
+      "ren2": 21.57
+     },
+     "session": [
+      "1",
+      "3",
+      "2",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "柳沢一",
+     "regNo": "4074",
+     "class": "A1",
+     "branch": "愛知/愛知",
+     "age": 45,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 6.52,
+      "ren2": 43.85
+     },
+     "touchi": {
+      "win": 7.71,
+      "ren2": 61.29
+     },
+     "motor": {
+      "no": 15,
+      "ren2": 39.62
+     },
+     "boat": {
+      "no": 28,
+      "ren2": 35.56
+     },
+     "session": [
+      "1",
+      "2",
+      "5",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "林風音",
+     "regNo": "5444",
+     "class": "B2",
+     "branch": "愛知/愛知",
+     "age": 18,
+     "weightKg": 60,
+     "f": 0,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 1.05,
+      "ren2": 0.0
+     },
+     "touchi": {
+      "win": 0.0,
+      "ren2": 0.0
+     },
+     "motor": {
+      "no": 36,
+      "ren2": 26.92
+     },
+     "boat": {
+      "no": 15,
+      "ren2": 19.23
+     },
+     "session": [
+      "6",
+      "6",
+      "5"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "海野康志郎",
+     "regNo": "4324",
+     "class": "A1",
+     "branch": "山口/山口",
+     "age": 39,
+     "weightKg": 58,
+     "f": 0,
+     "l": 0,
+     "st": 0.13,
+     "zenkoku": {
+      "win": 6.72,
+      "ren2": 47.33
+     },
+     "touchi": {
+      "win": 6.88,
+      "ren2": 45.45
+     },
+     "motor": {
+      "no": 35,
+      "ren2": 34.78
+     },
+     "boat": {
+      "no": 51,
+      "ren2": 33.33
+     },
+     "session": [
+      "2",
+      "5",
+      "1",
+      "1"
+     ],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "渡辺空依",
+     "regNo": "5031",
+     "class": "B1",
+     "branch": "福岡/福岡",
+     "age": 29,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.18,
+     "zenkoku": {
+      "win": 5.28,
+      "ren2": 35.58
+     },
+     "touchi": {
+      "win": 4.7,
+      "ren2": 25.93
+     },
+     "motor": {
+      "no": 76,
+      "ren2": 37.21
+     },
+     "boat": {
+      "no": 22,
+      "ren2": 40.0
+     },
+     "session": [
+      "3",
+      "5",
       "5"
      ],
      "exhibition": null
