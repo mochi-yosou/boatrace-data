@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:44:03+09:00",
+ "updatedAt": "2026-12-30T17:45:24+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -278,7 +278,7 @@
     }
    ],
    "odds": {
-    "at": "17:42",
+    "at": "17:44",
     "t3": {
      "1-2-3": 49.1,
      "1-2-4": 59.2,
@@ -730,7 +730,7 @@
     }
    ],
    "odds": {
-    "at": "17:42",
+    "at": "17:44",
     "t3": {
      "1-2-3": 29.0,
      "1-2-4": 66.0,
@@ -969,9 +969,9 @@
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
-      "tenjiSt": null,
+      "tenjiSt": 0.09,
       "tilt": 0.0,
-      "shinnyu": null
+      "shinnyu": 1
      }
     },
     {
@@ -1009,9 +1009,9 @@
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
-      "tenjiSt": null,
+      "tenjiSt": 0.21,
       "tilt": -0.5,
-      "shinnyu": null
+      "shinnyu": 2
      }
     },
     {
@@ -1047,9 +1047,9 @@
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
-      "tenjiSt": null,
+      "tenjiSt": 0.19,
       "tilt": 0.0,
-      "shinnyu": null
+      "shinnyu": 3
      }
     },
     {
@@ -1085,9 +1085,9 @@
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
-      "tenjiSt": null,
+      "tenjiSt": 0.03,
       "tilt": 0.0,
-      "shinnyu": null
+      "shinnyu": 4
      }
     },
     {
@@ -1125,9 +1125,9 @@
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
-      "tenjiSt": null,
+      "tenjiSt": 0.03,
       "tilt": -0.5,
-      "shinnyu": null
+      "shinnyu": 5
      }
     },
     {
@@ -1165,14 +1165,14 @@
       "shukaiTime": null,
       "mawariashiTime": null,
       "chokusenTime": null,
-      "tenjiSt": null,
+      "tenjiSt": 0.05,
       "tilt": 0.0,
-      "shinnyu": null
+      "shinnyu": 6
      }
     }
    ],
    "odds": {
-    "at": "17:42",
+    "at": "17:44",
     "t3": {
      "1-2-3": 46.4,
      "1-2-4": 71.9,
@@ -1596,7 +1596,7 @@
     }
    ],
    "odds": {
-    "at": "17:42",
+    "at": "17:44",
     "t3": {
      "1-2-3": 29.2,
      "1-2-4": 54.2,
