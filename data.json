@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T09:29:25+09:00",
+ "updatedAt": "2026-12-31T09:30:44+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -265,7 +265,7 @@
     }
    ],
    "odds": {
-    "at": "09:28",
+    "at": "09:29",
     "t3": {
      "1-2-3": 34.7,
      "1-2-4": 10.0,
@@ -701,7 +701,7 @@
     }
    ],
    "odds": {
-    "at": "09:28",
+    "at": "09:29",
     "t3": {
      "1-2-3": 11.6,
      "1-2-4": 5.2,
@@ -1164,7 +1164,7 @@
     }
    ],
    "odds": {
-    "at": "09:28",
+    "at": "09:29",
     "t3": {
      "1-2-3": 23.7,
      "1-2-4": 60.7,
@@ -1636,7 +1636,7 @@
     }
    ],
    "odds": {
-    "at": "09:28",
+    "at": "09:29",
     "t3": {
      "1-2-3": 29.1,
      "1-2-4": 37.2,
@@ -6106,6 +6106,198 @@
       "4",
       "3"
      ],
+     "exhibition": null
+    }
+   ]
+  },
+  {
+   "venue": "常滑",
+   "raceNo": 3,
+   "raceName": "予選",
+   "title": "常滑市長杯争奪２０２７新春特別競走（初日）",
+   "deadline": "2026-12-31T11:10:00+09:00",
+   "deadlineLabel": "11:10",
+   "distance": "H1800m",
+   "weather": null,
+   "racers": [
+    {
+     "waku": 1,
+     "name": "鈴木茂高",
+     "regNo": "3967",
+     "class": "B1",
+     "branch": "愛知/愛知",
+     "age": 47,
+     "weightKg": 56,
+     "f": 0,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 4.26,
+      "ren2": 18.39
+     },
+     "touchi": {
+      "win": 4.45,
+      "ren2": 27.03
+     },
+     "motor": {
+      "no": 51,
+      "ren2": 46.77
+     },
+     "boat": {
+      "no": 69,
+      "ren2": 34.59
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 2,
+     "name": "細川裕子",
+     "regNo": "4123",
+     "class": "A1",
+     "branch": "愛知/愛知",
+     "age": 45,
+     "weightKg": 46,
+     "f": 0,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 6.12,
+      "ren2": 42.86
+     },
+     "touchi": {
+      "win": 6.83,
+      "ren2": 47.0
+     },
+     "motor": {
+      "no": 23,
+      "ren2": 24.07
+     },
+     "boat": {
+      "no": 53,
+      "ren2": 31.62
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 3,
+     "name": "清水紀克",
+     "regNo": "3542",
+     "class": "B1",
+     "branch": "愛知/愛知",
+     "age": 58,
+     "weightKg": 55,
+     "f": 1,
+     "l": 0,
+     "st": 0.19,
+     "zenkoku": {
+      "win": 3.86,
+      "ren2": 18.52
+     },
+     "touchi": {
+      "win": 4.01,
+      "ren2": 20.45
+     },
+     "motor": {
+      "no": 9,
+      "ren2": 36.0
+     },
+     "boat": {
+      "no": 25,
+      "ren2": 39.68
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 4,
+     "name": "河村了",
+     "regNo": "4308",
+     "class": "A1",
+     "branch": "愛知/愛知",
+     "age": 43,
+     "weightKg": 52,
+     "f": 0,
+     "l": 0,
+     "st": 0.17,
+     "zenkoku": {
+      "win": 6.5,
+      "ren2": 46.76
+     },
+     "touchi": {
+      "win": 6.53,
+      "ren2": 42.19
+     },
+     "motor": {
+      "no": 8,
+      "ren2": 37.04
+     },
+     "boat": {
+      "no": 65,
+      "ren2": 32.54
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 5,
+     "name": "永田楽",
+     "regNo": "5296",
+     "class": "B1",
+     "branch": "愛知/愛知",
+     "age": 24,
+     "weightKg": 46,
+     "f": 0,
+     "l": 0,
+     "st": 0.22,
+     "zenkoku": {
+      "win": 4.08,
+      "ren2": 17.81
+     },
+     "touchi": {
+      "win": 2.74,
+      "ren2": 9.38
+     },
+     "motor": {
+      "no": 35,
+      "ren2": 39.29
+     },
+     "boat": {
+      "no": 29,
+      "ren2": 30.1
+     },
+     "session": [],
+     "exhibition": null
+    },
+    {
+     "waku": 6,
+     "name": "一色凌雅",
+     "regNo": "5082",
+     "class": "B1",
+     "branch": "愛知/愛知",
+     "age": 28,
+     "weightKg": 57,
+     "f": 0,
+     "l": 0,
+     "st": 0.18,
+     "zenkoku": {
+      "win": 5.32,
+      "ren2": 34.74
+     },
+     "touchi": {
+      "win": 5.95,
+      "ren2": 35.0
+     },
+     "motor": {
+      "no": 55,
+      "ren2": 37.29
+     },
+     "boat": {
+      "no": 73,
+      "ren2": 37.3
+     },
+     "session": [],
      "exhibition": null
     }
    ]
