@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T16:27:47+09:00",
+ "updatedAt": "2027-01-01T16:29:04+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -242,7 +242,7 @@
     }
    ],
    "odds": {
-    "at": "16:26",
+    "at": "16:27",
     "t3": {
      "1-2-3": 7.1,
      "1-2-4": 12.7,
@@ -711,7 +711,7 @@
     }
    ],
    "odds": {
-    "at": "16:26",
+    "at": "16:27",
     "t3": {
      "1-2-3": 22.7,
      "1-2-4": 33.8,
@@ -1201,7 +1201,7 @@
     }
    ],
    "odds": {
-    "at": "16:26",
+    "at": "16:27",
     "t3": {
      "1-2-3": 9.8,
      "1-2-4": 24.3,
@@ -1435,7 +1435,15 @@
       "ren2": 44.71
      },
      "session": [],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 2,
@@ -1465,7 +1473,15 @@
       "ren2": 40.4
      },
      "session": [],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 3,
@@ -1495,7 +1511,15 @@
       "ren2": 36.0
      },
      "session": [],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 4,
@@ -1525,7 +1549,15 @@
       "ren2": 30.86
      },
      "session": [],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": -0.5,
+      "shinnyu": null
+     }
     },
     {
      "waku": 5,
@@ -1555,7 +1587,15 @@
       "ren2": 41.03
      },
      "session": [],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": -0.5,
+      "shinnyu": null
+     }
     },
     {
      "waku": 6,
@@ -1585,7 +1625,15 @@
       "ren2": 43.82
      },
      "session": [],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": -0.5,
+      "shinnyu": null
+     }
     }
    ]
   },
