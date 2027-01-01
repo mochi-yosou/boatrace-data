@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T19:58:11+09:00",
+ "updatedAt": "2027-01-01T19:59:29+09:00",
  "source": "ボートフロンティア／公式直前情報（公式発表数値）",
  "races": [
   {
@@ -254,7 +254,7 @@
     }
    ],
    "odds": {
-    "at": "19:56",
+    "at": "19:58",
     "t3": {
      "1-2-3": 16.3,
      "1-2-4": 6.5,
@@ -732,7 +732,7 @@
     }
    ],
    "odds": {
-    "at": "19:56",
+    "at": "19:58",
     "t3": {
      "1-2-3": 13.5,
      "1-2-4": 6.9,
@@ -1231,7 +1231,7 @@
     }
    ],
    "odds": {
-    "at": "19:56",
+    "at": "19:58",
     "t3": {
      "1-2-3": 12.7,
      "1-2-4": 6.8,
@@ -1686,7 +1686,7 @@
     }
    ],
    "odds": {
-    "at": "19:56",
+    "at": "19:58",
     "t3": {
      "1-2-3": 19.8,
      "1-2-4": 46.0,
@@ -2179,7 +2179,15 @@
       "5",
       "2"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 2,
@@ -2216,7 +2224,15 @@
       "4",
       "6"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 3,
@@ -2289,7 +2305,15 @@
       "5",
       "4"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 5,
@@ -2325,7 +2349,15 @@
       "6",
       "6"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     },
     {
      "waku": 6,
@@ -2361,7 +2393,15 @@
       "4",
       "Ｆ"
      ],
-     "exhibition": null
+     "exhibition": {
+      "tenjiTime": null,
+      "shukaiTime": null,
+      "mawariashiTime": null,
+      "chokusenTime": null,
+      "tenjiSt": null,
+      "tilt": 0.0,
+      "shinnyu": null
+     }
     }
    ]
   },
